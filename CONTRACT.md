@@ -6249,36 +6249,84 @@ sentence is superseded for every round until that one.
   round. The postures in this item
   stand scoped to the surface's
   cell selection.
-- RF-132. Closure. This round closes at 22
-  of 100, the count recorded here
-  in the CONTRACT, which is a
-  record, not a README. The README
-  rounds line stands removed in the
-  commit carrying this item: the
-  Status paragraph's two closing
-  sentences, the one recording the
-  count and the one stating its
-  counting rule, are deleted whole,
-  and the paragraph ends at the
-  adapter sentence. The removal
-  follows the fleet ruling of
-  2026-11-30 (the DECISION notice
+- RF-132. Closure. This CONTRACT records 22
+  of 100 closed perfection rounds
+  in this item. The README rounds
+  line stands removed in the
+  closure commit carrying this
+  item's closure-head form. The
+  removal follows the fleet ruling
   at fleet-records 7d1432e0, item
-  7): rounds ledger lines move out
-  of READMEs fleet-wide under the
-  copy bar, and the counters live
-  in the records instead. Item 3
-  stands PASSING, verified again in
-  its three homes at this round's
-  hand (RF-128), not repaired. This
-  item's account of step 0 stands
-  scoped to the closure head in
-  this form; the final head's step
-  0 account rides into Round 23's
-  read-back item in the remedy's
-  form. This round's read-back,
-  standing regression, codespace
-  gate, and help surface
-  measurement are the whole of the
-  change; no code change stands in
-  this round.
+  7, that rounds ledger lines move
+  out of READMEs, the counters
+  living in the records instead.
+  Storefront item 3 stands PASSING,
+  verified this round in its three
+  homes as RF-128 states, not
+  repaired. Step 0 for this round,
+  scoped to the closure head,
+  33c79c65. The CodeRabbit shell at
+  that head stands first in a
+  rate-limited form (4,755
+  characters, 4,758 UTF-8 bytes,
+  Run ID
+  0e87ded3-2b42-4ff5-9360-f6f31b30a183):
+  the free review limit stood
+  reached at the PR's creation and
+  no review ran in that form. After
+  the limit's window opened, a
+  manual trigger comment
+  (7290397482, 20 characters)
+  started the review; the shell
+  passed through an in-progress
+  form (5,208 characters, 5,210
+  UTF-8 bytes) and stands in its
+  finished form at 11,013
+  characters (11,032 UTF-8 bytes,
+  last edited 2026-11-30T20:07:49Z,
+  Run ID
+  628493c7-0166-44f2-aad9-53a60fcc9349),
+  every form observed at a poll
+  banked whole at the poll. The
+  finished shell carries no
+  actionable comments, no review,
+  and no inline findings; Merge
+  Risk reads Minimal, and four
+  pre-merge checks passed.
+  CodeRabbit's reply to the trigger
+  (7290400571, 477 characters)
+  records the review finished. The
+  census at the closure head: 4
+  issue comments (the trunk-io
+  merge-management notice at 403
+  characters, the shell, the
+  trigger comment, and the reply),
+  0 reviews, and 0 review comments.
+  Nothing stood to repair and
+  nothing to dismiss at that head.
+  CodeRabbit's own release-notes
+  block (461 characters) stands
+  appended in PR 39's body on its
+  own account. The round's
+  environmental events: gh
+  codespace cp failed outright for
+  every file and the ssh-cat route
+  carried the gate banks and both
+  port binaries instead, as RF-130
+  states; the codespace restart for
+  the head gate refused three times
+  on the fleet's two-machine cap
+  and succeeded when another seat
+  stopped its machine, no other
+  seat's codespace touched; one
+  service restart interrupted the
+  lane's survival check run once,
+  both file writes in flight
+  landed, and the re-run passed
+  whole. No code change stands in
+  this round. This item's account
+  of step 0 stands scoped to the
+  closure head in this form; the
+  final head's step 0 account rides
+  into Round 23's read-back item in
+  the remedy's form.
