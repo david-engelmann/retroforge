@@ -5986,3 +5986,126 @@ sentence is superseded for every round until that one.
   tree (0 em dashes and 0 en dashes
   in each, each scan proven on a
   planted control reading 1 and 1).
+- RF-130. The full local cargo gate stands
+  run this round in the
+  retroforge-build codespace under
+  the fleet order of 2026-11-30, in
+  the standing retry-hold shape,
+  and not on this box: no local
+  cargo build ran this round, and
+  the line build slot was never
+  taken. The codespace
+  (retroforge-build-p5xw7qj59pc77v6,
+  standardLinux32gb, created at
+  this lane's hand for this round's
+  gates) stands as an x86_64
+  machine with 4 cores and 15 GB,
+  its own clone at main a24c3ee0;
+  access stood by the proxy-unset
+  ssh recipe throughout. Rust was
+  installed in it at this lane's
+  hand (rustup with
+  --default-toolchain none, then
+  toolchain 1.91, cargo 1.91.1 and
+  rustc 1.91.1); the repository
+  carries no rust-toolchain.toml,
+  so the gate script's
+  RUSTUP_TOOLCHAIN=1.91 pin drives,
+  as on this box. One cargo fetch
+  populated the codespace's cargo
+  cache, the flighttape checkout
+  standing at the gate script's
+  expected path under revision
+  74a8329. The base gate ran on a
+  clean export of the codespace's
+  clone (git archive into src-base,
+  exactly 24 files), the gate
+  script and the base manifest
+  transferred by ssh stdin with
+  their sizes verified at the far
+  end (4,207 bytes; 24 lines). Base
+  gate launch 1 (instant
+  2026-11-30T18:54:27Z, banked in
+  this round's scratch; the gate's
+  own start line
+  2026-11-30T18:54:40Z, its done
+  line 2026-11-30T18:55:00Z) ran
+  whole under nohup, polled over
+  ssh: probe gate open after 2
+  tries, the work copy verified 24
+  files with no mismatches, cargo
+  test 48 passed with 0 failed in
+  the split 9 library, 27
+  proposals, 12 rescue, exit 0;
+  cargo clippy --all-targets with
+  warnings denied, exit 0; cargo
+  fmt --check, exit 0; the
+  flighttape pin's digest_cli suite
+  5 passed with 0 failed, exit 0,
+  the golden constant
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  standing in the suite's source
+  (present count 1); every stage at
+  its first attempt. The port build
+  at the base stands at 1,687,824
+  bytes under sha256 7825d8e40
+  (Round 21's local base build
+  stood at 1,689,984 bytes; the
+  difference is the machine change,
+  the codespace's toolchain and
+  paths, no source difference
+  standing between the trees). The
+  gate's banks were copied back
+  into this round's scratch at the
+  launch's hand: gh codespace cp
+  failed for every file (its scp
+  does not expand the remote tilde,
+  and with absolute paths its shell
+  still closed with exit status 1),
+  so the exits file, the console
+  log, and the stage logs moved by
+  ssh cat with local redirects at
+  their recorded sizes, and the
+  port binary moved as remote-split
+  base64 parts reassembled locally
+  and verified byte-equal against
+  the remote sha256 before any
+  battery ran against it. The
+  codespace was stopped the moment
+  the base gate finished (stop exit
+  0; the list read then showed it
+  ShuttingDown), its storage,
+  toolchain, and target cache
+  standing for the head gate. The
+  head gate ran on this round's
+  staged closure tree, transferred
+  into the restarted codespace and
+  verified there against the head
+  manifest, at one launch (its
+  instant and run times banked in
+  this round's scratch and stated
+  in the body's Verified block):
+  probe gate open, the work copy
+  verified 24 files with no
+  mismatches, cargo test 48 passed
+  with 0 failed in the same split,
+  exit 0; cargo clippy exit 0;
+  cargo fmt --check exit 0; the
+  digest_cli suite 5 passed with 0
+  failed, exit 0, the golden
+  constant standing in the suite's
+  source; the port build at the
+  head stands at 1,687,824 bytes,
+  the base build's figure, no code
+  change standing in this round.
+  Its banks were copied back by the
+  same route and verified the same
+  way, and the codespace was
+  stopped the moment the head gate
+  finished. The head tree differs
+  from the base tree only in
+  CONTRACT.md, RF-128 to RF-132,
+  and, in the closure commit, the
+  README rounds-line removal; no
+  source file changes in this
+  round.
