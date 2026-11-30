@@ -6653,3 +6653,82 @@ sentence is superseded for every round until that one.
   battery's convicted cells, which
   are RF-134's own account and no
   part of this composition.
+- RF-136. The gate item stands in its
+  closure form in the closure
+  commit; its completion form,
+  carried in the completion commit,
+  names every gate bank the round
+  leaves on disk and states every
+  launch's instant in its own text,
+  codespace restart refusals
+  included, with no deferral to the
+  body. In this form the item
+  records what stands measured at
+  the closure head. Both full gates
+  stand charged to the
+  retroforge-build codespace under
+  the rotation rule. The base gate
+  stands run: the codespace's first
+  start attempt was refused with
+  HTTP 400, too many codespaces
+  running, the refusal banked at
+  cs_start_refusal1.txt in the lane
+  scratch, and the retry after a
+  240-second wait answered; the
+  base gate launched at
+  2026-11-30T21:23:07Z, the instant
+  banked at
+  csbase_launch1_instant.txt, and
+  ran whole on that launch, every
+  stage at attempt 1: the probe
+  gate opened after 2 tries, the
+  work copy verified against the
+  manifest at 24 files with no bad
+  or missing paths, cargo test exit
+  0 with 48 passed (9 library, 27
+  proposals, 12 rescue), clippy
+  exit 0, fmt exit 0, the pin's
+  digest_cli suite exit 0 with 5
+  passed and the golden constant
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  present count 1, and the port
+  binary at 1,687,824 bytes with
+  sha256
+  7825d8e405e6137906f66abcd81ae98d74af172c9f583f3cd412a8475609ccca.
+  Its banks stand copied back into
+  the lane scratch:
+  gate_base_exits.txt at 1,207
+  bytes, gate_base_console.log at
+  374 bytes, and the eight stage
+  banks under logs/
+  (stage-base-test.log and its
+  attempt bank at 4,561 bytes each,
+  stage-base-clippy.log and its
+  attempt bank at 643 bytes each,
+  stage-base-fmt.log and its
+  attempt bank at 102 bytes each,
+  stage-base-digest.log and its
+  attempt bank at 1,045 bytes
+  each), and the binary itself
+  copied back in five base64 parts
+  banked under binparts/ and
+  verified against the remote
+  sha256. The head gate stands run
+  on the staged closure tree under
+  the same discipline, its banks
+  and launch instants named in this
+  item's completion form. The
+  codespace stands stopped after
+  each gate and verified Shutdown.
+  The local build slot stands
+  unused as a gate route this
+  round; it carried only the lane's
+  development builds. The survival
+  check stands before the pushes:
+  the recursive tree diff of the
+  staged head against current main
+  fetched fresh names CONTRACT.md
+  and src/cli.rs as the differing
+  paths across the round, and no
+  other path, the README standing
+  unchanged.
