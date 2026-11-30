@@ -6813,3 +6813,37 @@ sentence is superseded for every round until that one.
   exactly 94 bytes, the cannot-read
   line and the 39-byte
   no-valid-tapes line together.
+- RF-138. Round 23 closes. This item stands
+  in its closure-head form in the
+  closure commit; its final form,
+  carried in the completion commit,
+  carries the step 0 account whole
+  with its scoping sentence in the
+  item itself. In this form the
+  item records: the round stands at
+  23 of 100 in this CONTRACT, the
+  README carrying no change this
+  round and no rounds ledger line
+  standing re-added. The
+  environmental events of the
+  round, each stated here and in
+  the body: one service restart
+  interrupted this lane's first
+  cargo fmt check call on
+  2026-11-30 at about 15:47 EST,
+  its effects checked with no write
+  standing in flight and the check
+  re-run, finding formatting diffs
+  in the new code only, normalized
+  by cargo fmt; and the codespace's
+  first start attempt for the base
+  gate was refused on the fleet
+  two-machine cap, the refusal
+  banked and the retry standing
+  successful, both accounted in
+  RF-136. Step 0 at this head
+  stands charged and stands
+  accounted whole in this item's
+  final form; no finding stands
+  repaired or dismissed at this
+  form.
