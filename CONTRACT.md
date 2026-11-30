@@ -6567,3 +6567,89 @@ sentence is superseded for every round until that one.
   H4, H6, H13, and H17 forms among
   them) stands at its contracted
   disposition at both builds.
+- RF-135. The standing regression stands
+  re-run in the composition RF-129
+  established, every figure banked
+  under its own file at launch
+  time, at this round's own base
+  build and at the repaired head
+  build. The Quickstart captures
+  (rf103.py, banked at
+  rf103_base_out.txt and
+  rf103_head_out.txt) hold at both
+  builds: the item 5 form stands as
+  a 147-byte document, the item 6
+  stdout form as a 1,161-byte
+  document, and the item 6 landed
+  form as a written file of 1,161
+  bytes, the control document
+  standing as the fixed tape's
+  proposal at both arms; the Usage
+  capture stands not separately
+  re-run, its exclusion line
+  standing measured in RF-98 X1 and
+  RF-108 W10. The six standing
+  batteries hold at both builds,
+  checks failed 0 at every one:
+  RF-104 at 18 cells and 36 runs
+  (rf104_base_out.txt,
+  rf104_head_out.txt), RF-108 at 11
+  cells and 22 runs
+  (rf108_base_out.txt,
+  rf108_head_out.txt), RF-112 at 10
+  cells and 20 runs with the
+  empty-value refusal at exit 1 on
+  a 98-byte stderr
+  (rf112_base_out.txt,
+  rf112_head_out.txt), RF-117 at 10
+  cells and 20 runs with the parent
+  refusal at exit 1 on 39 bytes and
+  the case-missed refusal at exit 1
+  on 30 bytes (rf117_base_out.txt,
+  rf117_head_out.txt), RF-121 at 10
+  cells and 20 runs
+  (rf121_base_out.txt,
+  rf121_head_out.txt), and RF-126
+  at 10 cells and 20 runs with the
+  trailing separator refusal at
+  exit 2 on exactly 83 bytes and no
+  file written (rf126_base_out.txt,
+  rf126_head_out.txt). RF-131's own
+  instrument stands re-run at both
+  builds at checks failed 0
+  (rf131_base_out.txt,
+  rf131_head_out.txt), its twenty
+  cells standing inside RF-134's
+  battery besides. The flighttape
+  pin stands verified (verify23.py,
+  banked at verify23_out.txt): the
+  pin's commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  and tree afd4d7d1 stand with 50
+  blobs and no mismatches, and both
+  Cargo files carry the pin's full
+  revision. The oracle pairing
+  stands at 14 held files against
+  the oracle's commit 09b46865 with
+  no mismatches. The codepoint scan
+  (scan23.py) reads the base tree
+  at 24 files with 0 em dashes and
+  0 en dashes and the head tree at
+  24 files with 0 and 0, SCAN CLEAN
+  at both, the planted control
+  holding one em dash and one en
+  dash proven at 1 and 1 in the
+  same run (scan23_base_out.txt,
+  scan23_head_out.txt). The base
+  build's port binary stands at
+  1,687,824 bytes with sha256
+  7825d8e405e6137906f66abcd81ae98d74af172c9f583f3cd412a8475609ccca,
+  byte-identical to Round 22's base
+  and head builds; the head build's
+  binary stands accounted in
+  RF-136. No figure moved against
+  Round 22 except where RF-134's
+  repair reaches: the help
+  battery's convicted cells, which
+  are RF-134's own account and no
+  part of this composition.
