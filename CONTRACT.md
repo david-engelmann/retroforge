@@ -5760,3 +5760,117 @@ sentence is superseded for every round until that one.
   measurement, and one-line
   separator repair are the whole of
   the change.
+- RF-128. Round 22 first read PR 34 whole,
+  the Round 21 pull request. The
+  body stands at 21,921 characters:
+  the Round 21 lane's summary and
+  per-item account RF-123 to
+  RF-127, the storefront readiness
+  list with item 3 not passing at
+  that hand (the Cargo.toml
+  description field absent), the
+  Verified block, the spec
+  reference, the known deviations,
+  the disclosures, the lane's step
+  0 disposition, and the hosted CI
+  block, with CodeRabbit's
+  auto-generated release notes
+  block standing appended inside it
+  on the bot's own account. No
+  owner completion record stands
+  appended to the body, and no
+  owner landing record stands among
+  its comments. The census around
+  it at this lane's hand: 3 issue
+  comments, 0 reviews, 0 review
+  comments, every body read to its
+  end. The issue comments are the
+  trunk-io notice (7066213866, 113
+  characters, the merged notice
+  naming queue
+  05d07672-2018-47d3-9369-dcdf8bd88605);
+  the CodeRabbit shell (7066216491,
+  below); and the Round 21 lane's
+  "/trunk merge" (7066291880, 12
+  characters), which stands last,
+  so nothing stands after it to
+  disposition. PR 34 charges
+  nothing to Round 22: no
+  correction, carry, or charge for
+  this round stands in any text on
+  the pull request, and this item
+  records that in those words. The
+  step 0 form is determined here.
+  The closure item RF-127 carries
+  no step 0 account; the body's
+  step 0 disposition carries the
+  account at the final head
+  53b68269, the closure commit
+  being the chain's last commit, so
+  the account stands complete for
+  the final head in the body and no
+  remedy-form carry is owed to this
+  round. The shell's finished form,
+  read whole by the Round 21 lane
+  at its hand, stands at 11,552
+  characters (11,563 UTF-8 bytes,
+  last edited
+  2026-11-21T17:09:33Z), Run ID
+  caf9162a-a342-4cc1-91a2-048b101b0170,
+  its walkthrough and coverage at
+  the final head 53b68269 (the
+  three changed files, CONTRACT.md,
+  README.md, and src/cli.rs), no
+  actionable comments, no review,
+  and no inline findings anywhere
+  on the pull request, Merge Risk
+  Minimal, and four pre-merge
+  checks passed, the Title check
+  passing with the remark that the
+  title is long and dense with
+  round-specific labels, which
+  stands as the bot's commentary
+  under a passing check, not a
+  finding. The shell's final live
+  form at this lane's hand stands
+  at 11,554 characters (11,565
+  UTF-8 bytes, last edited
+  2026-11-21T17:12:15Z), banked
+  whole in this round's scratch, a
+  drift of 2 characters against the
+  lane's reading with no
+  substantive change, every figure
+  here stated in the drift-aware
+  form the Round 20 Minor's
+  standing lesson directs. The
+  landing is censused: PR 34 landed
+  through the Trunk queue on
+  2026-11-21 as squash commit
+  1f6887d4394c2cae4c847f1fbbeae739ca79560a
+  on main, single parent
+  b58f8d9628e38e4b618337fb6477d51e704fbcab,
+  merged at 2026-11-21T17:19:41Z,
+  its tree
+  4e246c0d30ce9f4c348a5f45de02f1e0b755fd6f
+  identical to the reviewed head
+  tree, the README on main then
+  reading 21 of 100; the hosted CI
+  on the final head stands verified
+  at this lane's hand (run
+  44928158583, push, success; run
+  44928201466, pull_request,
+  success). Main has since moved
+  once, by PR 36's storefront item
+  3 slice (squash a24c3ee0, tree
+  d77d9b97), which is this round's
+  base; main's ref at this lane's
+  hand stands at a24c3ee0. Item 3
+  stands PASSING at this lane's
+  hand, verified in its three homes
+  and not repaired: the repository
+  description, README line 3, and
+  the Cargo.toml description field
+  stand byte-identical, each 145
+  characters and 145 UTF-8 bytes,
+  PR 36 having repaired the absence
+  PR 34 recorded.
