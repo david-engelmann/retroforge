@@ -48,7 +48,7 @@ The propose command writes one JSON object. Keys are sorted and the output is by
 | Field | Meaning |
 |---|---|
 | proposal_version | The format version, 1.0 |
-| period | The span the tapes cover, from the earliest run start to the latest |
+| period | The smallest and largest run.started_at among the loaded tapes, compared as strings, or null when no tape has one |
 | proposals | The proposals, in a fixed order by tool name |
 | unattributed_rescues | Present only when some operator turns had no earlier tool call to attribute them to |
 

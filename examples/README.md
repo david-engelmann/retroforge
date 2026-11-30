@@ -16,7 +16,7 @@ $ ./examples/run.sh
 proposal file matches examples/expected-proposals.json
 ```
 
-The redo tape yields one rules edit for Bash, citing the second and third calls at seq 3 and seq 5. The rescue tape yields one rules edit for Edit, citing the two operator turns at seq 4 and seq 8. Both proposals share one period, which runs from the earliest tape start to the latest.
+The redo tape yields one rules edit for Bash, citing the second and third calls at seq 3 and seq 5. The rescue tape yields one rules edit for Edit, citing the two operator turns at seq 4 and seq 8. Both proposals share one period, which runs from the first tape start to the last.
 
 With the command installed, the same run is one line.
 
