@@ -6732,3 +6732,84 @@ sentence is superseded for every round until that one.
   paths across the round, and no
   other path, the README standing
   unchanged.
+- RF-137. The fresh surface is the
+  directory-entry surface: which
+  entries of the tapes directory
+  are read, skipped silently, or
+  excluded with a named line, a
+  surface Rounds 1 to 22 did not
+  cell, RF-94 having celled
+  regular-file names only and RF-98
+  defective contents. The surface
+  was proposed in the lane record
+  before any cell ran, and its
+  postures stand scoped to the cell
+  selection: entry kind (a regular
+  file, a subdirectory, a symlink
+  to a tape, a dangling symlink, a
+  self-loop symlink) crossed with
+  the suffix boundary (an uppercase
+  suffix, a name that is only the
+  suffix, a dotfile carrying the
+  suffix, a doubled suffix, a
+  trailing space after the suffix,
+  a name with no suffix, and a name
+  whose bytes do not decode). The
+  battery (rf137.py) cells fourteen
+  entries, E0 to E13, each beside
+  the fixed tape, whose proposal
+  stands as the control document:
+  the regular file (E0), the
+  uppercase suffix (E1), the
+  suffix-only name (E2), the
+  dotfile (E3), the doubled suffix
+  (E4), the subdirectory carrying
+  the suffix (E5), the trailing
+  space (E6), the suffixless name
+  (E7), the dangling symlink (E8),
+  the symlink to the tape (E9), the
+  undecodable name (E10), the
+  subdirectory standing alone
+  (E11), a second regular tape
+  (E12), and the self-loop symlink
+  (E13). At the base build the
+  battery stands at checks failed
+  0, 14 cells and 28 runs, and at
+  the repaired head build it stands
+  re-run whole at checks failed 0,
+  no arm disagreement found at
+  either build, so no repair rides
+  this surface and no standing cell
+  moves. The measured dispositions,
+  identical at both arms: entries
+  E1, E2, E3, E4, E6, E7, and E10
+  are passed over silently, the
+  control document standing alone
+  on stdout with stderr empty at
+  exit 0; the symlink to the tape
+  (E9) and the second regular tape
+  (E12) leave the control document
+  standing unchanged at 1,161 bytes
+  with stderr empty at exit 0, the
+  cells distinguishing neither a
+  read deduplicated against the
+  fixed tape nor a silent pass, and
+  claiming neither; the
+  subdirectory (E5) is excluded
+  with the cannot-read line naming
+  sub.json at exactly 55 bytes of
+  stderr, the dangling symlink (E8)
+  with the line naming
+  dangling.json at exactly 60
+  bytes, and the self-loop symlink
+  (E13) with the line naming
+  loop.json at exactly 56 bytes,
+  the control document standing and
+  the exit 0 in each; and the
+  subdirectory standing alone (E11)
+  is excluded the same way, leaving
+  no valid tapes, refused at exit 1
+  with the combined stderr at
+  exactly 94 bytes, the cannot-read
+  line and the 39-byte
+  no-valid-tapes line together.
