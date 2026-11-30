@@ -6109,3 +6109,143 @@ sentence is superseded for every round until that one.
   README rounds-line removal; no
   source file changes in this
   round.
+- RF-131. The help surface of the propose
+  CLI and the top-level parser was
+  measured fresh against the
+  oracle, in one battery of 20
+  cells (40 runs), the surface
+  proposed in the lane's record
+  before any cell ran. Prior rounds
+  celled the invocation shapes
+  (RF-104, whose only help cells
+  were the two single forms, V3's
+  top-level --help alone and V4's
+  propose --help alone), the output
+  destination's spelling and
+  pre-state (RF-108), the target
+  value's own spellings (RF-112),
+  the source-directory argument's
+  spelling (RF-117), the output
+  option's own spelling (RF-121),
+  and the separator token's
+  position (RF-126); no round had
+  celled the help tokens'
+  positions, forms, or competitions
+  as a battery. Each run went
+  against one fixed tape content
+  (the quickstart tape alone,
+  run1.json, 995 bytes, sha256
+  80390bc6...), whose control
+  document is the 1,161-byte
+  quickstart document, in
+  equivalent per-arm sandboxes with
+  the same relative layout. The
+  contract at every cell is exact
+  agreement on exit code, stdout
+  bytes, and stderr bytes, plus the
+  per-cell checks stated in the
+  proposal, with the exact byte
+  counts hard-asserted as constants
+  in the instrument (225, 221, 143,
+  27, 149, and 86). The cells: H0,
+  the control (propose tapes -o
+  out.json), exit 0, the written
+  file byte-identical to the
+  control document; H1, the
+  top-level long help alone
+  (--help), exit 0, the 225-byte
+  top help text on stdout; H2, the
+  top-level short help alone (-h),
+  exit 0, stdout byte-identical to
+  H1 on each arm; H3, the propose
+  long help alone (propose --help),
+  exit 0, the 221-byte propose help
+  text on stdout; H4, the propose
+  short help alone (propose -h),
+  exit 0, stdout byte-identical to
+  H3 on each arm; H5, help after
+  the source (propose tapes -h),
+  exit 0, stdout byte-identical to
+  H3, no file created; H6, help
+  before the source (propose -h
+  tapes), exit 0, stdout
+  byte-identical to H3; H7, help
+  before a complete option (propose
+  tapes --help -o out.json), exit
+  0, stdout byte-identical to H3,
+  no file created; H8, the
+  top-level help followed by a
+  command (--help propose), exit 0,
+  stdout byte-identical to H1; H9,
+  an unknown option before the help
+  token (propose --bogus -h), exit
+  0, stdout byte-identical to H3,
+  the help settling first; H10, the
+  help token before an unknown
+  option (propose -h --bogus), exit
+  0, stdout byte-identical to H3,
+  the help settling first in this
+  order also; H11, the help token
+  standing as the output option's
+  value (propose -o -h), refused at
+  exit 2 with exactly 143 bytes on
+  stderr (the expected-one-argument
+  error), no file created, the
+  token standing as an option-like
+  token and not firing as help;
+  H12, help after a complete option
+  pair with the source missing
+  (propose -o out.json -h), exit 0,
+  stdout byte-identical to H3, no
+  file created; H13, help before an
+  option whose value is missing
+  (propose -h -o), exit 0, stdout
+  byte-identical to H3; H14, help
+  after the separator (propose --
+  -h), refused at exit 1 with
+  exactly 27 bytes on stderr, the
+  line "error, not a directory,
+  -h", the token standing as the
+  source positional; H15, the glued
+  help value (propose --help=x),
+  refused at exit 2 with exactly
+  149 bytes on stderr (the
+  ignored-explicit-argument error
+  naming the value x); H16, the
+  abbreviated help (propose --hel),
+  exit 0, stdout byte-identical to
+  H3; H17, the clustered short form
+  (propose -oh out.json tapes),
+  refused at exit 2 with exactly 86
+  bytes on stderr (the top parser's
+  unrecognized-arguments line
+  naming tapes), the cluster
+  standing as the output option
+  with the glued value h, out.json
+  standing as the source, and no
+  file created; H18, help with an
+  extra positional after it
+  (propose tapes -h extra), exit 0,
+  stdout byte-identical to H3, no
+  file created; H19, the top-level
+  short help followed by a command
+  (-h propose), exit 0, stdout
+  byte-identical to H1. One top
+  help text stands across H1, H2,
+  H8, and H19 and one propose help
+  text across the eleven
+  propose-help cells, each
+  byte-identical within and across
+  arms, and every help cell's
+  sandbox holds no created file. In
+  every cell the two sides' exit
+  codes, stdout bytes, and stderr
+  bytes agree exactly, and every
+  per-cell check holds, at the base
+  build and again at the head
+  build. No disagreement anywhere
+  in the measured cells; no finding
+  in them, and no repair in this
+  round. The postures in this item
+  stand scoped to the surface's
+  cell selection.
