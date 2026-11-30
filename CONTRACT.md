@@ -6653,85 +6653,119 @@ sentence is superseded for every round until that one.
   battery's convicted cells, which
   are RF-134's own account and no
   part of this composition.
-- RF-136. The gate item stands in its
-  closure form in the closure
-  commit; its completion form,
-  carried in the completion commit,
-  names every gate bank the round
-  leaves on disk and states every
-  launch's instant in its own text,
-  codespace restart refusals
-  included, with no deferral to the
-  body. In this form the item
-  records what stands measured at
-  the closure head. Both full gates
-  stand charged to the
+- RF-136. Both full gates stand run in the
   retroforge-build codespace under
-  the rotation rule. The base gate
-  stands run: the codespace's first
-  start attempt was refused with
-  HTTP 400, too many codespaces
-  running, the refusal banked at
+  the rotation rule, the local
+  build slot standing unused as a
+  gate route this round and
+  carrying only the lane's
+  development builds. The base
+  gate: the codespace's first start
+  attempt was refused with HTTP
+  400, too many codespaces running,
+  at 2026-11-30T21:17:25Z, the
+  refusal banked at
   cs_start_refusal1.txt in the lane
   scratch, and the retry after a
   240-second wait answered; the
-  base gate launched at
+  gate launched at
   2026-11-30T21:23:07Z, the instant
   banked at
-  csbase_launch1_instant.txt, and
-  ran whole on that launch, every
-  stage at attempt 1: the probe
-  gate opened after 2 tries, the
-  work copy verified against the
-  manifest at 24 files with no bad
-  or missing paths, cargo test exit
-  0 with 48 passed (9 library, 27
-  proposals, 12 rescue), clippy
-  exit 0, fmt exit 0, the pin's
-  digest_cli suite exit 0 with 5
-  passed and the golden constant
+  csbase_launch1_instant.txt, the
+  run standing 21:23:23Z to
+  21:23:48Z, whole on that launch
+  with every stage at attempt 1:
+  the probe gate opened after 2
+  tries, the work copy verified
+  against the manifest at 24 files
+  with no bad or missing paths,
+  cargo test exit 0 with 48 passed
+  (9 library, 27 proposals, 12
+  rescue), clippy exit 0, fmt exit
+  0, the pin's digest_cli suite
+  exit 0 with 5 passed and the
+  golden constant
   cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
   present count 1, and the port
   binary at 1,687,824 bytes with
   sha256
-  7825d8e405e6137906f66abcd81ae98d74af172c9f583f3cd412a8475609ccca.
-  Its banks stand copied back into
-  the lane scratch:
-  gate_base_exits.txt at 1,207
-  bytes, gate_base_console.log at
-  374 bytes, and the eight stage
-  banks under logs/
-  (stage-base-test.log and its
-  attempt bank at 4,561 bytes each,
-  stage-base-clippy.log and its
-  attempt bank at 643 bytes each,
-  stage-base-fmt.log and its
-  attempt bank at 102 bytes each,
-  stage-base-digest.log and its
-  attempt bank at 1,045 bytes
-  each), and the binary itself
-  copied back in five base64 parts
-  banked under binparts/ and
-  verified against the remote
-  sha256. The head gate stands run
-  on the staged closure tree under
-  the same discipline, its banks
-  and launch instants named in this
-  item's completion form. The
-  codespace stands stopped after
-  each gate and verified Shutdown.
-  The local build slot stands
-  unused as a gate route this
-  round; it carried only the lane's
-  development builds. The survival
-  check stands before the pushes:
-  the recursive tree diff of the
-  staged head against current main
-  fetched fresh names CONTRACT.md
-  and src/cli.rs as the differing
-  paths across the round, and no
-  other path, the README standing
-  unchanged.
+  7825d8e405e6137906f66abcd81ae98d74af172c9f583f3cd412a8475609ccca,
+  byte-identical to Round 22's
+  builds. The head gate: a service
+  restart interrupted the lane's
+  codespace start call at about
+  21:41Z on 2026-11-30, the
+  machine's state read firsthand
+  before any retry and found
+  Available, the start having taken
+  effect, no second start issued;
+  the gate launched at
+  2026-11-30T21:44:39Z on the
+  staged closure tree, the instant
+  banked at
+  cshead_launch1_instant.txt, the
+  run standing 21:44:50Z to
+  21:45:11Z, whole on that launch
+  with every stage at attempt 1 and
+  the same dispositions at every
+  stage, the port binary at
+  1,690,800 bytes with sha256
+  c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b.
+  The codespace stands stopped
+  after each gate and verified
+  Shutdown. Every gate bank the
+  round leaves on disk stands named
+  here, all in the lane scratch:
+  the driver gate23.sh at 4,217
+  bytes; the refusal bank
+  cs_start_refusal1.txt; the launch
+  instant banks
+  csbase_launch1_instant.txt and
+  cshead_launch1_instant.txt; the
+  status banks gate_base_exits.txt
+  at 1,207 bytes and
+  gate_head_exits.txt at 1,207
+  bytes; the console banks
+  gate_base_console.log at 374
+  bytes and gate_head_console.log
+  at 374 bytes; the stage banks
+  under logs/, each stage's log and
+  its attempt bank at the same
+  size, stage-base-test.log and
+  stage-head-test.log at 4,561
+  bytes each, stage-base-clippy.log
+  and stage-head-clippy.log at 643
+  bytes each, stage-base-fmt.log
+  and stage-head-fmt.log at 102
+  bytes each, stage-base-digest.log
+  and stage-head-digest.log at
+  1,045 bytes each; and the binary
+  part banks, the base binary's
+  five parts under binparts/ at
+  540,354 bytes for parts 00 to 03
+  and 118,641 bytes for part 04,
+  and the head binary's five parts
+  under binparts-head/ at 540,354
+  bytes for parts 00 to 03 and
+  122,661 bytes for part 04, each
+  binary reassembled locally and
+  verified against its remote
+  sha256. No bank the round leaves
+  stands at zero bytes. The
+  survival check stands before the
+  pushes: the recursive tree diff
+  of the staged head against
+  current main fetched fresh at
+  48005ff0a5924c4caef5473078299c7dd7763845
+  names CONTRACT.md and src/cli.rs
+  as the differing paths across the
+  round, and no other path, the
+  README standing unchanged. The
+  gated tree is the staged closure
+  tree; the final tree differs from
+  it in this item's and RF-138's
+  texts alone, CONTRACT.md alone in
+  the completion commit.
 - RF-137. The fresh surface is the
   directory-entry surface: which
   entries of the tapes directory
@@ -6813,18 +6847,64 @@ sentence is superseded for every round until that one.
   exactly 94 bytes, the cannot-read
   line and the 39-byte
   no-valid-tapes line together.
-- RF-138. Round 23 closes. This item stands
-  in its closure-head form in the
-  closure commit; its final form,
-  carried in the completion commit,
-  carries the step 0 account whole
-  with its scoping sentence in the
-  item itself. In this form the
-  item records: the round stands at
-  23 of 100 in this CONTRACT, the
-  README carrying no change this
-  round and no rounds ledger line
-  standing re-added. The
+- RF-138. Round 23 closes at 23 of 100 in
+  this CONTRACT, the README
+  carrying no change this round and
+  no rounds ledger line standing
+  re-added. The step 0 account of
+  this item stands scoped to the
+  closure head in this form; the
+  final head's step 0 account rides
+  into Round 24's read-back item in
+  the remedy's form. Step 0 at the
+  closure head
+  8a32b0ee96fa13232f6869bd839b5979c5608096:
+  the CodeRabbit shell stood first
+  in its rate-limited form at 4,756
+  characters (4,759 UTF-8 bytes,
+  Run ID
+  e8dd4e5e-13de-4966-9daa-6787f0179061),
+  banked whole at shell41_poll1.txt
+  in the lane scratch, no review
+  run and no findings, the census
+  at that hand standing at 2 issue
+  comments, 0 reviews, and 0 review
+  comments; the lane posted the
+  manual trigger comment
+  (7294296804, 20 characters) when
+  the limit's window opened, and
+  the shell re-rendered to its
+  review form at 11,345 characters
+  (11,356 UTF-8 bytes, last edited
+  2026-11-30T22:50:00Z, Run ID
+  92e00a8e-28f7-4a5f-943c-97777449e427,
+  Merge Risk Minimal), banked whole
+  at shell41_poll2.txt and read
+  again unchanged at
+  shell41_poll3.txt, with
+  CodeRabbit's reply recording the
+  review finished (7294299222, 477
+  characters), no actionable
+  comments generated, no review,
+  and no inline findings, the
+  census at the settled hand
+  standing at 4 issue comments, 0
+  reviews, and 0 review comments.
+  No finding stands repaired and
+  none dismissed at the closure
+  head. CodeRabbit's auto-generated
+  release-notes block stands
+  appended to the pull request body
+  on the bot's own account at 575
+  characters (575 UTF-8 bytes),
+  banked verbatim at
+  coderabbit_append41.txt in the
+  lane scratch; it is stated here,
+  in the body's Step 0 section, and
+  in Known deviations, and it is
+  not carried in the body, the
+  final body standing restored
+  whole at the final re-patch. The
   environmental events of the
   round, each stated here and in
   the body: one service restart
@@ -6835,15 +6915,31 @@ sentence is superseded for every round until that one.
   standing in flight and the check
   re-run, finding formatting diffs
   in the new code only, normalized
-  by cargo fmt; and the codespace's
+  by cargo fmt; the codespace's
   first start attempt for the base
   gate was refused on the fleet
-  two-machine cap, the refusal
+  two-machine cap at
+  2026-11-30T21:17:25Z, the refusal
   banked and the retry standing
   successful, both accounted in
-  RF-136. Step 0 at this head
-  stands charged and stands
-  accounted whole in this item's
-  final form; no finding stands
-  repaired or dismissed at this
-  form.
+  RF-136; a second service restart
+  interrupted this lane's codespace
+  start call for the head gate at
+  about 21:41Z on 2026-11-30, the
+  codespace's state read firsthand
+  before any retry and found
+  Available, the start having taken
+  effect, no second start issued;
+  the first slice-push run died on
+  a credential-surrogate timeout
+  before any ref stood, the branch
+  read back absent, and the push
+  re-run whole with every tree
+  asserted equal; and the head
+  gate's port binary lost its
+  execute bit in its base64
+  copy-back, restored locally with
+  its sha256 verified unchanged
+  before the head batteries ran. No
+  other seat's codespace was
+  touched at any stage.
