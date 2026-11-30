@@ -6330,3 +6330,121 @@ sentence is superseded for every round until that one.
   final head's step 0 account rides
   into Round 23's read-back item in
   the remedy's form.
+- RF-133. Round 23 first read PR 39 whole,
+  the Round 22 pull request. The
+  body stands at 29,462 characters
+  with the owner completion record
+  appended: the Round 22 lane's
+  summary and per-item account
+  RF-128 to RF-132, the storefront
+  readiness list with item 3
+  passing, the Verified block, the
+  spec reference, the known
+  deviations, the disclosures, the
+  lane's step 0 disposition, and
+  the hosted CI block, with
+  CodeRabbit's auto-generated
+  release-notes block standing
+  appended inside it on the bot's
+  own account, and the owner's
+  completion record after it. The
+  census around it at this lane's
+  hand: 6 issue comments, 0
+  reviews, 0 review comments, every
+  body read to its end. The issue
+  comments are the trunk-io merged
+  notice (7290044868, 113
+  characters, its updated stamp
+  2026-11-30T20:28:55Z); the
+  CodeRabbit shell (7290046601,
+  below); the trigger comment
+  (7290397482, 20 characters);
+  CodeRabbit's reply recording the
+  review finished (7290400571, 477
+  characters); the Round 22 lane's
+  "/trunk merge" (7290787653, 12
+  characters); and the owner's
+  landing comment (7291308971,
+  2,569 characters), which stands
+  last. The landing is censused: PR
+  39 landed through the Trunk queue
+  on 2026-11-30 as squash commit
+  48005ff0a5924c4caef5473078299c7dd7763845
+  on main, single parent
+  a24c3ee04780262472db6fca73d03142aef9cf15,
+  its tree
+  0c7ea4bf251a7c5c28d905d40bed9b9edd0af6b1
+  identical to the reviewed head
+  tree, the final head standing at
+  64af38a2eedc0f38fd1b24e0d82c347f88a58a81
+  in six commits (e17e7921,
+  5018d315, 1d70d479, 5e3fab8c,
+  33c79c65, 64af38a2), and main's
+  ref at this lane's hand stands at
+  48005ff0. PR 39 charges Round 23
+  with seven charges, in the
+  landing comment's order, each
+  discharged or carried by name in
+  this round's items: the h-first
+  cluster repair first (RF-134);
+  this read-back, carrying the
+  final head's step 0 account in
+  the remedy's form (below); the
+  standing regression (RF-135); the
+  codespace gate with the gate item
+  naming every bank and every
+  launch instant in its own text
+  (RF-136); a fresh surface
+  (RF-137); closure with the final
+  body restored whole at the final
+  re-patch (RF-138); and item 3
+  verified PASSING, not repaired
+  (below). The standards axis's
+  three charges map onto the
+  read-back, gate, and closure
+  charges in that order; the spec
+  axis charged nothing further. The
+  final head's step 0 account,
+  carried here in the remedy's form
+  per RF-132's scoping: at the
+  final head 64af38a2 the
+  CodeRabbit shell stood in its
+  incremental form at 13,715
+  characters (13,736 UTF-8 bytes,
+  last edited 2026-11-30T20:15:51Z,
+  Run ID
+  de9f81ce-072c-4542-9353-36f7994655f9),
+  banked whole at two polls with no
+  change between them, no
+  actionable comments, no review,
+  and no inline findings, the
+  census at the final hand standing
+  at 4 issue comments, 0 reviews,
+  and 0 review comments; after the
+  lane's merge comment posted, the
+  shell re-rendered once more to
+  the closure review's form at
+  11,017 characters, last edited
+  2026-11-30T20:21:20Z, banked
+  whole at shell39_final_poll3.txt
+  in the Round 22 scratch. The
+  shell's live form at this lane's
+  hand stands at 11,017 characters
+  (11,036 UTF-8 bytes, last edited
+  2026-11-30T20:21:20Z, Run ID
+  628493c7-0166-44f2-aad9-53a60fcc9349,
+  Merge Risk Minimal, no actionable
+  comments), banked whole in this
+  round's scratch at
+  shell39_live_at23.txt and
+  verified byte-identical to the
+  Round 22 lane's poll bank, so no
+  drift stands between the citing
+  hands. Item 3 stands PASSING at
+  this lane's hand, verified in its
+  three homes and not repaired: the
+  repository description, README
+  line 3, and the Cargo.toml
+  description field stand
+  byte-identical, each 145
+  characters and 145 UTF-8 bytes.
