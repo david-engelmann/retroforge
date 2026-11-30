@@ -6249,3 +6249,36 @@ sentence is superseded for every round until that one.
   round. The postures in this item
   stand scoped to the surface's
   cell selection.
+- RF-132. Closure. This round closes at 22
+  of 100, the count recorded here
+  in the CONTRACT, which is a
+  record, not a README. The README
+  rounds line stands removed in the
+  commit carrying this item: the
+  Status paragraph's two closing
+  sentences, the one recording the
+  count and the one stating its
+  counting rule, are deleted whole,
+  and the paragraph ends at the
+  adapter sentence. The removal
+  follows the fleet ruling of
+  2026-11-30 (the DECISION notice
+  at fleet-records 7d1432e0, item
+  7): rounds ledger lines move out
+  of READMEs fleet-wide under the
+  copy bar, and the counters live
+  in the records instead. Item 3
+  stands PASSING, verified again in
+  its three homes at this round's
+  hand (RF-128), not repaired. This
+  item's account of step 0 stands
+  scoped to the closure head in
+  this form; the final head's step
+  0 account rides into Round 23's
+  read-back item in the remedy's
+  form. This round's read-back,
+  standing regression, codespace
+  gate, and help surface
+  measurement are the whole of the
+  change; no code change stands in
+  this round.
