@@ -6330,3 +6330,616 @@ sentence is superseded for every round until that one.
   final head's step 0 account rides
   into Round 23's read-back item in
   the remedy's form.
+- RF-133. Round 23 first read PR 39 whole,
+  the Round 22 pull request. The
+  body stands at 29,462 characters
+  with the owner completion record
+  appended: the Round 22 lane's
+  summary and per-item account
+  RF-128 to RF-132, the storefront
+  readiness list with item 3
+  passing, the Verified block, the
+  spec reference, the known
+  deviations, the disclosures, the
+  lane's step 0 disposition, and
+  the hosted CI block, with
+  CodeRabbit's auto-generated
+  release-notes block standing
+  appended inside it on the bot's
+  own account, and the owner's
+  completion record after it. The
+  census around it at this lane's
+  hand: 6 issue comments, 0
+  reviews, 0 review comments, every
+  body read to its end. The issue
+  comments are the trunk-io merged
+  notice (7290044868, 113
+  characters, its updated stamp
+  2026-11-30T20:28:55Z); the
+  CodeRabbit shell (7290046601,
+  below); the trigger comment
+  (7290397482, 20 characters);
+  CodeRabbit's reply recording the
+  review finished (7290400571, 477
+  characters); the Round 22 lane's
+  "/trunk merge" (7290787653, 12
+  characters); and the owner's
+  landing comment (7291308971,
+  2,569 characters), which stands
+  last. The landing is censused: PR
+  39 landed through the Trunk queue
+  on 2026-11-30 as squash commit
+  48005ff0a5924c4caef5473078299c7dd7763845
+  on main, single parent
+  a24c3ee04780262472db6fca73d03142aef9cf15,
+  its tree
+  0c7ea4bf251a7c5c28d905d40bed9b9edd0af6b1
+  identical to the reviewed head
+  tree, the final head standing at
+  64af38a2eedc0f38fd1b24e0d82c347f88a58a81
+  in six commits (e17e7921,
+  5018d315, 1d70d479, 5e3fab8c,
+  33c79c65, 64af38a2), and main's
+  ref at this lane's hand stands at
+  48005ff0. PR 39 charges Round 23
+  with seven charges, in the
+  landing comment's order, each
+  discharged or carried by name in
+  this round's items: the h-first
+  cluster repair first (RF-134);
+  this read-back, carrying the
+  final head's step 0 account in
+  the remedy's form (below); the
+  standing regression (RF-135); the
+  codespace gate with the gate item
+  naming every bank and every
+  launch instant in its own text
+  (RF-136); a fresh surface
+  (RF-137); closure with the final
+  body restored whole at the final
+  re-patch (RF-138); and item 3
+  verified PASSING, not repaired
+  (below). The standards axis's
+  three charges map onto the
+  read-back, gate, and closure
+  charges in that order; the spec
+  axis charged nothing further. The
+  final head's step 0 account,
+  carried here in the remedy's form
+  per RF-132's scoping: at the
+  final head 64af38a2 the
+  CodeRabbit shell stood in its
+  incremental form at 13,715
+  characters (13,736 UTF-8 bytes,
+  last edited 2026-11-30T20:15:51Z,
+  Run ID
+  de9f81ce-072c-4542-9353-36f7994655f9),
+  banked whole at two polls with no
+  change between them, no
+  actionable comments, no review,
+  and no inline findings, the
+  census at the final hand standing
+  at 4 issue comments, 0 reviews,
+  and 0 review comments; after the
+  lane's merge comment posted, the
+  shell re-rendered once more to
+  the closure review's form at
+  11,017 characters, last edited
+  2026-11-30T20:21:20Z, banked
+  whole at shell39_final_poll3.txt
+  in the Round 22 scratch. The
+  shell's live form at this lane's
+  hand stands at 11,017 characters
+  (11,036 UTF-8 bytes, last edited
+  2026-11-30T20:21:20Z, Run ID
+  628493c7-0166-44f2-aad9-53a60fcc9349,
+  Merge Risk Minimal, no actionable
+  comments), banked whole in this
+  round's scratch at
+  shell39_live_at23.txt and
+  verified byte-identical to the
+  Round 22 lane's poll bank, so no
+  drift stands between the citing
+  hands. Item 3 stands PASSING at
+  this lane's hand, verified in its
+  three homes and not repaired: the
+  repository description, README
+  line 3, and the Cargo.toml
+  description field stand
+  byte-identical, each 145
+  characters and 145 UTF-8 bytes.
+- RF-134. The h-first short-cluster class
+  stands celled at both parsers and
+  the port repaired to the oracle's
+  readings, discharging the Round
+  22 red team's Major, which
+  convicted the class uncelled by
+  RF-131: RF-131 celled the
+  clustered short form only in the
+  o-first order (H17) and the glued
+  long form (H15). The class is a
+  short token whose first cluster
+  character is h, and the readings
+  stand derived from the oracle's
+  own parser before any repair: the
+  help action stands first in the
+  cluster's action list and fires
+  as the walk reaches it, ahead of
+  any extra the tail would make,
+  unless a segment of the walk
+  refuses first; an equals sign or
+  a dash standing immediately after
+  a walked h is that h's ignored
+  explicit argument, and an -o
+  segment at the cluster's end
+  whose value is not in reach
+  raises the expected-one-argument
+  error while the cluster is
+  consumed, before the help runs.
+  The repair is confined to
+  src/cli.rs: a help-walk function
+  carrying those readings, called
+  from the propose parser's cluster
+  branch for h-first clusters and
+  from the top parser's help action
+  for h-first short tokens, no
+  other parser path touched, no
+  help text, usage text, or error
+  phrase changed. The battery
+  (rf134.py) carries RF-131's
+  twenty cells verbatim and adds
+  thirty-four class cells, K1 to
+  K34: at the propose parser, one
+  trailing letter (K1), several
+  trailing letters (K2), trailing
+  punctuation (K3, K4), the equals
+  form with a value (K5), without a
+  value (K6), and with a longer
+  value (K7), the dash tails (K8,
+  K9), a walked second h with an
+  equals tail (K10, K11) and with a
+  trailing letter (K12), a trailing
+  letter before a second h (K13),
+  the -o segment at the end with no
+  value in reach (K14), with a
+  value in reach (K15), and with an
+  option in reach (K16), the
+  h-first token after the source
+  (K17), before the source (K18),
+  and after an unknown option
+  (K19), and the -o segment
+  mid-cluster with its value glued
+  (K20); at the top parser, the
+  trailing-letter,
+  trailing-punctuation, equals, and
+  dash forms (K21 to K29) and the
+  -o segment standing as an extra
+  (K30); and the controls, an
+  unknown character first at both
+  parsers (K31, K33), an unknown
+  token alone (K32), and the
+  o-first cluster (K34). At the
+  unrepaired base build the battery
+  disagrees at exactly the
+  twenty-two convicted cells (K1 to
+  K13, K17 to K19, K24 to K29), 44
+  checks failed, every oracle-side
+  check passing: the propose help
+  cells print the 221-byte propose
+  help on the oracle where the port
+  gave the 148-byte
+  required-arguments error or the
+  84-byte unrecognized-arguments
+  line, the equals and dash cells
+  draw the oracle's
+  ignored-explicit-argument
+  refusals (149, 148, 151, 150, and
+  150 bytes at the propose parser,
+  the 148-byte form naming the
+  empty string where the port's 148
+  bytes named the missing source
+  instead, the texts differing at
+  the same size), and the top
+  parser's equals and dash cells
+  draw its refusals (106, 105, 108,
+  107, 107, and 106 bytes) where
+  the port printed the 225-byte top
+  help. At the repaired head build
+  the battery stands re-run whole
+  at checks failed 0: 54 cells, 108
+  runs, exact agreement on exit
+  code, stdout bytes, and stderr
+  bytes at every cell, the error
+  cells' stderr byte-identical to
+  the oracle's text, not only its
+  size. The help battery whole
+  therefore stands re-run at the
+  repaired head in this item's
+  instrument, and RF-131's own
+  instrument stands re-run in the
+  standing regression (RF-135) at
+  the same dispositions as Round
+  22. No standing battery cell
+  moved: the repair reaches only
+  tokens whose first cluster
+  character is h, and every battery
+  that cells such a token (RF-131's
+  H4, H6, H13, and H17 forms among
+  them) stands at its contracted
+  disposition at both builds.
+- RF-135. The standing regression stands
+  re-run in the composition RF-129
+  established, every figure banked
+  under its own file at launch
+  time, at this round's own base
+  build and at the repaired head
+  build. The Quickstart captures
+  (rf103.py, banked at
+  rf103_base_out.txt and
+  rf103_head_out.txt) hold at both
+  builds: the item 5 form stands as
+  a 147-byte document, the item 6
+  stdout form as a 1,161-byte
+  document, and the item 6 landed
+  form as a written file of 1,161
+  bytes, the control document
+  standing as the fixed tape's
+  proposal at both arms; the Usage
+  capture stands not separately
+  re-run, its exclusion line
+  standing measured in RF-98 X1 and
+  RF-108 W10. The six standing
+  batteries hold at both builds,
+  checks failed 0 at every one:
+  RF-104 at 18 cells and 36 runs
+  (rf104_base_out.txt,
+  rf104_head_out.txt), RF-108 at 11
+  cells and 22 runs
+  (rf108_base_out.txt,
+  rf108_head_out.txt), RF-112 at 10
+  cells and 20 runs with the
+  empty-value refusal at exit 1 on
+  a 98-byte stderr
+  (rf112_base_out.txt,
+  rf112_head_out.txt), RF-117 at 10
+  cells and 20 runs with the parent
+  refusal at exit 1 on 39 bytes and
+  the case-missed refusal at exit 1
+  on 30 bytes (rf117_base_out.txt,
+  rf117_head_out.txt), RF-121 at 10
+  cells and 20 runs
+  (rf121_base_out.txt,
+  rf121_head_out.txt), and RF-126
+  at 10 cells and 20 runs with the
+  trailing separator refusal at
+  exit 2 on exactly 83 bytes and no
+  file written (rf126_base_out.txt,
+  rf126_head_out.txt). RF-131's own
+  instrument stands re-run at both
+  builds at checks failed 0
+  (rf131_base_out.txt,
+  rf131_head_out.txt), its twenty
+  cells standing inside RF-134's
+  battery besides. The flighttape
+  pin stands verified (verify23.py,
+  banked at verify23_out.txt): the
+  pin's commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  and tree afd4d7d1 stand with 50
+  blobs and no mismatches, and both
+  Cargo files carry the pin's full
+  revision. The oracle pairing
+  stands at 14 held files against
+  the oracle's commit 09b46865 with
+  no mismatches. The codepoint scan
+  (scan23.py) reads the base tree
+  at 24 files with 0 em dashes and
+  0 en dashes and the head tree at
+  24 files with 0 and 0, SCAN CLEAN
+  at both, the planted control
+  holding one em dash and one en
+  dash proven at 1 and 1 in the
+  same run (scan23_base_out.txt,
+  scan23_head_out.txt). The base
+  build's port binary stands at
+  1,687,824 bytes with sha256
+  7825d8e405e6137906f66abcd81ae98d74af172c9f583f3cd412a8475609ccca,
+  byte-identical to Round 22's base
+  and head builds; the head build's
+  binary stands accounted in
+  RF-136. No figure moved against
+  Round 22 except where RF-134's
+  repair reaches: the help
+  battery's convicted cells, which
+  are RF-134's own account and no
+  part of this composition.
+- RF-136. Both full gates stand run in the
+  retroforge-build codespace under
+  the rotation rule, the local
+  build slot standing unused as a
+  gate route this round and
+  carrying only the lane's
+  development builds. The base
+  gate: the codespace's first start
+  attempt was refused with HTTP
+  400, too many codespaces running,
+  at 2026-11-30T21:17:25Z, the
+  refusal banked at
+  cs_start_refusal1.txt in the lane
+  scratch, and the retry after a
+  240-second wait answered; the
+  gate launched at
+  2026-11-30T21:23:07Z, the instant
+  banked at
+  csbase_launch1_instant.txt, the
+  run standing 21:23:23Z to
+  21:23:48Z, whole on that launch
+  with every stage at attempt 1:
+  the probe gate opened after 2
+  tries, the work copy verified
+  against the manifest at 24 files
+  with no bad or missing paths,
+  cargo test exit 0 with 48 passed
+  (9 library, 27 proposals, 12
+  rescue), clippy exit 0, fmt exit
+  0, the pin's digest_cli suite
+  exit 0 with 5 passed and the
+  golden constant
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  present count 1, and the port
+  binary at 1,687,824 bytes with
+  sha256
+  7825d8e405e6137906f66abcd81ae98d74af172c9f583f3cd412a8475609ccca,
+  byte-identical to Round 22's
+  builds. The head gate: a service
+  restart interrupted the lane's
+  codespace start call at about
+  21:41Z on 2026-11-30, the
+  machine's state read firsthand
+  before any retry and found
+  Available, the start having taken
+  effect, no second start issued;
+  the gate launched at
+  2026-11-30T21:44:39Z on the
+  staged closure tree, the instant
+  banked at
+  cshead_launch1_instant.txt, the
+  run standing 21:44:50Z to
+  21:45:11Z, whole on that launch
+  with every stage at attempt 1 and
+  the same dispositions at every
+  stage, the port binary at
+  1,690,800 bytes with sha256
+  c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b.
+  The codespace stands stopped
+  after each gate and verified
+  Shutdown. Every gate bank the
+  round leaves on disk stands named
+  here, all in the lane scratch:
+  the driver gate23.sh at 4,217
+  bytes; the refusal bank
+  cs_start_refusal1.txt; the launch
+  instant banks
+  csbase_launch1_instant.txt and
+  cshead_launch1_instant.txt; the
+  status banks gate_base_exits.txt
+  at 1,207 bytes and
+  gate_head_exits.txt at 1,207
+  bytes; the console banks
+  gate_base_console.log at 374
+  bytes and gate_head_console.log
+  at 374 bytes; the stage banks
+  under logs/, each stage's log and
+  its attempt bank at the same
+  size, stage-base-test.log and
+  stage-head-test.log at 4,561
+  bytes each, stage-base-clippy.log
+  and stage-head-clippy.log at 643
+  bytes each, stage-base-fmt.log
+  and stage-head-fmt.log at 102
+  bytes each, stage-base-digest.log
+  and stage-head-digest.log at
+  1,045 bytes each; and the binary
+  part banks, the base binary's
+  five parts under binparts/ at
+  540,354 bytes for parts 00 to 03
+  and 118,641 bytes for part 04,
+  and the head binary's five parts
+  under binparts-head/ at 540,354
+  bytes for parts 00 to 03 and
+  122,661 bytes for part 04, each
+  binary reassembled locally and
+  verified against its remote
+  sha256. No bank the round leaves
+  stands at zero bytes. The
+  survival check stands before the
+  pushes: the recursive tree diff
+  of the staged head against
+  current main fetched fresh at
+  48005ff0a5924c4caef5473078299c7dd7763845
+  names CONTRACT.md and src/cli.rs
+  as the differing paths across the
+  round, and no other path, the
+  README standing unchanged. The
+  gated tree is the staged closure
+  tree; the final tree differs from
+  it in this item's and RF-138's
+  texts alone, CONTRACT.md alone in
+  the completion commit.
+- RF-137. The fresh surface is the
+  directory-entry surface: which
+  entries of the tapes directory
+  are read, skipped silently, or
+  excluded with a named line, a
+  surface Rounds 1 to 22 did not
+  cell, RF-94 having celled
+  regular-file names only and RF-98
+  defective contents. The surface
+  was proposed in the lane record
+  before any cell ran, and its
+  postures stand scoped to the cell
+  selection: entry kind (a regular
+  file, a subdirectory, a symlink
+  to a tape, a dangling symlink, a
+  self-loop symlink) crossed with
+  the suffix boundary (an uppercase
+  suffix, a name that is only the
+  suffix, a dotfile carrying the
+  suffix, a doubled suffix, a
+  trailing space after the suffix,
+  a name with no suffix, and a name
+  whose bytes do not decode). The
+  battery (rf137.py) cells fourteen
+  entries, E0 to E13, each beside
+  the fixed tape, whose proposal
+  stands as the control document:
+  the regular file (E0), the
+  uppercase suffix (E1), the
+  suffix-only name (E2), the
+  dotfile (E3), the doubled suffix
+  (E4), the subdirectory carrying
+  the suffix (E5), the trailing
+  space (E6), the suffixless name
+  (E7), the dangling symlink (E8),
+  the symlink to the tape (E9), the
+  undecodable name (E10), the
+  subdirectory standing alone
+  (E11), a second regular tape
+  (E12), and the self-loop symlink
+  (E13). At the base build the
+  battery stands at checks failed
+  0, 14 cells and 28 runs, and at
+  the repaired head build it stands
+  re-run whole at checks failed 0,
+  no arm disagreement found at
+  either build, so no repair rides
+  this surface and no standing cell
+  moves. The measured dispositions,
+  identical at both arms: entries
+  E1, E2, E3, E4, E6, E7, and E10
+  are passed over silently, the
+  control document standing alone
+  on stdout with stderr empty at
+  exit 0; the symlink to the tape
+  (E9) and the second regular tape
+  (E12) leave the control document
+  standing unchanged at 1,161 bytes
+  with stderr empty at exit 0, the
+  cells distinguishing neither a
+  read deduplicated against the
+  fixed tape nor a silent pass, and
+  claiming neither; the
+  subdirectory (E5) is excluded
+  with the cannot-read line naming
+  sub.json at exactly 55 bytes of
+  stderr, the dangling symlink (E8)
+  with the line naming
+  dangling.json at exactly 60
+  bytes, and the self-loop symlink
+  (E13) with the line naming
+  loop.json at exactly 56 bytes,
+  the control document standing and
+  the exit 0 in each; and the
+  subdirectory standing alone (E11)
+  is excluded the same way, leaving
+  no valid tapes, refused at exit 1
+  with the combined stderr at
+  exactly 94 bytes, the cannot-read
+  line and the 39-byte
+  no-valid-tapes line together.
+- RF-138. Round 23 closes at 23 of 100 in
+  this CONTRACT, the README
+  carrying no change this round and
+  no rounds ledger line standing
+  re-added. The step 0 account of
+  this item stands scoped to the
+  closure head in this form; the
+  final head's step 0 account rides
+  into Round 24's read-back item in
+  the remedy's form. Step 0 at the
+  closure head
+  8a32b0ee96fa13232f6869bd839b5979c5608096:
+  the CodeRabbit shell stood first
+  in its rate-limited form at 4,756
+  characters (4,759 UTF-8 bytes,
+  Run ID
+  e8dd4e5e-13de-4966-9daa-6787f0179061),
+  banked whole at shell41_poll1.txt
+  in the lane scratch, no review
+  run and no findings, the census
+  at that hand standing at 2 issue
+  comments, 0 reviews, and 0 review
+  comments; the lane posted the
+  manual trigger comment
+  (7294296804, 20 characters) when
+  the limit's window opened, and
+  the shell re-rendered to its
+  review form at 11,345 characters
+  (11,356 UTF-8 bytes, last edited
+  2026-11-30T22:50:00Z, Run ID
+  92e00a8e-28f7-4a5f-943c-97777449e427,
+  Merge Risk Minimal), banked whole
+  at shell41_poll2.txt and read
+  again unchanged at
+  shell41_poll3.txt, with
+  CodeRabbit's reply recording the
+  review finished (7294299222, 477
+  characters), no actionable
+  comments generated, no review,
+  and no inline findings, the
+  census at the settled hand
+  standing at 4 issue comments, 0
+  reviews, and 0 review comments.
+  No finding stands repaired and
+  none dismissed at the closure
+  head. CodeRabbit's auto-generated
+  release-notes block stands
+  appended to the pull request body
+  on the bot's own account at 575
+  characters (575 UTF-8 bytes),
+  banked verbatim at
+  coderabbit_append41.txt in the
+  lane scratch; it is stated here,
+  in the body's Step 0 section, and
+  in Known deviations, and it is
+  not carried in the body, the
+  final body standing restored
+  whole at the final re-patch. The
+  environmental events of the
+  round, each stated here and in
+  the body: one service restart
+  interrupted this lane's first
+  cargo fmt check call on
+  2026-11-30 at about 15:47 EST,
+  its effects checked with no write
+  standing in flight and the check
+  re-run, finding formatting diffs
+  in the new code only, normalized
+  by cargo fmt; the codespace's
+  first start attempt for the base
+  gate was refused on the fleet
+  two-machine cap at
+  2026-11-30T21:17:25Z, the refusal
+  banked and the retry standing
+  successful, both accounted in
+  RF-136; a second service restart
+  interrupted this lane's codespace
+  start call for the head gate at
+  about 21:41Z on 2026-11-30, the
+  codespace's state read firsthand
+  before any retry and found
+  Available, the start having taken
+  effect, no second start issued;
+  the first slice-push run died on
+  a credential-surrogate timeout
+  before any ref stood, the branch
+  read back absent, and the push
+  re-run whole with every tree
+  asserted equal; and the head
+  gate's port binary lost its
+  execute bit in its base64
+  copy-back, restored locally with
+  its sha256 verified unchanged
+  before the head batteries ran. No
+  other seat's codespace was
+  touched at any stage.
