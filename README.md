@@ -22,6 +22,28 @@ $ retroforge propose tapes
 
 The fixture tape carries no repeated failure, so its proposal list is empty. The quickstart builds a tape that does.
 
+## Scope
+
+| Retroforge does | Retroforge does not |
+|---|---|
+| Read flighttape tapes at format version 1.0 from one directory | Read raw harness session files |
+| Find repeated failed tool calls and operator turns that follow agent work | Score whether a change worked, which touchstone does |
+| Write one proposal file, to stdout or to the path given with -o | Apply any edit to a rules file, hook, or roster |
+| Cite at least two tape moments behind every proposal | Write a proposal whose citations do not resolve |
+| Emit rules-edit proposals | Emit hook-change or roster-note proposals yet, though the file format has room for them |
+
+## Related tools
+
+- [flighttape](https://github.com/david-engelmann/flighttape) records each agent run as one tape, the input retroforge reads.
+- [touchstone](https://github.com/david-engelmann/touchstone) keeps the experiment registry that each proposal's registry stub points to.
+
+## Documentation
+
+- [How it works](docs/how-it-works.md) covers tape loading, redo and rescue moments, and the thresholds.
+- [The proposal file](docs/proposal-file.md) lists every field retroforge writes.
+- [Examples](examples/README.md) holds two tapes, their expected proposal file, and a script that checks it.
+- [Docs index](docs/README.md) lists every page.
+
 ## Install
 
 A Rust toolchain and Git are the prerequisites. Clone the repo and install the command from it.

@@ -1,0 +1,31 @@
+# How it works
+
+Retroforge runs one pass over a directory of tapes and writes one proposal file. It never edits the files it reads.
+
+## Reading the directory
+
+The propose command lists the directory, sorts the entries by name, and reads every file whose name ends in .json. Each file must be a flighttape tape at format version 1.0. A file that fails to parse or fails the tape checks is excluded, and its reason goes to stderr as a line that starts with error and names the file. The run carries on with the tapes that remain. When no tape is left, nothing is written and the command exits 1.
+
+Each tape is identified by its digest, a SHA-256 over its canonical form. Citations name tapes by this digest, so a tape keeps its identity when the file is renamed or reformatted. Two files holding the same tape count once.
+
+## Redo moments
+
+A redo moment is a tool call whose tool and input match an earlier call in the same tape, where a tool result marked as an error answered that earlier call. Inputs are compared in canonical form, so key order does not matter. The moment is recorded at the later call's seq.
+
+When one tool collects two or more redo moments across the whole directory, retroforge emits one rules edit for that tool, with id rules-edit followed by the tool name. It cites every redo moment for the tool, each as a tool_call citation.
+
+## Rescue moments
+
+A rescue moment is an operator turn that arrives after the agent has acted. Only main chain events count, so events marked as sidechain are skipped. The first user message in a tape is never a rescue. After that, a user message is a rescue when a tool call or an assistant message came between it and the previous user message. The rescue is attributed to the most recent tool call before it.
+
+When one tool collects two or more rescue moments across the directory, retroforge emits one rules edit with id rules-edit-rescue followed by the tool name. It cites every rescue for the tool, each as a message citation. A rescue with no earlier tool call cannot be attributed. It adds to an unattributed_rescues count in the document and produces no proposal.
+
+## Period and registry stub
+
+The period runs from the earliest run.started_at among the loaded tapes to the latest. Every proposal carries a registry stub with that period as its baseline and an experiment id. The id is exp followed by the first 16 hex digits of a digest over the proposal's type, target, hunk, rationale, citations, and baseline period. The same input always gives the same id.
+
+## Output
+
+The document goes to stdout, or with -o to the named path. A file written with -o goes through a sibling temporary file and is then moved into place, so a failed write leaves the earlier file as it was. The command refuses an output path that names one of the input tapes. Every citation is checked against the loaded tapes before anything is written.
+
+Proposal types in the file format are rules-edit, hook-change, and roster-note. The propose command emits rules-edit proposals today.
