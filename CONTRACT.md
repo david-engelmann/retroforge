@@ -6448,3 +6448,122 @@ sentence is superseded for every round until that one.
   description field stand
   byte-identical, each 145
   characters and 145 UTF-8 bytes.
+- RF-134. The h-first short-cluster class
+  stands celled at both parsers and
+  the port repaired to the oracle's
+  readings, discharging the Round
+  22 red team's Major, which
+  convicted the class uncelled by
+  RF-131: RF-131 celled the
+  clustered short form only in the
+  o-first order (H17) and the glued
+  long form (H15). The class is a
+  short token whose first cluster
+  character is h, and the readings
+  stand derived from the oracle's
+  own parser before any repair: the
+  help action stands first in the
+  cluster's action list and fires
+  as the walk reaches it, ahead of
+  any extra the tail would make,
+  unless a segment of the walk
+  refuses first; an equals sign or
+  a dash standing immediately after
+  a walked h is that h's ignored
+  explicit argument, and an -o
+  segment at the cluster's end
+  whose value is not in reach
+  raises the expected-one-argument
+  error while the cluster is
+  consumed, before the help runs.
+  The repair is confined to
+  src/cli.rs: a help-walk function
+  carrying those readings, called
+  from the propose parser's cluster
+  branch for h-first clusters and
+  from the top parser's help action
+  for h-first short tokens, no
+  other parser path touched, no
+  help text, usage text, or error
+  phrase changed. The battery
+  (rf134.py) carries RF-131's
+  twenty cells verbatim and adds
+  thirty-four class cells, K1 to
+  K34: at the propose parser, one
+  trailing letter (K1), several
+  trailing letters (K2), trailing
+  punctuation (K3, K4), the equals
+  form with a value (K5), without a
+  value (K6), and with a longer
+  value (K7), the dash tails (K8,
+  K9), a walked second h with an
+  equals tail (K10, K11) and with a
+  trailing letter (K12), a trailing
+  letter before a second h (K13),
+  the -o segment at the end with no
+  value in reach (K14), with a
+  value in reach (K15), and with an
+  option in reach (K16), the
+  h-first token after the source
+  (K17), before the source (K18),
+  and after an unknown option
+  (K19), and the -o segment
+  mid-cluster with its value glued
+  (K20); at the top parser, the
+  trailing-letter,
+  trailing-punctuation, equals, and
+  dash forms (K21 to K29) and the
+  -o segment standing as an extra
+  (K30); and the controls, an
+  unknown character first at both
+  parsers (K31, K33), an unknown
+  token alone (K32), and the
+  o-first cluster (K34). At the
+  unrepaired base build the battery
+  disagrees at exactly the
+  twenty-two convicted cells (K1 to
+  K13, K17 to K19, K24 to K29), 44
+  checks failed, every oracle-side
+  check passing: the propose help
+  cells print the 221-byte propose
+  help on the oracle where the port
+  gave the 148-byte
+  required-arguments error or the
+  84-byte unrecognized-arguments
+  line, the equals and dash cells
+  draw the oracle's
+  ignored-explicit-argument
+  refusals (149, 148, 151, 150, and
+  150 bytes at the propose parser,
+  the 148-byte form naming the
+  empty string where the port's 148
+  bytes named the missing source
+  instead, the texts differing at
+  the same size), and the top
+  parser's equals and dash cells
+  draw its refusals (106, 105, 108,
+  107, 107, and 106 bytes) where
+  the port printed the 225-byte top
+  help. At the repaired head build
+  the battery stands re-run whole
+  at checks failed 0: 54 cells, 108
+  runs, exact agreement on exit
+  code, stdout bytes, and stderr
+  bytes at every cell, the error
+  cells' stderr byte-identical to
+  the oracle's text, not only its
+  size. The help battery whole
+  therefore stands re-run at the
+  repaired head in this item's
+  instrument, and RF-131's own
+  instrument stands re-run in the
+  standing regression (RF-135) at
+  the same dispositions as Round
+  22. No standing battery cell
+  moved: the repair reaches only
+  tokens whose first cluster
+  character is h, and every battery
+  that cells such a token (RF-131's
+  H4, H6, H13, and H17 forms among
+  them) stands at its contracted
+  disposition at both builds.
