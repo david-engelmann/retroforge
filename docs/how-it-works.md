@@ -4,15 +4,15 @@ Retroforge runs one pass over a directory of tapes and writes one proposal file.
 
 ## Reading the directory
 
-The propose command lists the directory, sorts the entries by name, and reads every file whose name ends in .json. Each file must be a flighttape tape at format version 1.0. A file that fails to parse or fails the tape checks is excluded, and its reason goes to stderr as a line that starts with error and names the file. The run carries on with the tapes that remain. When no tape is left, nothing is written and the command exits 1.
+The propose command lists the directory, sorts the entries by name, and reads every file whose name ends in .json with at least one character before the dot, so a file named exactly .json is skipped. Each file must be a flighttape tape at format version 1.0. A file that fails to parse or fails the tape checks is excluded, and its reason goes to stderr as a line that starts with error and names the file. The run carries on with the tapes that remain. When no tape is left, nothing is written and the command exits 1.
 
 Each tape is identified by its digest, a SHA-256 over its canonical form. Citations name tapes by this digest, so a tape keeps its identity when the file is renamed or reformatted. Two files holding the same tape count once.
 
 ## Redo moments
 
-A redo moment is a tool call whose tool and input match an earlier call in the same tape, where a tool result marked as an error answered that earlier call. Inputs are compared in canonical form, so key order does not matter. The moment is recorded at the later call's seq.
+A redo moment is a tool call whose tool and input match an earlier call in the same tape, where a tool result marked as an error answered that earlier call before the later call was made. A matching call made before the error result arrives is not a redo. Inputs are compared in canonical form, so key order does not matter. The moment is recorded at the later call's seq.
 
-When one tool collects two or more redo moments across the whole directory, retroforge emits one rules edit for that tool, with id rules-edit followed by the tool name. It cites every redo moment for the tool, each as a tool_call citation. When an id is already taken in the same file, the later proposal gets a dash and the first eight characters of its experiment id appended.
+When one tool collects two or more redo moments across the whole directory, retroforge emits one rules edit for that tool, with id rules-edit followed by the tool name. It cites every redo moment for the tool, each as a tool_call citation. When an id is already taken in the same file, the later proposal gets a dash and the first eight characters of its experiment id after the exp prefix appended, so exp-1234567890abcdef gives the suffix -12345678.
 
 ## Rescue moments
 
