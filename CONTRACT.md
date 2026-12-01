@@ -10611,3 +10611,96 @@ sentence is superseded for every round until that one.
   forms, and the absent key, and
   no reading stands claimed for a
   class the cells do not carry.
+- RF-164. Round 28 closes the
+  round at 28 of 100. Its delta
+  against main 83085889 stands
+  confined to CONTRACT.md: five
+  slice commits carrying RF-160
+  through RF-164 in their staged
+  order, this item standing in
+  its closure-head form in the
+  fifth, and no README change
+  rides the round. The round's
+  environmental events stand to
+  the closure head as follows.
+  The GitHub rate stood checked
+  once before the read-back batch
+  (the fetch script's own read,
+  standing in its console
+  output), and no rate-limit
+  event stands at any stage to
+  the closure head. The original
+  build lane died in a daemon
+  restart at about
+  2026-12-01T07:22Z, mid-run of
+  the base regression, its
+  scratch frozen from 07:21Z; the
+  bench owner verified the freeze
+  at 07:26Z and reseated the
+  round to a first completion
+  lane at about 07:27Z. That
+  lane's remainder driver re-ran
+  whole the two base outputs the
+  restart had cut (rf134 and
+  rf137, each preserved first
+  under a partial bank,
+  rf134_base_out_partial1.txt at
+  2,562 bytes and
+  rf137_base_out_partial1.txt at
+  331 bytes), and the interrupted
+  rest launch's driver log stands
+  at zero bytes at
+  run_base28_rest_driver.log as
+  the event's bank. The first
+  completion lane died on a
+  compaction timeout at
+  2026-12-01T08:11Z, its scratch
+  frozen from 08:05Z, after the
+  codespace start loop it drove
+  stood refused at twenty
+  attempts on the fleet cap
+  (attempts 1 to 20, from
+  2026-12-01T07:42:33Z) and
+  answered attempt 21 at
+  2026-12-01T08:04:53Z. A first
+  seating of the second
+  completion brief failed at
+  bootstrap on a database write
+  admission timeout and never
+  ran; the second completion lane
+  seated at about
+  2026-12-01T08:19Z verified the
+  codespace Available at 08:22Z,
+  ran the base gate whole on
+  launch 1, copied the binary
+  parts back, and issued the
+  stop, and then ended at about
+  2026-12-01T08:32Z without
+  delivering its report; the
+  round stands reseated to a
+  third completion lane, which
+  verified the standing banks
+  before re-running anything and
+  verified the codespace Shutdown
+  at its own hand. The base gate
+  stands run whole on launch 1 as
+  RF-162 records, the machine
+  stopped at its finish. The
+  standing regression and the
+  fresh surface stand run whole
+  at the base build, their checks
+  computed live from the runs and
+  none failing. No EDQUOT
+  refusal, no poll false
+  delivery, and no lane-side
+  composition fault, fetch draft
+  fault, or script failure stands
+  in the round to the closure
+  head. The step 0 account for
+  this round's own PR, and any
+  event after the closure head,
+  stand deferred to the
+  completion commit's final form
+  of this item, whose scoping
+  sentence stands in the item
+  itself.
