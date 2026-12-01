@@ -9550,3 +9550,125 @@ sentence is superseded for every round until that one.
   filename per observed form, so
   no cited bank is overwritten by
   a later poll.
+- RF-156. The standing regression
+  stands run in full at both
+  builds, in the form RF-146 set,
+  RF-148 extended, and RF-151
+  carried: thirteen instruments
+  (rf103, rf104, rf108, rf112,
+  rf117, rf121, rf126, rf131,
+  rf134, rf137, rf143, rf148, and
+  rf153) run at the Round 27 base
+  build (1,690,800 bytes at
+  sha256
+  c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b,
+  reassembled from the Round 26
+  head gate's banked parts and
+  rebuilt byte-identical by this
+  round's base gate) and at the
+  Round 27 head build (1,690,800
+  bytes at the same sha256,
+  byte-identical to the base
+  build), each instrument
+  asserting exact agreement
+  between the port and the oracle
+  on exit code, stdout bytes, and
+  stderr bytes at every cell,
+  every check standing computed
+  live from the runs themselves.
+  The thirteenth instrument
+  stands in the corrected form
+  its head instrument carried in
+  Round 26, both builds'
+  instruments carrying the
+  corrected W10 and W14
+  expectations, the Round 26 base
+  bank's one failed check
+  standing as that round's
+  recorded instrument fault and
+  not repeated at either build
+  here. The flighttape pin and
+  the oracle pairing stand
+  re-verified at this round's
+  hand (verify27.py, banked at
+  verify27_out.txt: the pin tree
+  at 50 blobs with no mismatches
+  and the full revision carried
+  in Cargo.toml and Cargo.lock,
+  the oracle held at its pin, the
+  port's held files matching the
+  oracle commit's blobs, 18 blobs
+  in the commit, 14 held files,
+  no mismatches). The codepoint
+  scan stands clean over the base
+  tree and the staged head tree
+  on a control proven to catch
+  both dashes (scan27.py, banked
+  at scan27_base_out.txt and
+  scan27_head_out.txt: control at
+  one em dash and one en dash in
+  two files, each tree at zero in
+  its 24 files). The surfaces
+  stand as their items record
+  them: the quickstart and its
+  document (rf103), the
+  proposal-field surface (rf104),
+  the document envelope (rf108),
+  the moment-selection surface
+  (rf112), the pairing surface
+  (rf117), the admission surface
+  (rf121), the exclusion surface
+  (rf126), the citation ceiling
+  (rf131), the corpus ceiling
+  (rf134), the citation periods
+  (rf137), the field ceiling
+  (rf143), the deduplication key
+  (rf148, its cells D0 to D14
+  standing as RF-148 recorded
+  them, the documents
+  byte-identical at every cell
+  and the number pair equal), and
+  the validation boundary (rf153,
+  its cells W0 to W14 standing as
+  RF-153 recorded them,
+  validation standing before the
+  deduplication key). The
+  boundary classes stand celled
+  at their boundaries in the
+  instruments' own cells: the
+  citation ceiling at 40 total
+  (rf131), the corpus ceiling at
+  ten files (rf134), the
+  five-citation ceiling per
+  proposal (rf137), the
+  five-tool-call ceiling per
+  input path (rf143), the
+  24-moment ceiling on period
+  spans (rf148's D7, the span's
+  end landing on the cap), the
+  count boundary at the second
+  tape carrying the same path
+  (rf143's F6 and rf148's D11,
+  one citation each side of it),
+  the deduplication key's
+  serialization boundary (rf148's
+  D1 to D4, four serializations
+  of one value under one
+  canonical digest), and the
+  validation boundary's own
+  classes (rf153's W1 to W3
+  standing excluded before the
+  key, its W10 and W11 standing
+  admitted at the key, its W14
+  standing as the lone invalid
+  tape's error). Every instrument
+  exits 0 with zero failed checks
+  at the base build, the outputs
+  banked at rf103_base_out.txt
+  through rf153_base_out.txt in
+  this round's scratch, and at
+  the head build with the same
+  result at every cell, the
+  outputs banked at
+  rf103_head_out.txt through
+  rf153_head_out.txt.
