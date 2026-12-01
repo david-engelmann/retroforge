@@ -385,10 +385,75 @@ pub fn run_with_args(raw: &[Vec<u16>], stdout_closed: bool, stderr_closed: bool)
     )
 }
 
+/// The outcome of argparse's walk over a short
+/// cluster whose first character is h (RF-134).
+/// The help action stands first in the cluster's
+/// action list, so it fires as the walk reaches
+/// it, ahead of any extra the tail would make;
+/// two segments of the walk refuse first. An
+/// equals sign or a dash standing immediately
+/// after a walked h is that h's ignored explicit
+/// argument (the equals form at the token's own
+/// partition, the dash form in the tail walk),
+/// and an -o segment at the cluster's end whose
+/// value is not in reach is the
+/// expected-one-argument error, raised while the
+/// cluster is consumed, before the help action
+/// runs. Any other trailing character becomes an
+/// extra the help exit never surfaces.
+enum HelpWalk {
+    Help,
+    Explicit(Vec<u16>),
+    MissingOutput,
+}
+
+/// Walk the tail after a cluster's first h, in
+/// the shape argparse's consume_optional walks
+/// it. `has_output` marks a parser whose map
+/// holds -o (the propose parser; the top parser's
+/// map holds -h alone, so its -o segment is an
+/// extra like any other character and the
+/// MissingOutput outcome cannot occur there).
+/// `next_is_value` says whether the token after
+/// the cluster stands as a value for an -o
+/// segment at the tail's end.
+fn help_walk(tail: &[u16], has_output: bool, next_is_value: bool) -> HelpWalk {
+    let mut tail = tail;
+    loop {
+        if tail.is_empty() {
+            return HelpWalk::Help;
+        }
+        if tail[0] == '=' as u16 {
+            return HelpWalk::Explicit(tail[1..].to_vec());
+        }
+        if tail[0] == '-' as u16 {
+            return HelpWalk::Explicit(tail.to_vec());
+        }
+        match tail[0] {
+            // Another h: the walk re-enters at the
+            // new tail, whose own first character
+            // decides under the same rules.
+            0x68 => tail = &tail[1..],
+            // The output segment consumes the rest
+            // of the token as its value when any
+            // rest stands, and the help action,
+            // standing first, fires before it.
+            0x6F if has_output => {
+                if !tail[1..].is_empty() || next_is_value {
+                    return HelpWalk::Help;
+                }
+                return HelpWalk::MissingOutput;
+            }
+            _ => return HelpWalk::Help,
+        }
+    }
+}
+
 /// A help action at the top level, when the token
 /// is one: bare or clustered -h, --help in full or
 /// by prefix. A glued value is the explicit
-/// argument error. Help acts as its token is
+/// argument error, and a clustered -h walks as
+/// help_walk walks it. Help acts as its token is
 /// reached, ahead of any later token.
 fn top_help_action(token: &[u16], stdout_closed: bool, stderr_closed: bool) -> Option<i32> {
     if units_eq(token, "-h") {
@@ -418,8 +483,24 @@ fn top_help_action(token: &[u16], stdout_closed: bool, stderr_closed: bool) -> O
         // A short cluster: help only when h is its
         // first character; an unknown character
         // ahead of h makes the whole token an extra.
+        // An h-first cluster walks as help_walk
+        // walks it (RF-134): the bare tail prints
+        // the help, the equals and dash tails are
+        // the ignored-explicit-argument error.
         if token[1] == 'h' as u16 {
-            return Some(print_help(TOP_HELP, stdout_closed, stderr_closed));
+            return Some(match help_walk(&token[2..], false, false) {
+                HelpWalk::Help => print_help(TOP_HELP, stdout_closed, stderr_closed),
+                HelpWalk::Explicit(value) => help_explicit(
+                    top_failure(Msg::new()),
+                    "-h/--help",
+                    &value,
+                    stdout_closed,
+                    stderr_closed,
+                ),
+                // The top parser's map holds no -o,
+                // so the walk cannot reach this arm.
+                HelpWalk::MissingOutput => print_help(TOP_HELP, stdout_closed, stderr_closed),
+            });
         }
     }
     None
@@ -582,8 +663,38 @@ fn parse_propose(args: &[Token], stdout_closed: bool, stderr_closed: bool) -> Su
             // h is help, o takes the rest of the
             // token or the next value token, and any
             // other character makes the whole token
-            // an extra.
+            // an extra. An h-first cluster is the
+            // exception (RF-134): it walks as
+            // help_walk walks it, the help action
+            // standing first in its action list, so
+            // a trailing character the whole-match
+            // scan would make an extra never
+            // surfaces, the equals and dash tails
+            // refuse as the help's ignored explicit
+            // argument, and an -o segment at its
+            // end with no value in reach refuses
+            // before the help runs.
             let cluster = &u[1..];
+            if cluster[0] == 0x68 {
+                let next_is_value = next_value(args, index).is_some();
+                return match help_walk(&cluster[1..], true, next_is_value) {
+                    HelpWalk::Help => {
+                        SubOutcome::Done(print_help(PROPOSE_HELP, stdout_closed, stderr_closed))
+                    }
+                    HelpWalk::Explicit(value) => SubOutcome::Done(help_explicit(
+                        sub_failure(Msg::new()),
+                        "-h/--help",
+                        &value,
+                        stdout_closed,
+                        stderr_closed,
+                    )),
+                    HelpWalk::MissingOutput => SubOutcome::Done(parse_error(
+                        sub_failure(Msg::str("argument -o/--output: expected one argument")),
+                        stdout_closed,
+                        stderr_closed,
+                    )),
+                };
+            }
             let mut help = false;
             let mut unknown = false;
             let mut missing = false;
