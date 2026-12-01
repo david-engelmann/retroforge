@@ -9672,12 +9672,17 @@ sentence is superseded for every round until that one.
   outputs banked at
   rf103_head_out.txt through
   rf153_head_out.txt.
-- RF-157. The full gate stands
+- RF-157. The full gates stand
   run in the retroforge-build
   codespace at the base tree of
-  main 4dd25d15, under the
-  rotation rule. The codespace
-  start answered attempt 1 at
+  main 4dd25d15 and at the staged
+  closure tree, under the
+  rotation rule, the machine
+  stopped the moment each gate
+  finished and verified Shutdown
+  after each. The base gate: the
+  codespace start answered
+  attempt 1 at
   2026-12-01T05:19:21Z (the
   attempt's instant banked at
   cs_start_attempt1_instant.txt
@@ -9715,7 +9720,7 @@ sentence is superseded for every round until that one.
   1; the pin's digest_cli suite
   passed 5 with the golden
   constant count at 1, exit 0.
-  The stage banks stand at
+  The base stage banks stand at
   logs/stage-base-test.log (4561
   bytes, its attempt bank at
   logs/stage-base-test.log.attempt1
@@ -9737,24 +9742,87 @@ sentence is superseded for every round until that one.
   through binparts/partae
   (540,354 bytes each for partaa
   through partad, 122,648 bytes
-  for partae). The codespace was
-  stopped the moment the gate
-  finished and stands verified
-  Shutdown, the verification
-  banked at
-  cs_stop_base_verify.txt at 1658
-  bytes. The head gate's
-  launches, banks, and figures
-  stand scoped to this item's
-  full form in the completion
-  commit; no head gate figure
-  stands in this closure form,
-  and the banks named here are
-  the base gate's banks on disk
-  at this form's hand, the head
-  gate's banks standing named in
-  the full form beside their
-  sizes.
+  for partae). The head gate: the
+  codespace start answered
+  attempt 1 at
+  2026-12-01T05:30:26Z (the
+  attempt's instant banked at
+  cs_start_head_attempt1_instant.txt
+  at 21 bytes, its output at
+  cs_start_head_attempt1_out.txt
+  at 18 bytes, the success banked
+  at cs_start_head_success.txt at
+  43 bytes, the driver banked at
+  start27_head_driver.log at 201
+  bytes), no refusal standing at
+  any attempt. The staged closure
+  tree (24 files) was uploaded
+  and the gate launched once, at
+  2026-12-01T05:31:42Z (the
+  launch's instant banked at
+  cshead_launch1_instant.txt at
+  21 bytes), and ran from
+  2026-12-01T05:31:59Z to
+  2026-12-01T05:32:20Z whole on
+  launch 1 (the run banked at
+  gate_head_exits.txt at 1207
+  bytes, its console at
+  gate_head_console.log at 374
+  bytes): the probe gate stood
+  open after two tries; the copy
+  verification stood at files=24
+  with no bad and no missing
+  entries, exit 0; the test stage
+  passed 48 tests (9 library, 27
+  proposals, 12 rescue, two
+  further suites at zero) whole
+  on attempt 1, exit 0; clippy
+  exited 0 whole on attempt 1;
+  fmt exited 0 whole on attempt
+  1; the pin's digest_cli suite
+  passed 5 with the golden
+  constant count at 1, exit 0.
+  The head stage banks stand at
+  logs/stage-head-test.log (4561
+  bytes, its attempt bank at
+  logs/stage-head-test.log.attempt1
+  at 4561 bytes),
+  logs/stage-head-clippy.log (643
+  bytes, its attempt bank at 643
+  bytes), logs/stage-head-fmt.log
+  (102 bytes, its attempt bank at
+  102 bytes), and
+  logs/stage-head-digest.log
+  (1045 bytes, its attempt bank
+  at 1045 bytes). The head binary
+  stands at 1,690,800 bytes at
+  sha256
+  c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b,
+  byte-identical to the base
+  build, its parts banked at
+  binparts-head/partaa through
+  binparts-head/partae (540,354
+  bytes each for partaa through
+  partad, 122,648 bytes for
+  partae). The stop verifications
+  stand banked at
+  cs_stop_base_verify.txt (1658
+  bytes) and
+  cs_stop_head_verify.txt (1659
+  bytes), each showing the
+  machine at Shutdown. The banks
+  named in this item are every
+  gate bank on disk at this
+  form's hand: the two start
+  drivers, the start attempt and
+  success banks of both gates,
+  the two launch instant banks,
+  the two run banks and their
+  consoles, the sixteen stage
+  banks, the ten binary part
+  banks, and the stop banks, no
+  zero-byte bank standing among
+  them.
 - RF-158. A fresh surface stands
   measured, the count value-class
   surface of the propose CLI,
@@ -9892,37 +9960,142 @@ sentence is superseded for every round until that one.
 - RF-159. Round 27 closes the
   round at 27 of 100. Its delta
   against main 4dd25d15 stands
-  confined to CONTRACT.md: five
-  slice commits carrying RF-155
-  through RF-159 in their staged
-  order, this item standing in
-  its closure-head form in the
-  fifth, and no README change
-  rides the round. The round's
-  environmental events stand to
-  the closure head as follows.
-  The GitHub rate stood checked
-  once before the read-back batch
+  confined to CONTRACT.md: the
+  chain standing at six commits
+  (920c3472, 2667e5c2, 0c8f3bd3,
+  98c0c0c5, 2fea11f3, and the
+  completion commit carrying this
+  form), each CONTRACT.md alone,
+  and no README change rides the
+  round. This final form carries
+  the closure head's step 0
+  account and the completion; the
+  events after the completion
+  head stand in the gate report
+  and in this body's Step 0
+  section and Disclosures alone,
+  not deferred from this item by
+  reference but standing outside
+  its scope as this sentence
+  states. Step 0 at the closure
+  head 2fea11f3: the census stood
+  at two issue comments, no
+  review, and no review comments.
+  The shell (7302477369) stood
+  first in its in-progress form
+  at 5,194 characters (5,196
+  UTF-8 bytes, last edited
+  2026-12-01T06:05:54Z, banked at
+  shell49_poll1.txt) and settled
+  at 11,097 characters (11,108
+  UTF-8 bytes, last edited
+  2026-12-01T06:08:14Z, banked at
+  shell49_poll2.txt and read
+  unchanged at
+  shell49_poll3.txt); the Run ID
+  2162ffcf-762f-463f-93f8-f516a87b135b
+  stands in the shell's own text
+  in both forms; Merge Risk
+  assessed as Minimal in the
+  shell's text, its risk passage
+  stating that the change only
+  adds contract records for Round
+  27 and does not alter runtime
+  behavior, and that no concrete
+  merge-blocking risk was found;
+  the shell's pre-merge checks
+  stood at four passed
+  (Description, Title, Linked
+  Issues, Out of Scope Changes);
+  the shell records that no
+  actionable comments were
+  generated in the recent review,
+  and no review object and no
+  review comment stand at this
+  head, so no finding stands to
+  disposition at the closure
+  head. The Trunk note
+  (7302474061) stood at its
+  403-char waiting form (last
+  edited 2026-12-01T06:05:44Z,
+  banked whole at
+  pr49_comment_7302474061_poll1.txt,
+  the per-form bank holding the
+  cited form itself, standing as
+  the instrument's first
+  discharge). Hosted CI at the
+  closure head stood at seven
+  check runs at the settled hand,
+  all completed at success: the
+  gate twice, CodeQL, CodeRabbit,
+  and the three Analyze checks.
+  CodeRabbit's release-notes
+  append stood on the body at the
+  closure head at 582 characters,
+  banked verbatim at
+  coderabbit_append47.txt, and
+  stands absent from the
+  restored-whole body. The
+  round's environmental events
+  stand as follows, each event in
+  its own clause where events
+  stand named together. The
+  GitHub rate stood checked once
+  before the read-back batch
   (2,898 of 5,000 remaining at
   the fetch script's own read,
   the figure standing in the lane
-  record), and no rate-limit
-  event stands at any stage. The
-  base gate's codespace start
-  answered its first attempt, and
-  no cap refusal stands in this
-  round to the closure head. The
-  fresh surface's base run stands
+  record), once before the pushes
+  (3,574 of 5,000), and once
+  before the PR opening (2,528 of
+  5,000), and no rate-limit event
+  stands at any stage. The base
+  gate's codespace start answered
+  its first attempt, no refusal
+  standing at that gate. The head
+  gate's codespace start answered
+  its first attempt, no refusal
+  standing at that gate. A
+  service restart interrupted the
+  head gate's copyback after the
+  exits bank (gate_head_exits.txt
+  at 1,207 bytes), the console
+  bank (gate_head_console.log at
+  374 bytes), and the test stage
+  banks (logs/stage-head-test.log
+  and its attempt bank at 4,561
+  bytes each) had landed, the
+  stop not yet run and the
+  machine standing Available at
+  the lane's next hand; the
+  copyback stood re-run whole to
+  completion, every bank
+  re-verified, the reassembled
+  head binary standing at sha256
+  c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b,
+  and the codespace stood stopped
+  and verified Shutdown after it.
+  One lane-side probe fault
+  stands in the round: a first
+  extraction of the base
+  CONTRACT's item texts searched
+  for a marker form the wrapped
+  text does not carry and raised
+  a ValueError, corrected in the
+  same minute by re-running the
+  extraction against the plain
+  marker and reading the items
+  whole, no durable text touched
+  and no bank cited from the
+  failed probe. The fresh
+  surface's base run stands
   clean, its instrument's checks
   computed live from the runs and
-  none failing; no script
-  failure, fetch fault, or
-  composition fault stands in the
-  round to the closure head. The
-  step 0 account for this round's
-  own PR, and any event after the
-  closure head, stand deferred to
-  the completion commit's final
-  form of this item, whose
-  scoping sentence stands in the
-  item itself.
+  none failing, and the standing
+  regression's runs stand whole
+  at both builds with no
+  interruption inside them. No
+  other lane-side composition
+  fault, fetch draft fault, or
+  script failure stands in the
+  round to the completion head.
