@@ -8257,3 +8257,39 @@ sentence is superseded for every round until that one.
   counts its moments again. The
   port documents stand banked under
   docs148-base/ and docs148-head/.
+- RF-149. Round 25 closes. This item stands
+  in its closure-head form in the
+  closure commit; its final form,
+  carried in the completion commit,
+  carries the step 0 account whole
+  with its scoping sentence in the
+  item itself. In this form the
+  item records: the round stands at
+  25 of 100 in this CONTRACT, the
+  README carrying no change this
+  round and no rounds ledger line
+  standing re-added. The
+  environmental events of the
+  round, each stated here and in
+  the body: the codespace's start
+  for the base gate answered on its
+  first attempt at
+  2026-12-01T01:52:52Z, no cap
+  refusal standing at that gate, a
+  fleet slot having freed between
+  this lane's seating check, which
+  read two other seats' machines
+  Available, and the attempt; the
+  standing regression's runs and
+  the fresh surface's runs stand
+  whole at both builds with no
+  interruption inside them; and the
+  local build slot carried no build
+  this round, no gate ran on this
+  box, and no other seat's
+  codespace was touched. Step 0 at
+  this head stands charged and
+  stands accounted whole in this
+  item's final form; no finding
+  stands repaired or dismissed at
+  this form.
