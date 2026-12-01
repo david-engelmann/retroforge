@@ -7193,3 +7193,57 @@ sentence is superseded for every round until that one.
   the Cargo.toml description field
   stand byte-identical, each 145
   characters and 145 UTF-8 bytes.
+- RF-140. The src/cli.rs comments
+  misattributing the help-walk to
+  RF-133 stand corrected to RF-134,
+  at three comment passages, one
+  more than the Round 23 reviews
+  named. The grep at this lane's
+  hand finds exactly three passages
+  in src/cli.rs citing the walk to
+  RF-133: the doc comment on the
+  HelpWalk enum (line 389), the
+  inline comment in the top
+  parser's help action (line 487),
+  and the inline comment in
+  parse_propose's cluster branch
+  (line 667), the branch that calls
+  help_walk for propose clusters.
+  The standards axis's Minor and
+  the spec axis's Minor each named
+  the first two; the red team named
+  the first as an observation; the
+  third stands found at this lane's
+  own grep. No other RF-133
+  citation stands anywhere in src/.
+  The correction is confined to
+  src/cli.rs and to those three
+  comment lines: each line changes
+  only the citation token, RF-133
+  to RF-134, verified by a
+  whole-file diff of the repaired
+  source against the base tree's
+  cli.rs showing exactly three
+  changed lines, every one a
+  comment line; no code token, help
+  text, usage text, or error phrase
+  moves, and no other file carries
+  the repair. The walk is RF-134's
+  account, the repair item of Round
+  23, landed in that round's second
+  commit; RF-133 is the read-back
+  item that carries the charge in
+  its one line, not the repair, in
+  Round 23's CONTRACT and by the
+  same shape in this round's
+  (RF-139 carries the charge,
+  RF-140 the correction). The
+  repaired source stands compiled
+  at this lane's hand: the
+  development build under the build
+  slot (cargo build, exit 0) and
+  the head gate's full stages in
+  RF-142, whose binary figure
+  stands compared against the base
+  gate's there, comments not
+  reaching the compiled artifact.
