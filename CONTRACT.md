@@ -10099,3 +10099,152 @@ sentence is superseded for every round until that one.
   fault, fetch draft fault, or
   script failure stands in the
   round to the completion head.
+- RF-160. Round 27 stands read
+  back whole at this round's
+  hand. PR 49 stands closed and
+  merged: its head stands at the
+  chain's completion commit
+  537c194e, its squash 83085889
+  stands on main as this round's
+  base with the single parent
+  4dd25d15 and the tree 068150df,
+  the reviewed head tree byte for
+  byte, and its body stands at
+  37,553 chars carrying the
+  owner's completion record. The
+  census at this hand stands at
+  four issue comments (the Trunk
+  note 7302474061 at 113 chars in
+  its merged form, last updated
+  2026-12-01T06:31:07Z, banked
+  whole at
+  trunk_note49_live_at28.txt; the
+  CodeRabbit shell 7302477369 at
+  11,101 chars, banked whole at
+  shell49_live_at28.txt; the
+  merge comment 7302814826 at 12
+  chars; and the owner's landing
+  comment 7303271851 at 3,024
+  chars), no reviews, and no
+  review comments, with eight
+  check runs standing completed
+  at the final head (the gate
+  twice at success, CodeQL at
+  success, CodeRabbit at neutral,
+  the three Analyze checks at
+  success, and the queue's own
+  Trunk Merge Queue (main) run at
+  success). Round 27's reviews
+  stand at spec fidelity APPROVE
+  WITHHELD with one Minor,
+  standards APPROVE with no
+  findings, and red team APPROVE
+  with no findings. Round 27's
+  corrections stand discharged
+  here, each in one line. First,
+  RF-157's bank accounting stands
+  corrected: the Round 27 stop
+  banks stand at three
+  (cs_stop_base_verify.txt at
+  1,658 bytes for the base gate;
+  cs_stop_head_out.txt at 1,676
+  bytes, holding the head stop
+  command's output; and
+  cs_stop_head_verify.txt at
+  1,659 bytes, the verification
+  the head stop's Shutdown rests
+  on), and RF-157 named the two
+  verify banks against its
+  every-bank sentence, the head
+  stop's out bank standing
+  unnamed in the item and in the
+  body; the completeness claim
+  alone falls, and nothing rests
+  on the unnamed bank. Second,
+  the gate item's closing
+  enumeration carries a count for
+  every bank class it names from
+  this round, the stop banks
+  included, as RF-162's full form
+  observes. Third, PR 49's final
+  head step 0 account stands in
+  the remedy's form: at the
+  closure head 2fea11f3 the shell
+  (7302477369) stood first in its
+  in-progress form at 5,194 chars
+  (5,196 UTF-8 bytes, last edited
+  2026-12-01T06:05:54Z, banked at
+  shell49_poll1.txt in the Round
+  27 scratch), the Run ID
+  2162ffcf-762f-463f-93f8-f516a87b135b
+  standing in the shell's own
+  text, and settled at 11,097
+  chars (11,108 UTF-8 bytes, last
+  edited 2026-12-01T06:08:14Z,
+  banked at shell49_poll2.txt and
+  read unchanged at
+  shell49_poll3.txt); Merge Risk
+  assessed as Minimal in the
+  shell's text; its pre-merge
+  checks stood at four passed;
+  the Trunk note (7302474061)
+  stood at its 403-char waiting
+  form (last edited
+  2026-12-01T06:05:44Z, banked
+  whole at
+  pr49_comment_7302474061_poll1.txt
+  in the Round 27 scratch, the
+  per-form bank holding the cited
+  form itself); CodeRabbit's
+  release-notes append stood at
+  582 chars, banked verbatim at
+  coderabbit_append47.txt in the
+  Round 27 scratch, and stands
+  absent from the restored-whole
+  body at 35,007 chars. At the
+  completion head 537c194e the
+  shell stood at 13,799 chars
+  (13,812 UTF-8 bytes, last
+  edited 2026-12-01T06:16:42Z,
+  banked at shell49_f1.txt and
+  read unchanged at
+  shell49_f2.txt), carrying the
+  recent review's Run ID
+  72129b4a-a1fd-441d-a033-82259b891572
+  and the closure Run ID in its
+  stack history, Merge Risk
+  Minimal, no actionable
+  comments, the census unchanged,
+  and hosted CI at seven check
+  runs, all completed. At the
+  lane's final census hand the
+  shell stood at its 11,101-char
+  summary form (banked at
+  shell49_f3.txt) and the Trunk
+  note at its 137-char queue form
+  (banked at
+  pr49_comment_7302474061_f3.txt,
+  last updated
+  2026-12-01T06:23:36Z), the
+  check runs standing at eight
+  with the Trunk Merge Queue
+  (main) run queued. At this
+  round's hand the shell stands
+  at 11,101 chars (11,112 UTF-8
+  bytes, last edited
+  2026-12-01T06:21:34Z, banked
+  whole at shell49_live_at28.txt,
+  byte-identical to the f3
+  summary bank) and the Trunk
+  note at its 113-char merged
+  form (last updated
+  2026-12-01T06:31:07Z, banked
+  whole at
+  trunk_note49_live_at28.txt).
+  Item 3 stands PASSING at this
+  hand, not repaired: the
+  repository description, README
+  line 3, and the Cargo.toml
+  description field stand
+  byte-identical, each at 145
+  chars and 145 UTF-8 bytes.
