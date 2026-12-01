@@ -7361,97 +7361,134 @@ sentence is superseded for every round until that one.
   only comment lines in src/cli.rs
   (RF-140), which no battery's
   cells touch.
-- RF-142. The gate item stands in its
-  closure form in the closure
-  commit; its completion form,
-  carried in the completion commit,
-  names every gate bank the round
-  leaves on disk and states every
-  launch's instant in its own text,
-  codespace start refusals
-  included, with no deferral to the
-  body. In this form the item
-  records what stands measured at
-  the closure head. Both full gates
-  stand charged to the
-  retroforge-build codespace under
-  the rotation rule. The base gate
-  stands run: the codespace's start
-  stood refused six times on the
-  fleet two-machine cap, the
-  refusals banked at
-  cs_start_refusal1.txt to
-  cs_start_refusal6.txt in the lane
-  scratch (at 2026-11-30T23:47:46Z,
-  2026-11-30T23:52:11Z,
-  2026-11-30T23:57:31Z,
-  2026-12-01T00:06:54Z,
-  2026-12-01T00:17:25Z, and
-  2026-12-01T00:32:54Z, each
-  attempt's instant banked beside
-  its refusal), and the seventh
-  attempt, at 2026-12-01T00:48:23Z,
-  answered; the gate launched at
-  2026-12-01T00:49:07Z, the instant
-  banked at
-  csbase_launch1_instant.txt, and
-  ran whole on that launch, the run
-  standing 2026-12-01T00:49:20Z to
-  2026-12-01T00:50:15Z with every
-  stage at attempt 1: the probe
-  gate opened after 2 tries, the
-  work copy verified against the
-  manifest at 24 files with no bad
-  or missing paths, cargo test exit
-  0 with 48 passed (9 library, 27
-  proposals, 12 rescue), clippy
-  exit 0, fmt exit 0, the pin's
-  digest_cli suite exit 0 with 5
-  passed and the golden constant
-  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
-  present count 1, and the port
-  binary at 1,690,800 bytes with
-  sha256
+- RF-142. The gate item in full. Both gates
+  ran in the retroforge-build
+  codespace
+  (retroforge-build-p5xw7qj59pc77v6)
+  under the rotation rule, driven
+  by gate24.sh at 4,217 bytes, the
+  driver banked in the lane
+  scratch. The base gate ran on the
+  base tree at main c146af09; the
+  head gate ran on the staged
+  closure tree, the tree this round
+  pushed as its closure head. The
+  start for the base gate stood
+  refused six times on the fleet
+  two-machine cap, at
+  2026-11-30T23:47:46Z, 23:52:11Z,
+  and 23:57:31Z, and
+  2026-12-01T00:06:54Z, 00:17:25Z,
+  and 00:32:54Z, the seventh
+  attempt answering at
+  2026-12-01T00:48:23Z, each
+  refusal and attempt instant
+  banked; the start for the head
+  gate answered on its first
+  attempt at 2026-12-01T00:56:25Z.
+  The banks the two gates leave
+  stand named whole: the start
+  attempt instant banks
+  cs_start_attempt1_instant.txt
+  through
+  cs_start_attempt7_instant.txt at
+  21 bytes each and
+  cs_start_head_attempt1_instant.txt
+  at 21 bytes; the start attempt
+  output banks
+  cs_start_attempt1_out.txt through
+  cs_start_attempt6_out.txt at 235
+  bytes each,
+  cs_start_attempt7_out.txt and
+  cs_start_head_attempt1_out.txt at
+  18 bytes each, the six refusals
+  standing copied at
+  cs_start_refusal1.txt through
+  cs_start_refusal6.txt at 235
+  bytes each; the launch instant
+  banks csbase_launch1_instant.txt
+  and cshead_launch1_instant.txt at
+  21 bytes each; the status banks
+  gate_base_exits.txt and
+  gate_head_exits.txt at 1,207
+  bytes each; the console banks
+  gate_base_console.log and
+  gate_head_console.log at 374
+  bytes each; the stage banks under
+  logs/, the base gate's
+  stage-base-test.log at 4,562
+  bytes, stage-base-clippy.log at
+  643, stage-base-fmt.log at 102,
+  and stage-base-digest.log at
+  1,045, the head gate's
+  stage-head-test.log at 4,561
+  bytes, stage-head-clippy.log at
+  643, stage-head-fmt.log at 102,
+  and stage-head-digest.log at
+  1,045, each log with its attempt
+  bank at the same size; and the
+  binary part banks under binparts/
+  and binparts-head/, partaa
+  through partad at 540,354 bytes
+  and partae at 122,648 in each. No
+  bank the round leaves stands at
+  zero bytes. The base gate
+  launched at 2026-12-01T00:49:07Z
+  (csbase_launch1_instant.txt), its
+  run standing 2026-12-01T00:49:20Z
+  to 00:50:15Z on launch 1, the
+  probe gate open after 2 tries,
+  the work copy verified at 24
+  files, cargo test at exit 0 on
+  its first attempt (48 passed: 9
+  library, 27 proposals, 12
+  rescue), cargo clippy at exit 0
+  on its first attempt, cargo fmt
+  at exit 0 on its first attempt,
+  the pin's digest_cli suite at
+  exit 0 on its first attempt (5
+  passed, the golden constant's
+  count standing at 1), the port
+  binary standing at 1,690,800
+  bytes with sha256
   c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b,
   byte-identical to Round 23's head
-  build, the same tree standing at
-  main. Its banks stand copied back
-  into the lane scratch:
-  gate_base_exits.txt at 1,207
-  bytes, gate_base_console.log at
-  374 bytes, and the eight stage
-  banks under logs/
-  (stage-base-test.log and its
-  attempt bank at 4,562 bytes each,
-  stage-base-clippy.log and its
-  attempt bank at 643 bytes each,
-  stage-base-fmt.log and its
-  attempt bank at 102 bytes each,
-  stage-base-digest.log and its
-  attempt bank at 1,045 bytes
-  each), and the binary itself
-  copied back in five base64 parts
-  banked under binparts/ and
+  build in the same codespace, its
+  parts reassembled locally and
   verified against the remote
-  sha256. The head gate stands run
-  on the staged closure tree under
-  the same discipline, its banks
-  and launch instants named in this
-  item's completion form. The
-  codespace stands stopped after
-  each gate and verified Shutdown.
-  The local build slot stands
-  unused as a gate route this
-  round; it carried only the lane's
-  development builds. The survival
-  check stands before the pushes:
-  the recursive tree diff of the
-  staged head against current main
-  fetched fresh names CONTRACT.md
-  and src/cli.rs as the differing
-  paths across the round, and no
-  other path, the README standing
-  unchanged.
+  sha256; the codespace then stood
+  stopped and verified Shutdown.
+  The head gate launched at
+  2026-12-01T00:57:18Z
+  (cshead_launch1_instant.txt), its
+  run standing 2026-12-01T00:57:27Z
+  to 00:57:49Z, whole on launch 1
+  with every stage at its first
+  attempt and exit 0 at the same
+  test split and the same digest
+  disposition, its binary standing
+  at 1,690,800 bytes with the same
+  sha256, byte-identical to the
+  base gate's: on one machine, with
+  this round's source delta
+  confined to three comment lines
+  in src/cli.rs, the compiled
+  artifact does not move, the
+  like-for-like proof RF-140
+  charged to this gate. The lane's
+  local development build of the
+  repaired source stands at
+  1,693,200 bytes with sha256
+  5308391b6c5e6865f337cd20279e15d0568803d4851345e4354e7101eb261b77,
+  a figure of this box's build
+  paths and no gate figure; no
+  comment-reach conclusion stands
+  drawn from it. The codespace
+  stood stopped and verified
+  Shutdown after the head gate's
+  copy-back. No other seat's
+  codespace was touched at any
+  point in the round.
 - RF-143. The fresh surface is the
   cross-tape aggregation surface:
   what the proposal document
@@ -7566,37 +7603,77 @@ sentence is superseded for every round until that one.
   carrying Grub and no Read, the
   control document's shape under
   the renamed tool.
-- RF-144. Round 24 closes. This item stands
-  in its closure-head form in the
-  closure commit; its final form,
-  carried in the completion commit,
-  carries the step 0 account whole
-  with its scoping sentence in the
-  item itself. In this form the
-  item records: the round stands at
-  24 of 100 in this CONTRACT, the
-  README carrying no change this
-  round and no rounds ledger line
-  standing re-added. The
-  environmental events of the
-  round, each stated here and in
-  the body: one service restart
-  interrupted this lane's first
-  base-battery run on 2026-11-30,
-  seven batteries standing
-  complete, rf131's first bank
-  standing partial, and rf131,
-  rf134, and rf137 re-run whole
-  after it; and the codespace's
-  start for the base gate stood
-  refused six times on the fleet
-  two-machine cap, the refusals
-  banked with their instants,
-  before the seventh attempt
-  answered, both accounted in
-  RF-142. Step 0 at this head
-  stands charged and stands
-  accounted whole in this item's
-  final form; no finding stands
-  repaired or dismissed at this
-  form.
+- RF-144. Round 24 closes. Step 0 at the
+  closure head 34db21a6 stands as
+  follows. The shell stood first in
+  its in-progress form at 5,209
+  characters (5,211 UTF-8 bytes,
+  last edited
+  2026-12-01T01:14:37Z), banked
+  whole at shell43_poll1.txt; it
+  settled in review form at 11,100
+  characters (11,117 UTF-8 bytes,
+  last edited
+  2026-12-01T01:17:12Z), banked
+  whole at shell43_poll2.txt and
+  read back unchanged at the next
+  poll, banked at
+  shell43_poll3.txt, stating that
+  no actionable comments were
+  generated in the recent review,
+  its Merge Risk standing in its
+  unassessed icon form in this
+  shell and no Run ID standing in
+  its text; no review and no inline
+  finding stands at the head, the
+  census at the settled hand
+  standing at 2 issue comments, 0
+  reviews, and 0 review comments,
+  the second comment the Trunk note
+  at its 403-character waiting form
+  (comment 7297264127, posted
+  2026-12-01T01:14:29Z).
+  CodeRabbit's append to this pull
+  request's body stands at 556
+  characters, banked verbatim at
+  coderabbit_append43.txt, stated
+  here, in the body's Step 0
+  section, and in its Known
+  deviations, and not carried: the
+  final body stands restored whole
+  without it. Hosted CI at the
+  closure head stands at seven
+  check runs, all success: the gate
+  twice, CodeQL, the three Analyze
+  checks, and CodeRabbit. The step
+  0 account of this item stands
+  scoped to the closure head in
+  this form; the final head's step
+  0 account rides into Round 25's
+  read-back item in the remedy's
+  form. The environmental events of
+  the round stand as follows. One
+  service restart interrupted this
+  lane's first base-battery run on
+  2026-11-30, seven batteries
+  standing complete at checks
+  failed 0, rf131's first bank
+  standing partial at
+  rf131_base_out_partial1.txt, and
+  rf131, rf134, and rf137 re-run
+  whole after it, each at checks
+  failed 0. The codespace's start
+  for the base gate stood refused
+  six times on the fleet
+  two-machine cap, at the instants
+  RF-142 names, the seventh attempt
+  answering, the running machines
+  at the refusals belonging to
+  other seats and never touched;
+  the head gate's start answered on
+  its first attempt. The local
+  build slot carried only
+  development builds; no gate ran
+  on this box. Retroforge stands at
+  24 of 100 rounds closed with this
+  round.
