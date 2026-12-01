@@ -8407,7 +8407,22 @@ sentence is superseded for every round until that one.
   never in doubt, its number,
   state, and head standing printed
   in the failed run's own output
-  and re-read live at the polls. No
+  and re-read live at the polls;
+  and one further lane-side
+  composition fault, the final
+  body's first composition naming
+  the closure head as the reviewed
+  head in its Verified block, the
+  composer reading the head from
+  the slice state rather than the
+  completion chain, caught by the
+  readiness block's content
+  verification after that body's
+  first patch had stood briefly,
+  corrected in the body as restored
+  at the last re-patch, and stated
+  here by a second completion
+  commit carrying this sentence. No
   other lane-side composition
   fault, fetch draft fault, or
   script failure stands in this
@@ -8500,8 +8515,11 @@ sentence is superseded for every round until that one.
   form PR 43's reviews charged
   after RF-144's landed item
   deferred by reference. The chain
-  stands at six commits, five
-  slices and this completion commit
-  carrying RF-147 in full form and
-  this item in final form,
-  CONTRACT.md alone at each.
+  stands at seven commits, five
+  slices and two completion
+  commits, the first carrying
+  RF-147 in full form and this item
+  in final form, the second
+  carrying this item's corrected
+  events account, CONTRACT.md alone
+  at each.
