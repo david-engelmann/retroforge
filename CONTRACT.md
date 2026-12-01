@@ -8082,3 +8082,178 @@ sentence is superseded for every round until that one.
   as the differing path across the
   round, and no other path, the
   README standing unchanged.
+- RF-148. The fresh surface is the
+  deduplication key surface: when
+  the tapes directory holds the
+  fixed tape plus a second tape
+  derived from it, what makes the
+  second tape contribute nothing to
+  the proposal document, a surface
+  Rounds 1 to 24 did not cell,
+  RF-94 and RF-143's A3, A4, and A7
+  having celled a second copy's
+  identical bytes under another
+  name with no mechanism claimed,
+  and the Round 24 red team's V2
+  cell, one re-serialization at
+  indent 4, standing as an
+  adversarial probe whose
+  observation this surface cells
+  directly. The surface was
+  proposed in the lane record
+  before any cell ran, and its
+  postures stand scoped to the cell
+  selection: the second tape's
+  relation to the fixed tape
+  crossed over serialization only
+  (the parsed value identical, the
+  file bytes differing) and parsed
+  content (one field changed at a
+  time), with a moment-relevance
+  boundary and a number-rendering
+  boundary besides. The tapes are
+  Q, the quickstart tape (995
+  bytes, sha256
+  80390bc65a8951f5b05644881c84d880b33ffd99c428e4e3f67113b21564a8dc),
+  whose document stands as the
+  1,161-byte quickstart document
+  carrying one rules-edit proposal
+  for Read with two citations; S,
+  the synthetic fixture tape (1,663
+  bytes, sha256
+  18e57d550f04c1345ed88ec418163d526b445bcf3deda3ce01b91c6230f5af4f),
+  whose document stands as the
+  147-byte empty document; and the
+  variants the instrument derives
+  from Q and S at run time, each
+  printed with its file sha256 and
+  its canonical form 1 digest, the
+  SHA-256 of the parsed value under
+  the flighttape canonical form,
+  computed with the oracle's digest
+  module, so the correlation the
+  item states stands measured at
+  the instrument, not inferred. The
+  battery (rf148.py) cells fifteen
+  directories, D0 to D14, each run
+  to stdout over a sandbox holding
+  the cell's tapes: the control, Q
+  alone as run1.json (D0); Q plus Q
+  re-serialized at indent 4 as
+  reser.json (D1, the red team's V2
+  arrangement re-celled as this
+  surface's own cell); Q plus Q
+  re-serialized with keys sorted as
+  sorted.json (D2); Q plus Q
+  serialized compactly with no
+  trailing newline as compact.json
+  (D3); Q plus Q's own file bytes
+  with the session_id value written
+  in escaped form as escaped.json
+  (D4); Q plus Q with
+  run.session_id changed as
+  session.json (D5); Q plus Q with
+  outcome.status changed as
+  outcome.json (D6); Q plus Q with
+  run.started_at moved to
+  2026-01-02T09:00:00.000Z as
+  started.json (D7); Q plus Q with
+  the last event's timestamp
+  changed as stamp.json (D8); Q
+  plus Q with an extra trailing
+  note event appended as noted.json
+  (D9); Q plus Q with the last
+  call's input path changed as
+  moved.json (D10); A alone as
+  solo.json, A being Q with every
+  call's input carrying an added
+  count field at integer 1 (D11); A
+  as solo.json plus B as
+  float.json, B being A with the
+  count written 1.0 in its file
+  (D12); S as synth.json plus S
+  re-serialized at indent 4 as
+  reser.json (D13); and S alone as
+  synth.json (D14). At the base
+  build the battery stands at
+  checks failed 0, 15 cells and 30
+  runs, and at the head build it
+  stands re-run whole at checks
+  failed 0, no arm disagreement
+  found at either build, so no
+  repair rides this surface and no
+  standing cell moves. The measured
+  dispositions, identical at both
+  arms and at both builds: the key
+  is the canonical digest, not the
+  file. Each serialization variant
+  carries a file digest differing
+  from Q's and Q's canonical digest
+  itself (47f1b05b6206...): the
+  indent 4 serialization at 1,637
+  bytes, the sorted-keys
+  serialization at 1,311 bytes, the
+  compact serialization at 873
+  bytes, and the escaped form at
+  1,000 bytes, and at D1, D2, D3,
+  and D4 the document stands
+  byte-identical to the control at
+  1,161 bytes, the second tape
+  contributing nothing. Each
+  content variant carries a
+  canonical digest differing from
+  Q's, and its moments stand
+  counted again: at D5, D6, D8, and
+  D9 the document stands at 1,475
+  bytes with the proposal's
+  citations doubled to four and its
+  hunk naming 4 times, the changed
+  field (the session id, the
+  outcome status, an event
+  timestamp, an appended note
+  event) reaching no moment and
+  moving nothing else, the period
+  standing unchanged at D8 and D9;
+  at D7 the document stands at
+  1,475 bytes with four citations
+  and its period spanning both
+  tapes' starts, from
+  2026-01-02T09:00:00.000Z to
+  2026-01-05T09:00:00.000Z, the
+  period following every loaded
+  tape's started_at whether or not
+  its moments are new. At the
+  moment-relevance boundary (D10)
+  the variant contributes one redo
+  moment instead of two, its last
+  call's input no longer matching
+  the errored call, and the
+  document stands at 1,318 bytes
+  with three citations and its hunk
+  naming 3 times. At the
+  number-rendering boundary the
+  count pair stands equal under the
+  canonical form, A's canonical
+  digest and B's standing identical
+  (0422f31c1d76...), the integer 1
+  and the float 1.0 rendering
+  alike, and D12's document stands
+  byte-identical to D11's at 1,161
+  bytes, B contributing nothing
+  beside A. The second family
+  agrees: S's re-serialization at
+  indent 4 carries S's canonical
+  digest, and D13's document stands
+  byte-identical to D14's at 147
+  bytes. The Round 24 red team's
+  observation therefore stands
+  discharged in the form this
+  surface measures: a second tape
+  contributes nothing exactly where
+  its canonical digest was already
+  seen, its serialization standing
+  free, and any parsed-content
+  change, moment-relevant or not,
+  counts its moments again. The
+  port documents stand banked under
+  docs148-base/ and docs148-head/.
