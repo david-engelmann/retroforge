@@ -9158,4 +9158,53 @@ sentence is superseded for every round until that one.
   the surface stands identical at
   every cell, the run banked at
   rf153_head_out.txt with the
-  documents at docs153-head.
+  documents at docs153-head.- RF-154. Round 26 closes the
+  round at 26 of 100. Its delta
+  against main 2a234c1c stands
+  confined to CONTRACT.md: five
+  slice commits carrying RF-150
+  through RF-154 in their staged
+  order, this item standing in
+  its closure-head form in the
+  fifth, and no README change
+  rides the round. The round's
+  environmental events stand to
+  the closure head as follows.
+  The GitHub rate stood checked
+  once before the read-back batch
+  (4,867 of 5,000 remaining at
+  the fetch script's own read,
+  the figure standing in the lane
+  record), and no rate-limit
+  event stands at any stage. The
+  base gate's codespace start
+  answered its first attempt, and
+  no cap refusal stands in this
+  round to the closure head. The
+  fresh surface's base run
+  carries one lane-side
+  instrument event: rf153.py's
+  first expectation at its W14
+  cell, a lone invalid tape
+  yielding the 147-byte empty
+  document, stood against the
+  measured form, the run exiting
+  1 with stdout empty, and the
+  run's bank records one failed
+  check at that cell (banked at
+  rf153_base_out.txt), the
+  expectation standing corrected
+  in the head instrument
+  (rf153_head.py) and the base
+  bank standing as banked; no
+  other script failure, fetch
+  fault, or composition fault
+  stands in the round to the
+  closure head. The step 0
+  account for this round's own
+  PR, and any event after the
+  closure head, stand deferred to
+  the completion commit's final
+  form of this item, whose
+  scoping sentence stands in the
+  item itself.
