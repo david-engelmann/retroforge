@@ -7566,3 +7566,37 @@ sentence is superseded for every round until that one.
   carrying Grub and no Read, the
   control document's shape under
   the renamed tool.
+- RF-144. Round 24 closes. This item stands
+  in its closure-head form in the
+  closure commit; its final form,
+  carried in the completion commit,
+  carries the step 0 account whole
+  with its scoping sentence in the
+  item itself. In this form the
+  item records: the round stands at
+  24 of 100 in this CONTRACT, the
+  README carrying no change this
+  round and no rounds ledger line
+  standing re-added. The
+  environmental events of the
+  round, each stated here and in
+  the body: one service restart
+  interrupted this lane's first
+  base-battery run on 2026-11-30,
+  seven batteries standing
+  complete, rf131's first bank
+  standing partial, and rf131,
+  rf134, and rf137 re-run whole
+  after it; and the codespace's
+  start for the base gate stood
+  refused six times on the fleet
+  two-machine cap, the refusals
+  banked with their instants,
+  before the seventh attempt
+  answered, both accounted in
+  RF-142. Step 0 at this head
+  stands charged and stands
+  accounted whole in this item's
+  final form; no finding stands
+  repaired or dismissed at this
+  form.
