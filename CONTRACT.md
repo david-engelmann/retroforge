@@ -8853,4 +8853,83 @@ sentence is superseded for every round until that one.
   head build with the same result
   at every cell, the outputs
   banked at rf103_head_out.txt
-  through rf148_head_out.txt.
+  through rf148_head_out.txt.- RF-152. The full gate stands
+  run in the retroforge-build
+  codespace at the base tree of
+  main 2a234c1c, under the
+  rotation rule. The codespace
+  start answered attempt 1 at
+  2026-12-01T03:42:15Z (the
+  attempt's instant banked at
+  cs_start_attempt1_instant.txt
+  at 21 bytes, its output at
+  cs_start_attempt1_out.txt at 18
+  bytes, the success banked at
+  cs_start_success.txt at 43
+  bytes, the driver banked at
+  start26_driver.log at 186
+  bytes), no refusal standing at
+  any attempt. The base tree (24
+  files) was uploaded and the
+  gate launched once, at
+  2026-12-01T03:43:16Z (the
+  launch's instant banked at
+  csbase_launch1_instant.txt at
+  21 bytes), and ran from
+  2026-12-01T03:43:27Z to
+  2026-12-01T03:44:15Z whole on
+  launch 1 (the run banked at
+  gate_base_exits.txt at 1,207
+  bytes, its console at
+  gate_base_console.log at 374
+  bytes): the probe gate stood
+  open after two tries; the copy
+  verification stood at files=24
+  with no bad and no missing
+  entries, exit 0; the test stage
+  passed 48 tests (9 library, 27
+  proposals, 12 rescue, two
+  further suites at zero) whole
+  on attempt 1, exit 0; clippy
+  exited 0 whole on attempt 1;
+  fmt exited 0 whole on attempt
+  1; the pin's digest_cli suite
+  passed 5 with the golden
+  constant count at 1, exit 0.
+  The stage banks stand at
+  logs/stage-base-test.log (4,562
+  bytes, its attempt bank at
+  logs/stage-base-test.log.attempt1
+  at 4,562 bytes),
+  logs/stage-base-clippy.log (643
+  bytes, its attempt bank at 643
+  bytes), logs/stage-base-fmt.log
+  (102 bytes, its attempt bank at
+  102 bytes), and
+  logs/stage-base-digest.log
+  (1,045 bytes, its attempt bank
+  at 1,045 bytes). The base
+  binary stands at 1,690,800
+  bytes at sha256
+  c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b,
+  byte-identical to the Round 25
+  head gate's binary, its parts
+  banked at binparts/partaa
+  through binparts/partae
+  (540,354 bytes each for partaa
+  through partad, 122,648 bytes
+  for partae). The codespace was
+  stopped the moment the gate
+  finished and stands verified
+  Shutdown. The head gate's
+  launches, banks, and figures
+  stand scoped to this item's
+  full form in the completion
+  commit; no head gate figure
+  stands in this closure form,
+  and the banks named here are
+  the base gate's banks on disk
+  at this form's hand, the head
+  gate's banks standing named in
+  the full form beside their
+  sizes.
