@@ -7882,3 +7882,120 @@ sentence is superseded for every round until that one.
   description field stand
   byte-identical, each 145
   characters and 145 UTF-8 bytes.
+- RF-146. The standing regression stands
+  re-run in the composition RF-141
+  established, extended by RF-143's
+  instrument, every figure banked
+  under its own file at launch
+  time, at this round's own base
+  build and at the head build. The
+  base build is the codespace-built
+  binary of Round 24's head tree
+  (1,690,800 bytes, sha256
+  c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b),
+  copied into this round's scratch
+  and re-verified by its hash
+  before the runs, its figure
+  re-verified on main's own tree at
+  this round's base gate (RF-147),
+  the two binaries byte-identical;
+  the head build stands accounted
+  in RF-147. No development build
+  stands this round, no source
+  change riding it, and the battery
+  instruments stand copied from the
+  Round 24 scratch with only their
+  scratch path lines changed. The
+  Quickstart captures (rf103.py,
+  banked at rf103_base_out.txt and
+  rf103_head_out.txt) hold at both
+  builds: the item 5 form stands as
+  a 147-byte document, the item 6
+  stdout form as a 1,161-byte
+  document, and the item 6 landed
+  form as a written file of 1,161
+  bytes, the control document
+  standing as the fixed tape's
+  proposal at both arms; the Usage
+  capture stands not separately
+  re-run, its exclusion line
+  standing measured in RF-98 X1 and
+  RF-108 W10. The six standing
+  batteries hold at both builds,
+  checks failed 0 at every one:
+  RF-104 at 18 cells and 36 runs
+  (rf104_base_out.txt,
+  rf104_head_out.txt), RF-108 at 11
+  cells and 22 runs
+  (rf108_base_out.txt,
+  rf108_head_out.txt), RF-112 at 10
+  cells and 20 runs with the
+  empty-value refusal at exit 1 on
+  a 98-byte stderr
+  (rf112_base_out.txt,
+  rf112_head_out.txt), RF-117 at 10
+  cells and 20 runs with the parent
+  refusal at exit 1 on 39 bytes and
+  the case-missed refusal at exit 1
+  on 30 bytes (rf117_base_out.txt,
+  rf117_head_out.txt), RF-121 at 10
+  cells and 20 runs
+  (rf121_base_out.txt,
+  rf121_head_out.txt), and RF-126
+  at 10 cells and 20 runs with the
+  trailing separator refusal at
+  exit 2 on exactly 83 bytes and no
+  file written (rf126_base_out.txt,
+  rf126_head_out.txt). RF-131's own
+  instrument stands re-run at both
+  builds at checks failed 0
+  (rf131_base_out.txt,
+  rf131_head_out.txt), its twenty
+  cells standing inside RF-134's
+  battery besides. RF-134's battery
+  stands re-run whole at both
+  builds at checks failed 0
+  (rf134_base_out.txt,
+  rf134_head_out.txt), 54 cells and
+  108 runs at each. RF-137's
+  instrument stands re-run at both
+  builds at checks failed 0
+  (rf137_base_out.txt,
+  rf137_head_out.txt), its
+  dispositions standing as RF-139's
+  restatement corrects them, its
+  neither-claim shapes standing
+  measured directly by the Round 24
+  red team's distinguishing
+  instrument. RF-143's instrument
+  stands re-run at both builds at
+  checks failed 0
+  (rf143_base_out.txt,
+  rf143_head_out.txt), 9 cells and
+  18 runs at each, its dispositions
+  standing as RF-143 states them.
+  The flighttape pin stands
+  verified (verify25.py, banked at
+  verify25_out.txt): the pin's
+  commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  and tree afd4d7d1 stand with 50
+  blobs and no mismatches, and both
+  Cargo files carry the pin's full
+  revision. The oracle pairing
+  stands at 14 held files against
+  the oracle's commit 09b46865 with
+  no mismatches. The codepoint scan
+  (scan25.py) reads the base tree
+  at 24 files with 0 em dashes and
+  0 en dashes and the head tree at
+  24 files with 0 and 0, SCAN CLEAN
+  at both, the planted control
+  holding one em dash and one en
+  dash proven at 1 and 1 in the
+  same run (scan25_base_out.txt,
+  scan25_head_out.txt). No
+  interruption stands inside this
+  item's runs at either build,
+  every run standing whole. No
+  figure moved against Round 24.
