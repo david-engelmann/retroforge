@@ -7452,3 +7452,117 @@ sentence is superseded for every round until that one.
   paths across the round, and no
   other path, the README standing
   unchanged.
+- RF-143. The fresh surface is the
+  cross-tape aggregation surface:
+  what the proposal document
+  becomes when the tapes directory
+  holds more than one valid tape, a
+  surface Rounds 1 to 23 did not
+  cell, RF-94 having celled the
+  same tape's bytes under other
+  names and beside its own twin,
+  RF-98 one valid tape beside
+  defective entries, and RF-137
+  entry kinds beside the fixed
+  tape, whose varied entries all
+  held the fixed tape's own bytes
+  or no tape at all. The surface
+  was proposed in the lane record
+  before any cell ran, and its
+  postures stand scoped to the cell
+  selection: the second tape's
+  relation to the first (a distinct
+  valid tape, the same tape's bytes
+  under a second name, a
+  tool-renamed variant) crossed
+  with filename order against tool
+  order. The tapes are Q, the
+  quickstart tape (995 bytes,
+  sha256
+  80390bc65a8951f5b05644881c84d880b33ffd99c428e4e3f67113b21564a8dc),
+  whose document stands as the
+  1,161-byte quickstart document;
+  S, the synthetic fixture tape
+  (1,663 bytes, sha256
+  18e57d550f04c1345ed88ec418163d526b445bcf3deda3ce01b91c6230f5af4f);
+  and R, a variant of Q built by
+  parsing Q and setting every
+  event's tool field from Read to
+  Grub, a same-length name (1,311
+  bytes, sha256
+  98890b3074aafa634ccd902cebf4edac290fc62e4ced5d40578aabd8da1be345),
+  carrying Q's moments under
+  another tool. The battery
+  (rf143.py) cells nine
+  directories, A0 to A8, each run
+  to stdout over a sandbox holding
+  the cell's tapes: the control, Q
+  alone as run1.json (A0); S alone
+  as synth.json (A1); Q as
+  run1.json plus S as synth.json
+  (A2); Q as run1.json plus Q's
+  bytes again as copy.json (A3); S
+  as synth.json plus S's bytes
+  again as synthcopy.json (A4); Q
+  as aaa.json plus R as zzz.json,
+  so filename order loads Q before
+  R while tool-name order puts Grub
+  before Read (A5); R alone as
+  renamed.json (A6); Q as run1.json
+  plus S as synth.json plus Q's
+  bytes as copy.json (A7); and the
+  A2 pair with filename order
+  swapped, S as aaa.json plus Q as
+  zzz.json (A8). At the base build
+  the battery stands at checks
+  failed 0, 9 cells and 18 runs,
+  and at the head build it stands
+  re-run whole at checks failed 0,
+  no arm disagreement found at
+  either build, so no repair rides
+  this surface and no standing cell
+  moves. The measured dispositions,
+  identical at both arms and at
+  both builds: S alone (A1) yields
+  the 147-byte empty document, its
+  own period and no proposals, at
+  exit 0 with stderr empty, a valid
+  tape carrying no proposal; the
+  pair (A2) stands at 1,161 bytes,
+  differing from the control
+  document in the period, which
+  spans both tapes (from
+  2026-01-01T09:00:00.000Z to
+  2026-01-05T09:00:00.000Z), in the
+  proposal's evidence window, which
+  follows the period, and in the
+  experiment id, which derives from
+  the proposal's content, the
+  proposals standing Q's alone at
+  one; a second copy of a tape
+  under another name moves nothing
+  the document carries, A3 standing
+  byte-identical to A0, A4
+  byte-identical to A1, and A7
+  byte-identical to A2, the cells
+  claiming no mechanism, a digest
+  dedup at load and an evidence
+  dedup at build being
+  indistinguishable from the
+  document and neither claimed;
+  filename order does not move the
+  combined document at this
+  selection, A8 standing
+  byte-identical to A2; proposal
+  order follows tool name, not
+  filename order, at A5 the
+  document standing at 2,173 bytes
+  with two proposals, Grub's
+  proposal first (the first Grub at
+  byte 566, the first Read at byte
+  1,578), as the ordering by tool
+  name in RF-12 contracts; and R
+  alone (A6) stands at 1,161 bytes
+  carrying Grub and no Read, the
+  control document's shape under
+  the renamed tool.
