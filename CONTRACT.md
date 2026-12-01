@@ -8523,3 +8523,237 @@ sentence is superseded for every round until that one.
   carrying this item's corrected
   events account, CONTRACT.md alone
   at each.
+- RF-150. Round 26 opens with the
+  read-back of PR 45 whole. The
+  PR stands closed and merged:
+  seven commits on
+  refine/rf-round25 (74af1ebc,
+  c2fdc924, efe98602, 1c73d501,
+  8af92fc9, 8dfffbbe, 1ea83c73)
+  squashed to 2a234c1c on main,
+  the squash's single parent
+  97c922b9 and its tree 894c8120
+  identical to the reviewed head
+  1ea83c73's tree; its final body
+  stands at 46,206 characters
+  with the owner's completion
+  record appended, banked at
+  pr45_body.txt in this round's
+  scratch beside pr45.json. Its
+  comments stand censused whole
+  at this round's hand: four
+  issue comments (the trunk-io
+  merged notice, the CodeRabbit
+  review shell, the lane's merge
+  comment, and the owner's
+  landing comment 7299710463 at
+  3,287 characters, banked at
+  pr45_comment_7299710463.txt),
+  one review (6124221076,
+  COMMENTED, 4,019 characters,
+  banked at
+  pr45_review_6124221076.txt),
+  and two review comments
+  (4748518324 at 2,235 characters
+  in its edited form carrying
+  CodeRabbit's Addressed marker,
+  banked at
+  pr45_reviewcomment_4748518324.txt;
+  4748518332 at 2,382 characters,
+  banked at
+  pr45_reviewcomment_4748518332.txt),
+  the census banked at
+  pr45_comments.json,
+  pr45_reviews.json, and
+  pr45_review_comments.json. The
+  final head's step 0 account
+  stands in the remedy's form: at
+  the closure head 8af92fc9 the
+  shell stood first in its
+  in-progress form at 5,194
+  characters (5,196 UTF-8 bytes,
+  last edited
+  2026-12-01T02:39:16Z, banked at
+  shell45_poll1.txt in the Round
+  25 scratch) and settled at
+  8,892 characters (8,904 UTF-8
+  bytes, last edited
+  2026-12-01T02:42:24Z, banked at
+  shell45_poll2.txt and read
+  unchanged at
+  shell45_poll3.txt), no Run ID
+  standing in the shell's own
+  text, the review (6124221076,
+  COMMENTED) carrying its Run ID
+  6d03c135-ad2f-49a4-b1e8-4094e021ffe3,
+  Merge Risk assessed as Low in
+  the shell's text, the census at
+  two issue comments, one review,
+  and two review comments with
+  the Trunk note at its 403-char
+  waiting form at that hand; at
+  the completion head 8dfffbbe
+  the shell stood incremental at
+  11,594 characters (11,608
+  bytes, last edited
+  2026-12-01T02:48:21Z, banked at
+  shell45_f1.txt and unchanged at
+  shell45_f2.txt), carrying its
+  own Run ID
+  8867bc50-bf01-4986-ad42-2db7ece37b03,
+  Merge Risk Low, the census
+  unchanged; at the final head
+  1ea83c73 the shell stood
+  incremental at 11,598
+  characters (11,612 bytes, last
+  edited 2026-12-01T02:55:28Z,
+  banked at shell45_f3.txt and
+  unchanged at shell45_f4.txt),
+  carrying its own Run ID
+  8f02550c-c4ea-4794-9090-cbd712a82309,
+  the census unchanged; at this
+  round's hand the shell stands
+  at 8,900 characters (8,912
+  UTF-8 bytes), last edited
+  2026-12-01T02:58:49Z, banked
+  whole at shell45_live_at26.txt
+  in this round's scratch, the
+  settled summary form pointing
+  up to the closure head,
+  standing at none of the three
+  banked head forms, so the
+  citing hands differ and the
+  figure stands in drift-aware
+  form; the Trunk note at this
+  round's hand stands in its
+  merged form at 113 characters
+  (updated 2026-12-01T03:07:09Z),
+  banked whole at
+  trunk_note45_live.txt, its
+  waiting form banked whole in
+  the Round 25 scratch at
+  pr45_comment_7298846295.txt,
+  the waiting text at 137
+  characters as banked at the
+  Round 25 lane's final census;
+  CodeRabbit's 555-character
+  append stands banked verbatim
+  at coderabbit_append45.txt in
+  the Round 25 scratch and absent
+  from the restored-whole body;
+  hosted CI at the final head
+  stands at eight check runs at
+  this round's hand (banked at
+  pr45_check_runs_final.json):
+  the gate twice, CodeQL, the
+  three Analyze checks, and
+  CodeRabbit at success or
+  neutral as the body names them,
+  the eighth the queue's own
+  Trunk Merge Queue (main) run at
+  success. The two review
+  comments stand dispositioned as
+  Round 25's items record:
+  4748518324, on RF-147,
+  dismissed, the two-form
+  deferral the comment flagged
+  standing disclosed in the item
+  itself, CodeRabbit itself later
+  marking the comment Addressed
+  in commit 8dfffbb; 4748518332,
+  on RF-149, valid in its
+  head-gate half, the head gate's
+  account standing repaired in
+  the completion commit, and
+  dismissed in its
+  composition-fault half, the
+  fault the comment named
+  standing stated in the item's
+  events sentence at the
+  comment's own hand. The three
+  reviews of PR 45 stand
+  discharged: the spec review
+  approved withheld on one Minor,
+  that the composition fault's
+  account in the closure item
+  omitted the first body patch's
+  size and bank name, the figure
+  standing in the Round 25 lane
+  record alone; the standards
+  review approved withheld on one
+  Minor, that the disposition
+  sentence's compressed
+  appositive mislabels the
+  composition fault as the write
+  fault on first parse, both
+  events standing stated
+  distinctly elsewhere in the
+  same items, the standards
+  verdict itself standing
+  delivered by a third seating
+  after two seatings ended
+  without a delivered report; the
+  red team approved with no
+  findings, its re-run of the
+  surface instrument against the
+  reassembled head binary
+  byte-identical to both lane
+  banks and its adversarial
+  battery standing as RF-153's
+  contrasts. Round 25's two
+  corrections stand discharged
+  here, each in one line: the
+  first body patch stands at
+  41,112 characters, banked at
+  body_readback.txt in the Round
+  25 scratch, naming the closure
+  head 8af92fc9 as its reviewed
+  head, superseded by the
+  restored-whole body at 43,047
+  characters naming 1ea83c73; and
+  the RF-149 disposition stands
+  restated in the separated form,
+  the composition fault, the
+  first body composition naming
+  the closure head as the
+  reviewed head, standing in its
+  own clause, and the EDQUOT
+  write fault at the PR opening
+  standing in its own clause, the
+  compressed appositive that ran
+  them together standing
+  corrected, not repeated. The
+  owner's landing comment
+  (7299710463, banked whole at
+  pr45_comment_7299710463.txt)
+  records the landing through the
+  Trunk queue, charges Round 26
+  with this read-back in this
+  form, item 3 standing passing,
+  and the red team's refinement
+  standing available. Item 3
+  stands verified passing at this
+  round's hand, not repaired: the
+  repo description, README line
+  3, and the Cargo.toml
+  description field stand
+  byte-identical, each 145
+  characters and 145 UTF-8 bytes,
+  read from repo_description.txt,
+  the base tree's README, and the
+  base tree's Cargo.toml at this
+  lane's hand. The red team's
+  banked refinement, that the
+  number equality RF-148 measured
+  is scoped to
+  validation-admitted number
+  fields, its seq-1.0 cell and
+  its call_id cell excluded as
+  invalid tapes on both arms with
+  byte-identical stderr before
+  the key is consulted, stands
+  carried by name here and celled
+  directly in RF-153, this
+  round's fresh surface touching
+  validation as the charge
+  provides.
