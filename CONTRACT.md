@@ -7677,3 +7677,208 @@ sentence is superseded for every round until that one.
   on this box. Retroforge stands at
   24 of 100 rounds closed with this
   round.
+- RF-145. Round 25 first read PR 43 whole,
+  the Round 24 pull request. The
+  body stands at 33,869 characters:
+  the Round 24 lane's composed body
+  restored whole at its final
+  re-patch (31,087 characters, with
+  CodeRabbit's auto-generated
+  release-notes block standing
+  absent from it, its 556
+  characters banked verbatim in the
+  Round 24 scratch at
+  coderabbit_append43.txt and
+  stated in RF-144, the body's Step
+  0 section, and Known deviations,
+  not carried) and the owner
+  completion record appended after
+  it. The census around it at this
+  lane's hand: 4 issue comments, 0
+  reviews, 0 review comments, every
+  body read to its end and banked
+  whole in this round's scratch.
+  The issue comments are the
+  trunk-io merged notice
+  (7297264127, below); the
+  CodeRabbit shell (7297266951,
+  below); the Round 24 lane's
+  "/trunk merge" (7297583714, 12
+  characters); and the owner's
+  landing comment (7297797221,
+  3,276 characters), which stands
+  last. The landing is censused: PR
+  43 landed through the Trunk queue
+  on 2026-12-01 as squash commit
+  97c922b9681d822795bc306e925f6034569ed841
+  on main, single parent
+  c146af097e3e72b2193e88e12b551e32985c4256,
+  its tree
+  71619d725f47feadac994415634ae002984e6346
+  identical to the reviewed head
+  tree, the final head standing at
+  11115a4b in seven commits
+  (ffabd4a1, d3c868b5, 8450b168,
+  f43bf93a, b32a9a79, 34db21a6,
+  11115a4b), and main's ref at this
+  lane's hand stands at 97c922b9.
+  PR 43 charges Round 25 with six
+  charges, in the landing comment's
+  order, each discharged or carried
+  by name in this round's items:
+  this read-back, discharging the
+  two composition faults and the
+  final head's step 0 account with
+  its shell description corrected
+  (below); the standing regression
+  (RF-146); the codespace gate with
+  the gate item naming every bank
+  and every launch instant in its
+  own text (RF-147); a fresh
+  surface whose cell enumeration is
+  written from the instrument
+  itself (RF-148); closure with the
+  final body restored whole at the
+  final re-patch and every
+  environmental event, lane-side
+  composition faults included,
+  stated in the closure item and
+  the body (RF-149); and item 3
+  verified PASSING, not repaired
+  (below). The two composition
+  faults, discharged each in one
+  line as charged: the early fetch
+  draft briefly banked PR 41's
+  477-char reply comment as the
+  shell, corrected from
+  pr41_comments.json in the same
+  sitting; and the completion
+  script's first two runs failed on
+  local form errors, wrapped-item
+  replacement and manifest field
+  order, before the third run's
+  push with the tree asserted
+  equal. Neither fault stands in
+  RF-144 or in the body as landed;
+  both stand stated here, and no
+  figure or bank of Round 24 rests
+  on either. The final head's step
+  0 account, carried here in the
+  remedy's form per RF-144's
+  scoping, with the shell
+  description corrected against the
+  banks' own text: at the closure
+  head 34db21a6 the shell stood
+  first in its in-progress form at
+  5,209 characters (5,211 UTF-8
+  bytes, last edited
+  2026-12-01T01:14:37Z), banked
+  whole in the Round 24 scratch at
+  shell43_poll1.txt; it settled at
+  11,100 characters (11,117 UTF-8
+  bytes, last edited
+  2026-12-01T01:17:12Z), banked
+  whole at shell43_poll2.txt and
+  read back unchanged at the next
+  poll, banked at
+  shell43_poll3.txt, stating that
+  no actionable comments were
+  generated in the recent review;
+  no review and no inline finding
+  stands at the head, the census at
+  the settled hand standing at 2
+  issue comments, 0 reviews, and 0
+  review comments, the second
+  comment the Trunk note at its
+  403-character waiting form
+  (comment 7297264127, posted
+  2026-12-01T01:14:29Z); and hosted
+  CI at the closure head stood at
+  seven check runs, all success:
+  the gate twice, CodeQL, the three
+  Analyze checks, and CodeRabbit.
+  At the final head 11115a4b the
+  shell stood in its incremental
+  form at 13,802 characters (13,821
+  UTF-8 bytes, last edited
+  2026-12-01T01:24:44Z), banked
+  whole at shell43_f1.txt and read
+  back unchanged at shell43_f2.txt,
+  no actionable comments, no
+  review, and no inline findings,
+  the census at the final hand
+  standing at 2 issue comments, 0
+  reviews, and 0 review comments;
+  hosted CI at the final head
+  stands as the body names it, the
+  gate twice, CodeQL, and the three
+  Analyze checks at success with
+  CodeRabbit completed neutral, and
+  at this lane's hand eight check
+  runs stand at the head, the
+  eighth the queue's own Trunk
+  Merge Queue (main) run at
+  success. The correction: the
+  closure head's shell carries a
+  Run ID in its text from the first
+  poll,
+  fa63715f-a72c-4811-ad6d-564197ee7ad7,
+  and the final head's shell
+  carries its own Run ID,
+  35edb5ea-9a27-4160-be85-7242165a2285,
+  the closure head's ID standing in
+  its previous-review section
+  besides; Merge Risk stands
+  assessed as Minimal in the
+  shell's text at both heads, only
+  the summary icon's asset name,
+  risk-unassessed, carrying
+  unassessed; RF-144's landed
+  clauses, that no Run ID stands in
+  the shell's text and that its
+  Merge Risk stands in its
+  unassessed icon form, stand
+  corrected to this form, nothing
+  operative resting on either
+  clause. The shell's live form at
+  this lane's hand stands at 11,104
+  characters (11,121 UTF-8 bytes),
+  last edited 2026-12-01T01:30:35Z,
+  banked whole in this round's
+  scratch at shell43_live_at25.txt
+  and byte-identical to the Round
+  24 lane's post-merge bank: a
+  re-render pointing up to the
+  closure head and carrying the
+  closure head's Run ID, standing
+  at neither banked head form, so
+  the citing hands differ and the
+  figure stands in drift-aware
+  form; the trunk note at this hand
+  stands settled in its merged form
+  at 113 characters, its updated
+  stamp 2026-12-01T01:40:26Z,
+  against the 403 characters of its
+  waiting form at the closure
+  census, the 137 characters the
+  standards hand read, and the 209
+  characters the red team's hand
+  read, all in drift-aware form.
+  The Round 24 red team's banked
+  observation, that deduplication
+  is by parsed content and not file
+  digest (its V2 cell, a
+  re-serialized tape under a new
+  digest adding nothing), stands
+  carried by name here and celled
+  directly in this round's fresh
+  surface (RF-148), which touches
+  aggregation as the charge
+  provides. Item 3 stands PASSING
+  at this lane's hand, verified in
+  its three homes and not repaired:
+  the repository description,
+  README line 3, and the Cargo.toml
+  description field stand
+  byte-identical, each 145
+  characters and 145 UTF-8 bytes.
