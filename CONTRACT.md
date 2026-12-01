@@ -10518,3 +10518,96 @@ sentence is superseded for every round until that one.
   gate's banks standing named in
   the full form beside their
   sizes.
+- RF-163. The seq value-class
+  surface stands measured fresh,
+  a surface Rounds 1 to 27 did
+  not cell as a class: which JSON
+  value classes an event's seq
+  field can carry while the tape
+  stays admitted, and how each
+  class lands in the run. The
+  instrument (rf163.py) derives
+  each variant from Q, the
+  quickstart tape (995 bytes at
+  sha256 80390bc6, canonical
+  digest 47f1b05b), varying the
+  first event's seq, whose
+  correct value is 0, except
+  where a cell states a later
+  position, and runs both arms
+  over eighteen cells, P0 to P17,
+  the contract at every cell
+  being exact agreement on exit
+  code, stdout bytes, and stderr
+  bytes, the checks computed live
+  from the runs themselves. At
+  both builds every variant
+  stands excluded in the
+  control's company (exit 0, the
+  control document whole at 1,161
+  bytes on stdout, the exclusion
+  line and the position defect on
+  stderr): the next position's
+  value (P1, the first event's
+  seq at 1), the negative (P2, at
+  -1), the integer beyond float
+  precision (P3, at
+  9007199254740993), the 21-digit
+  integer beyond the unsigned
+  64-bit range (P4), the string
+  spelling of the correct value
+  (P7, at "0"), true (P8), null
+  (P9), the array form (P10, at
+  [0]), the object form (P11, at
+  {"n": 0}), and the absent key
+  (P12), each under the defect
+  events[0].seq is not 0; the
+  duplicate at the second
+  position (P13, the second
+  event's seq at 0) under the
+  defect events[1].seq is not 1;
+  and the wrong value at the last
+  position (P14, the last event's
+  seq at 0) under the defect
+  events[4].seq is not 4. The
+  surface's headline stands at P5
+  and P6: the float spelling of
+  the correct value (written 0.0
+  in the file text) and the
+  exponent spelling (written 0e0)
+  stand excluded under the same
+  defect, although each variant's
+  canonical digest equals Q's
+  digest 47f1b05b byte for byte,
+  so the seq check turns neither
+  on numeric equality nor on the
+  canonical digest, and the
+  exclusion stands before the
+  deduplication key, as RF-153's
+  boundary recorded for its three
+  celled spellings. Standing
+  alone, the wrong-integer tape
+  (P15), the float-spelling tape
+  (P16), and the absent-key tape
+  (P17) each exit 1 with empty
+  stdout, the exclusion line and
+  the defect on stderr (119, 121,
+  and 120 bytes) and the
+  no-valid-tapes line last. Every
+  cell's checks stand at zero
+  failed at both builds, the
+  outputs banked at
+  rf163_base_out.txt and
+  rf163_head_out.txt. Postures
+  stand scoped to this cell
+  selection: the classes celled
+  here are the wrong integers at
+  three positions, the two
+  integer range edges, the float
+  and exponent spellings of the
+  correct value, the string
+  spelling, the boolean, the
+  null, the array and object
+  forms, and the absent key, and
+  no reading stands claimed for a
+  class the cells do not carry.
