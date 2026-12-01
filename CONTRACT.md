@@ -10416,14 +10416,19 @@ sentence is superseded for every round until that one.
   at every cell, the outputs
   banked at rf103_head_out.txt
   through rf158_head_out.txt.
-- RF-162. The full gate stands
+- RF-162. The full gates stand
   run in the retroforge-build
   codespace at the base tree of
-  main 83085889, under the
-  rotation rule. The codespace
-  start stood refused at twenty
-  attempts on the fleet cap
-  (attempts 1 to 20, each
+  main 83085889 and at the staged
+  closure tree, under the
+  rotation rule, the machine
+  stopped the moment each gate
+  finished and verified Shutdown
+  after each. The base gate: the
+  codespace start stood refused
+  at twenty attempts on the fleet
+  cap (attempts 1 to 20, from
+  2026-12-01T07:42:33Z, each
   attempt's instant banked at
   cs_start_attempt<N>_instant.txt
   at 21 bytes and its output at
@@ -10469,7 +10474,7 @@ sentence is superseded for every round until that one.
   1; the pin's digest_cli suite
   passed 5 with the golden
   constant count at 1, exit 0.
-  The stage banks stand at
+  The base stage banks stand at
   logs/stage-base-test.log (4561
   bytes, its attempt bank at
   logs/stage-base-test.log.attempt1
@@ -10491,13 +10496,11 @@ sentence is superseded for every round until that one.
   through binparts/partae
   (540,354 bytes each for partaa
   through partad, 122,648 bytes
-  for partae). The codespace was
-  stopped the moment the gate
-  finished (the stop banked at
-  cs_stop_base_out.txt at 13
-  bytes, exit 0; its verification
-  banked at
-  cs_stop_base_verify.txt at 1663
+  for partae). The base stop
+  stands banked at
+  cs_stop_base_out.txt (13 bytes,
+  exit 0) and
+  cs_stop_base_verify.txt (1663
   bytes, the list at that hand
   reading the machine in its
   transitional form), and the
@@ -10506,18 +10509,120 @@ sentence is superseded for every round until that one.
   completion lane's hand (the
   list banked at
   cs_list_thirdlane.txt at 1660
-  bytes). The head gate's
-  launches, banks, and figures
-  stand scoped to this item's
-  full form in the completion
-  commit; no head gate figure
-  stands in this closure form,
-  and the banks named here are
-  the base gate's banks on disk
-  at this form's hand, the head
-  gate's banks standing named in
-  the full form beside their
-  sizes.
+  bytes). The head gate: the
+  codespace start stood refused
+  at twenty-nine attempts on the
+  fleet cap (attempts 1 to 29,
+  each attempt's instant banked
+  at
+  cs_start_head_attempt<N>_instant.txt
+  at 21 bytes and its output at
+  cs_start_head_attempt<N>_out.txt
+  at 224 bytes, each output
+  carrying the same refusal) and
+  answered attempt 30 at
+  2026-12-01T09:18:21Z (the
+  attempt's instant banked at
+  cs_start_head_attempt30_instant.txt
+  at 21 bytes, its output at
+  cs_start_head_attempt30_out.txt
+  at 7 bytes, the success banked
+  at cs_start_head_success.txt at
+  35 bytes, the loop's driver
+  banked at
+  cs_start_head_driver.log at
+  4267 bytes). The staged closure
+  tree (24 files) was uploaded
+  and the gate launched once, at
+  2026-12-01T09:22:37Z (the
+  launch's instant banked at
+  cs_head_launch1_instant.txt at
+  21 bytes), and ran from
+  2026-12-01T09:22:45Z to
+  2026-12-01T09:23:43Z whole on
+  launch 1 (the run banked at
+  gate_head_exits.txt at 1207
+  bytes, its console at
+  gate_head_console.log at 374
+  bytes): the probe gate stood
+  open after two tries; the copy
+  verification stood at files=24
+  with no bad and no missing
+  entries, exit 0; the test stage
+  passed 48 tests (9 library, 27
+  proposals, 12 rescue, two
+  further suites at zero) whole
+  on attempt 1, exit 0; clippy
+  exited 0 whole on attempt 1;
+  fmt exited 0 whole on attempt
+  1; the pin's digest_cli suite
+  passed 5 with the golden
+  constant count at 1, exit 0.
+  The head stage banks stand at
+  logs/stage-head-test.log (4562
+  bytes, its attempt bank at
+  logs/stage-head-test.log.attempt1
+  at 4562 bytes),
+  logs/stage-head-clippy.log (643
+  bytes, its attempt bank at 643
+  bytes), logs/stage-head-fmt.log
+  (102 bytes, its attempt bank at
+  102 bytes), and
+  logs/stage-head-digest.log
+  (1045 bytes, its attempt bank
+  at 1045 bytes). The head binary
+  stands at 1,690,800 bytes at
+  sha256
+  c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b,
+  byte-identical to the base
+  build, its parts banked at
+  binparts-head/partaa through
+  binparts-head/partae (540,354
+  bytes each for partaa through
+  partad, 122,648 bytes for
+  partae). The head stop stands
+  banked at cs_stop_head_out.txt
+  (13 bytes, exit 0) and
+  cs_stop_head_verify.txt (1771
+  bytes, the list at that hand
+  reading the machine in its
+  transitional form), and the
+  machine stands verified
+  Shutdown at the lane's later
+  hand (the list banked at
+  cs_list_headstop_verify.txt at
+  1767 bytes). The banks named in
+  this item are every gate bank
+  on disk at this form's hand,
+  counted by class: for the base
+  gate, one start driver bank,
+  twenty-one start instant banks,
+  twenty-one start output banks,
+  one start success bank, one
+  launch instant bank, one run
+  bank and one console bank,
+  eight stage banks, five binary
+  part banks, and two stop banks;
+  for the head gate, one start
+  driver bank, thirty start
+  instant banks, thirty start
+  output banks, one start success
+  bank, one launch instant bank,
+  one run bank and one console
+  bank, eight stage banks, five
+  binary part banks, and two stop
+  banks; and two codespace list
+  banks carrying the Shutdown
+  verifications. One zero-byte
+  bank stands among the round's
+  banks and stands named here as
+  an event bank:
+  run_base28_rest_driver.log at
+  zero bytes, the interrupted
+  first regression launch's
+  driver log. No other zero-byte
+  bank stands among the gate
+  banks.
 - RF-163. The seq value-class
   surface stands measured fresh,
   a surface Rounds 1 to 27 did
@@ -10614,50 +10719,122 @@ sentence is superseded for every round until that one.
 - RF-164. Round 28 closes the
   round at 28 of 100. Its delta
   against main 83085889 stands
-  confined to CONTRACT.md: five
-  slice commits carrying RF-160
-  through RF-164 in their staged
-  order, this item standing in
-  its closure-head form in the
-  fifth, and no README change
-  rides the round. The round's
-  environmental events stand to
-  the closure head as follows.
-  The GitHub rate stood checked
-  once before the read-back batch
-  (the fetch script's own read,
+  confined to CONTRACT.md: the
+  chain standing at six commits
+  (fc5f2586, ab7d9fff, 9458434f,
+  3044d439, 5914c3fc, and the
+  completion commit carrying this
+  form), each CONTRACT.md alone,
+  and no README change rides the
+  round. This final form carries
+  the closure head's step 0
+  account and the completion; the
+  events after the completion
+  head stand in the gate report
+  and in this body's Step 0
+  section and Disclosures alone,
+  not deferred from this item by
+  reference but standing outside
+  its scope as this sentence
+  states. Step 0 at the closure
+  head 5914c3fc: the census stood
+  at two issue comments, no
+  review, and no review comments.
+  The shell (7305811255) stood
+  first in its in-progress form
+  at 5,194 characters (5,196
+  UTF-8 bytes, last edited
+  2026-12-01T08:48:28Z, banked at
+  shell51_poll1.txt) and settled
+  at 10,899 characters (10,912
+  UTF-8 bytes, last edited
+  2026-12-01T08:50:32Z, banked at
+  shell51_poll2.txt and read
+  unchanged at
+  shell51_poll3.txt); the Run ID
+  f1318035-c2bb-4639-8b09-554e4f2584be
+  stands in the shell's own text
+  in both forms; Merge Risk
+  assessed as Minimal in the
+  shell's text, its risk passage
+  stating that the change only
+  adds records to the contract
+  document and does not change
+  runtime behavior, so there is
+  no identified merge risk; the
+  shell's pre-merge checks stood
+  at four passed (Description,
+  Title, Linked Issues, Out of
+  Scope Changes); the shell
+  records that no actionable
+  comments were generated in the
+  recent review, and no review
+  object and no review comment
+  stand at this head, so no
+  finding stands to disposition
+  at the closure head. The Trunk
+  note (7305807162) stood at its
+  403-char waiting form (last
+  edited 2026-12-01T08:48:18Z,
+  banked whole at
+  pr51_comment_7305807162_poll1.txt,
+  the per-form bank holding the
+  cited form itself). Hosted CI
+  at the closure head stood at
+  seven check runs at the settled
+  hand, all completed at success:
+  the gate twice, CodeQL,
+  CodeRabbit, and the three
+  Analyze checks. CodeRabbit's
+  release-notes append stood on
+  the body at the closure head at
+  653 characters, banked verbatim
+  at coderabbit_append48.txt, and
+  stands absent from the
+  restored-whole body. The
+  round's environmental events
+  stand as follows, each event in
+  its own clause where events
+  stand named together. The
+  GitHub rate stood checked once
+  before the read-back batch (the
+  fetch script's own read,
   standing in its console
-  output), and no rate-limit
-  event stands at any stage to
-  the closure head. The original
-  build lane died in a daemon
-  restart at about
-  2026-12-01T07:22Z, mid-run of
-  the base regression, its
-  scratch frozen from 07:21Z; the
-  bench owner verified the freeze
-  at 07:26Z and reseated the
-  round to a first completion
-  lane at about 07:27Z. That
-  lane's remainder driver re-ran
-  whole the two base outputs the
-  restart had cut (rf134 and
-  rf137, each preserved first
-  under a partial bank,
-  rf134_base_out_partial1.txt at
+  output), once before the
+  survival check and pushes batch
+  (4,673 of 5,000 remaining at
+  the third completion lane's
+  read), and once before the PR
+  opening (4,219 of 5,000 at the
+  opening script's own read), and
+  no rate-limit event stands at
+  any stage. The original build
+  lane died in a daemon restart
+  at about 2026-12-01T07:22Z,
+  mid-run of the base regression,
+  its scratch frozen from 07:21Z,
+  the bench owner verifying the
+  freeze at 07:26Z and reseating
+  the round at about 07:27Z. The
+  interrupted rest launch's
+  driver log stands at zero bytes
+  at run_base28_rest_driver.log
+  as its event bank, and the two
+  base outputs the restart cut
+  (rf134 and rf137) stand
+  preserved under partial banks
+  (rf134_base_out_partial1.txt at
   2,562 bytes and
   rf137_base_out_partial1.txt at
-  331 bytes), and the interrupted
-  rest launch's driver log stands
-  at zero bytes at
-  run_base28_rest_driver.log as
-  the event's bank. The first
-  completion lane died on a
+  331 bytes) and stand re-run
+  whole by the first completion
+  lane's remainder driver. The
+  first completion lane died on a
   compaction timeout at
   2026-12-01T08:11Z, its scratch
-  frozen from 08:05Z, after the
-  codespace start loop it drove
-  stood refused at twenty
+  frozen from 08:05Z. The
+  codespace start loop that lane
+  drove stood refused at twenty
   attempts on the fleet cap
   (attempts 1 to 20, from
   2026-12-01T07:42:33Z) and
@@ -10667,40 +10844,54 @@ sentence is superseded for every round until that one.
   completion brief failed at
   bootstrap on a database write
   admission timeout and never
-  ran; the second completion lane
-  seated at about
-  2026-12-01T08:19Z verified the
+  ran. The second completion
+  lane, seated at about
+  2026-12-01T08:19Z, verified the
   codespace Available at 08:22Z,
   ran the base gate whole on
   launch 1, copied the binary
   parts back, and issued the
   stop, and then ended at about
   2026-12-01T08:32Z without
-  delivering its report; the
-  round stands reseated to a
-  third completion lane, which
-  verified the standing banks
-  before re-running anything and
+  delivering its report. The
+  third completion lane reseated
+  the round, verified the
+  standing banks before
+  re-running anything, and
   verified the codespace Shutdown
-  at its own hand. The base gate
-  stands run whole on launch 1 as
-  RF-162 records, the machine
-  stopped at its finish. The
-  standing regression and the
-  fresh surface stand run whole
-  at the base build, their checks
-  computed live from the runs and
-  none failing. No EDQUOT
-  refusal, no poll false
-  delivery, and no lane-side
+  at its own hand, the second
+  lane's stop verification bank
+  reading the machine in its
+  transitional form at its hand.
+  The head gate's codespace start
+  stood refused at twenty-nine
+  attempts on the fleet cap
+  (attempts 1 to 29) and answered
+  attempt 30 at
+  2026-12-01T09:18:21Z, a service
+  restart interrupting the third
+  completion lane's wait on the
+  loop while the loop itself
+  stood unharmed in the
+  background and banked its
+  success during the
+  interruption. The head gate ran
+  whole on launch 1 on the staged
+  closure tree and the machine
+  stood stopped at its finish and
+  verified Shutdown after it. The
+  standing regression's runs and
+  the fresh surface's runs stand
+  whole at both builds with no
+  interruption inside them beyond
+  the restart named above. No
+  EDQUOT refusal and no poll
+  false delivery stands in the
+  round, and no lane-side
   composition fault, fetch draft
   fault, or script failure stands
-  in the round to the closure
-  head. The step 0 account for
-  this round's own PR, and any
-  event after the closure head,
-  stand deferred to the
-  completion commit's final form
-  of this item, whose scoping
-  sentence stands in the item
-  itself.
+  in the round's composition to
+  the completion head. No other
+  seat's codespace was touched,
+  and no merge stands performed
+  by any lane.
