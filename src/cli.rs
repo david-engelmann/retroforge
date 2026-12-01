@@ -386,7 +386,7 @@ pub fn run_with_args(raw: &[Vec<u16>], stdout_closed: bool, stderr_closed: bool)
 }
 
 /// The outcome of argparse's walk over a short
-/// cluster whose first character is h (RF-133).
+/// cluster whose first character is h (RF-134).
 /// The help action stands first in the cluster's
 /// action list, so it fires as the walk reaches
 /// it, ahead of any extra the tail would make;
@@ -484,7 +484,7 @@ fn top_help_action(token: &[u16], stdout_closed: bool, stderr_closed: bool) -> O
         // first character; an unknown character
         // ahead of h makes the whole token an extra.
         // An h-first cluster walks as help_walk
-        // walks it (RF-133): the bare tail prints
+        // walks it (RF-134): the bare tail prints
         // the help, the equals and dash tails are
         // the ignored-explicit-argument error.
         if token[1] == 'h' as u16 {
@@ -664,7 +664,7 @@ fn parse_propose(args: &[Token], stdout_closed: bool, stderr_closed: bool) -> Su
             // token or the next value token, and any
             // other character makes the whole token
             // an extra. An h-first cluster is the
-            // exception (RF-133): it walks as
+            // exception (RF-134): it walks as
             // help_walk walks it, the help action
             // standing first in its action list, so
             // a trailing character the whole-match
