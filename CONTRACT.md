@@ -8756,7 +8756,8 @@ sentence is superseded for every round until that one.
   directly in RF-153, this
   round's fresh surface touching
   validation as the charge
-  provides.- RF-151. The standing regression
+  provides.
+- RF-151. The standing regression
   stands run in full at both
   builds, in the form RF-146 set
   and RF-148 extended: twelve
@@ -8853,12 +8854,18 @@ sentence is superseded for every round until that one.
   head build with the same result
   at every cell, the outputs
   banked at rf103_head_out.txt
-  through rf148_head_out.txt.- RF-152. The full gate stands
+  through rf148_head_out.txt.
+- RF-152. The full gates stand
   run in the retroforge-build
   codespace at the base tree of
-  main 2a234c1c, under the
-  rotation rule. The codespace
-  start answered attempt 1 at
+  main 2a234c1c and at the staged
+  closure tree, under the
+  rotation rule, the machine
+  stopped the moment each gate
+  finished and verified Shutdown
+  after each. The base gate: the
+  codespace start answered
+  attempt 1 at
   2026-12-01T03:42:15Z (the
   attempt's instant banked at
   cs_start_attempt1_instant.txt
@@ -8896,7 +8903,7 @@ sentence is superseded for every round until that one.
   1; the pin's digest_cli suite
   passed 5 with the golden
   constant count at 1, exit 0.
-  The stage banks stand at
+  The base stage banks stand at
   logs/stage-base-test.log (4,562
   bytes, its attempt bank at
   logs/stage-base-test.log.attempt1
@@ -8918,21 +8925,92 @@ sentence is superseded for every round until that one.
   through binparts/partae
   (540,354 bytes each for partaa
   through partad, 122,648 bytes
-  for partae). The codespace was
-  stopped the moment the gate
-  finished and stands verified
-  Shutdown. The head gate's
-  launches, banks, and figures
-  stand scoped to this item's
-  full form in the completion
-  commit; no head gate figure
-  stands in this closure form,
-  and the banks named here are
-  the base gate's banks on disk
-  at this form's hand, the head
-  gate's banks standing named in
-  the full form beside their
-  sizes.- RF-153. A fresh surface stands
+  for partae). The head gate: the
+  codespace start stood refused
+  on the account cap at attempt
+  1, at 2026-12-01T03:56:41Z
+  (HTTP 400, too many codespaces
+  running; the attempt's instant
+  banked at
+  cs_start_head_attempt1_instant.txt
+  at 21 bytes, its output at
+  cs_start_head_attempt1_out.txt
+  at 235 bytes, the refusal
+  banked at
+  cs_start_head_refusal1.txt at
+  235 bytes), and answered
+  attempt 2 at
+  2026-12-01T04:00:48Z (the
+  attempt's instant banked at
+  cs_start_head_attempt2_instant.txt
+  at 21 bytes, its output at
+  cs_start_head_attempt2_out.txt
+  at 18 bytes, the success banked
+  at cs_start_head_success.txt at
+  43 bytes, the driver banked at
+  start26_head_driver.log at 381
+  bytes). The staged closure tree
+  (24 files) was uploaded and the
+  gate launched once, at
+  2026-12-01T04:01:29Z (the
+  launch's instant banked at
+  cshead_launch1_instant.txt at
+  21 bytes), and ran from
+  2026-12-01T04:01:42Z to
+  2026-12-01T04:02:05Z whole on
+  launch 1 (the run banked at
+  gate_head_exits.txt at 1,207
+  bytes, its console at
+  gate_head_console.log at 374
+  bytes): the probe gate stood
+  open after two tries; the copy
+  verification stood at files=24
+  with no bad and no missing
+  entries, exit 0; the test stage
+  passed 48 tests (9 library, 27
+  proposals, 12 rescue, two
+  further suites at zero) whole
+  on attempt 1, exit 0; clippy
+  exited 0 whole on attempt 1;
+  fmt exited 0 whole on attempt
+  1; the pin's digest_cli suite
+  passed 5 with the golden
+  constant count at 1, exit 0.
+  The head stage banks stand at
+  logs/stage-head-test.log (4,561
+  bytes, its attempt bank at
+  logs/stage-head-test.log.attempt1
+  at 4,561 bytes),
+  logs/stage-head-clippy.log (643
+  bytes, its attempt bank at 643
+  bytes), logs/stage-head-fmt.log
+  (102 bytes, its attempt bank at
+  102 bytes), and
+  logs/stage-head-digest.log
+  (1,045 bytes, its attempt bank
+  at 1,045 bytes). The head
+  binary stands at 1,690,800
+  bytes at sha256
+  c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b,
+  byte-identical to the base
+  build, its parts banked at
+  binparts-head/partaa through
+  binparts-head/partae (540,354
+  bytes each for partaa through
+  partad, 122,648 bytes for
+  partae). The banks named in
+  this item are every gate bank
+  on disk at this form's hand:
+  the two start drivers, the
+  start attempt, refusal, and
+  success banks of both gates,
+  the two launch instant banks,
+  the two run banks and their
+  consoles, the sixteen stage
+  banks, and the ten binary part
+  banks, no zero-byte bank
+  standing among them.
+- RF-153. A fresh surface stands
   measured, the validation
   boundary of the propose CLI,
   proposed in the lane record
@@ -9158,53 +9236,187 @@ sentence is superseded for every round until that one.
   the surface stands identical at
   every cell, the run banked at
   rf153_head_out.txt with the
-  documents at docs153-head.- RF-154. Round 26 closes the
+  documents at docs153-head.
+- RF-154. Round 26 closes the
   round at 26 of 100. Its delta
   against main 2a234c1c stands
-  confined to CONTRACT.md: five
-  slice commits carrying RF-150
-  through RF-154 in their staged
-  order, this item standing in
-  its closure-head form in the
-  fifth, and no README change
-  rides the round. The round's
-  environmental events stand to
-  the closure head as follows.
-  The GitHub rate stood checked
-  once before the read-back batch
-  (4,867 of 5,000 remaining at
-  the fetch script's own read,
-  the figure standing in the lane
-  record), and no rate-limit
-  event stands at any stage. The
-  base gate's codespace start
-  answered its first attempt, and
-  no cap refusal stands in this
-  round to the closure head. The
-  fresh surface's base run
-  carries one lane-side
-  instrument event: rf153.py's
-  first expectation at its W14
-  cell, a lone invalid tape
-  yielding the 147-byte empty
-  document, stood against the
-  measured form, the run exiting
-  1 with stdout empty, and the
+  confined to CONTRACT.md: the
+  chain standing at six commits
+  (d4788904, 4fd40ced, a7a401c9,
+  dac7b680, 436a7a48, and the
+  completion commit carrying this
+  form), each CONTRACT.md alone,
+  and no README change rides the
+  round. This final form carries
+  the closure head's step 0
+  account and the completion; the
+  events after the completion
+  head stand in the gate report
+  and in this body's Step 0
+  section and Disclosures alone,
+  not deferred from this item by
+  reference but standing outside
+  its scope as this sentence
+  states. Step 0 at the closure
+  head 436a7a48: the census stood
+  at two issue comments, one
+  review, and one review comment.
+  The shell (7300695879) stood
+  first in its in-progress form
+  at 5,194 characters (5,196
+  UTF-8 bytes, last edited
+  2026-12-01T04:24:03Z, banked at
+  shell47_poll1.txt) and settled
+  at 8,455 characters (8,469
+  UTF-8 bytes, last edited
+  2026-12-01T04:26:06Z, banked at
+  shell47_poll2.txt and read
+  unchanged at
+  shell47_poll3.txt); no Run ID
+  stands in the shell's own text,
+  the review (6125087058,
+  COMMENTED, 3,734 characters,
+  banked at
+  pr47_review_6125087058.txt)
+  carrying its Run ID
+  1dd32960-2186-4260-af0e-7bd675041fcf;
+  Merge Risk assessed as Low in
+  the shell's text, its risk
+  passage stating the formatting
+  defect the review comment
+  carries and that fixing it does
+  not block merging; the shell's
+  pre-merge checks stood at four
+  passed (Description, Title,
+  Linked Issues, Out of Scope
+  Changes). The Trunk note
+  (7300694009) stood at its
+  403-char waiting form (last
+  edited 2026-12-01T04:23:57Z,
+  banked whole at
+  pr47_comment_7300694009.txt).
+  Hosted CI at the closure head
+  stood at seven check runs at
+  the settled hand, all completed
+  at success: the gate twice,
+  CodeQL, CodeRabbit, and the
+  three Analyze checks. The one
+  review comment (4749239102,
+  1,852 characters, on
+  CONTRACT.md at line 8759, its
+  text also naming lines 8856,
+  8935, and 9161, banked at
+  pr47_reviewcomment_4749239102.txt)
+  stands valid and stands
+  repaired in the completion
+  commit: the comment found that
+  RF-150 through RF-154 render as
+  one list item, each marker
+  following the previous item's
+  last word on its line, and the
+  completion commit inserts the
+  missing newline at each of the
+  four boundaries (before the
+  RF-151, RF-152, RF-153, and
+  RF-154 markers), no item text
+  changed. The round's
+  environmental events stand as
+  follows, each event in its own
+  clause where events stand named
+  together. The GitHub rate stood
+  checked once before the
+  read-back batch (4,867 of 5,000
+  remaining at the fetch script's
+  own read, the figure standing
+  in the lane record) and once
+  before the PR opening (1,573 of
+  5,000), and no rate-limit event
+  stands at any stage. The base
+  gate's codespace start answered
+  its first attempt, no refusal
+  standing at that gate. The head
+  gate's codespace start stood
+  refused once on the account
+  cap, at 2026-12-01T03:56:41Z
+  (HTTP 400, too many codespaces
+  running, banked at
+  cs_start_head_refusal1.txt at
+  235 bytes), and answered its
+  second attempt at
+  2026-12-01T04:00:48Z. The fresh
+  surface's base run carries one
+  lane-side instrument event:
+  rf153.py's first expectation at
+  its W14 cell, a lone invalid
+  tape yielding the 147-byte
+  empty document, stood against
+  the measured form, the run
+  exiting 1 with stdout empty and
+  121 bytes of stderr, and the
   run's bank records one failed
   check at that cell (banked at
   rf153_base_out.txt), the
   expectation standing corrected
   in the head instrument
   (rf153_head.py) and the base
-  bank standing as banked; no
-  other script failure, fetch
-  fault, or composition fault
-  stands in the round to the
-  closure head. The step 0
-  account for this round's own
-  PR, and any event after the
-  closure head, stand deferred to
-  the completion commit's final
-  form of this item, whose
-  scoping sentence stands in the
-  item itself.
+  bank standing as banked. The
+  push script's first run stands
+  as a lane-side script event:
+  push26.py, copied from the
+  Round 25 script, carried the
+  earlier round's main constant
+  (97c922b9, the Round 24 squash)
+  in its head assert, its own
+  assert refusing before any push
+  stood made, the live main
+  standing at 2a234c1c, the
+  constant standing corrected and
+  the push re-run whole, every
+  pushed tree asserted equal to
+  its staged manifest. Two
+  drafting faults stood in the
+  items draft and were corrected
+  against the banks before
+  composition, never reaching
+  CONTRACT text: the flighttape
+  pin figure stood written in an
+  earlier round's form (260
+  passed in 4.92s) against
+  verify26_out.txt's blob form,
+  corrected in the draft; and the
+  regression instrument count
+  stood written thirteen for
+  twelve, corrected in the draft.
+  One lane-side composition fault
+  stands in the round:
+  compose26.py appended each
+  wrapped item to the CONTRACT
+  text with no separator, and
+  this round's wrapped items end
+  without a newline where the
+  earlier rounds' ended with one,
+  so the RF-151, RF-152, RF-153,
+  and RF-154 markers followed the
+  previous item's last word on
+  its line in every staged slice
+  from S2 onward (the boundaries
+  standing at the staged closure
+  tree's CONTRACT lines as the
+  review comment records them),
+  the fault standing found by
+  CodeRabbit's review comment
+  4749239102 and repaired in the
+  completion commit as this item
+  records, no item text changed
+  by the repair. No other
+  lane-side composition fault,
+  fetch draft fault, or script
+  failure stands in the round to
+  the completion head. No
+  CodeRabbit append stood on the
+  shell at the closure head; any
+  append at a later head stands
+  banked verbatim, stated in this
+  body's Step 0 section and Known
+  deviations, and not carried in
+  the restored-whole body.
