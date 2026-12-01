@@ -7999,35 +7999,43 @@ sentence is superseded for every round until that one.
   item's runs at either build,
   every run standing whole. No
   figure moved against Round 24.
-- RF-147. The gate item stands in its
-  closure form in the closure
-  commit; its completion form,
-  carried in the completion commit,
-  names every gate bank the round
-  leaves on disk and states every
-  launch's instant in its own text,
-  codespace start attempts
-  included, with no deferral to the
-  body. In this form the item
-  records what stands measured at
-  the closure head. Both full gates
-  stand charged to the
+- RF-147. Both full gates stand run in the
   retroforge-build codespace under
-  the rotation rule. The base gate
-  stands run: the codespace's start
+  the rotation rule, the machine
+  started for each gate and stopped
+  the moment the gate finished,
+  verified Shutdown after each, and
+  no other seat's codespace
+  touched. Every gate bank the
+  round leaves on disk stands named
+  here with its size, and every
+  launch's instant stands stated in
+  this item's own text, codespace
+  start attempts included, with no
+  deferral to the body. The base
+  gate: the codespace's start
   answered on its first attempt at
-  2026-12-01T01:52:52Z, the
-  attempt's instant banked at
-  cs_start_attempt1_instant.txt and
-  its output at
-  cs_start_attempt1_out.txt, no
-  refusal standing at this gate;
-  the gate launched at
+  2026-12-01T01:52:52Z, its instant
+  banked at
+  cs_start_attempt1_instant.txt (21
+  bytes), its output at
+  cs_start_attempt1_out.txt (18
+  bytes), its success banked at
+  cs_start_success.txt (43 bytes),
+  and the start driver's own log at
+  cs_start_loop_out.txt (186
+  bytes); no refusal stands at this
+  gate, a fleet slot having freed
+  between this lane's seating
+  check, which read two other
+  seats' machines Available, and
+  the attempt. The gate launched at
   2026-12-01T01:54:14Z, the instant
   banked at
-  csbase_launch1_instant.txt, and
-  ran whole on that launch, the run
-  standing 2026-12-01T01:54:22Z to
+  csbase_launch1_instant.txt (21
+  bytes), and ran whole on that
+  launch, the run standing
+  2026-12-01T01:54:22Z to
   2026-12-01T01:54:44Z with every
   stage at attempt 1: the probe
   gate opened after 2 tries, the
@@ -8052,28 +8060,109 @@ sentence is superseded for every round until that one.
   bytes, gate_base_console.log at
   374 bytes, and the eight stage
   banks under logs/
-  (stage-base-test.log and its
-  attempt bank at 4,561 bytes each,
-  stage-base-clippy.log and its
-  attempt bank at 643 bytes each,
-  stage-base-fmt.log and its
-  attempt bank at 102 bytes each,
-  stage-base-digest.log and its
-  attempt bank at 1,045 bytes
-  each), and the binary itself
-  copied back in five base64 parts
-  banked under binparts/ and
+  (stage-base-test.log and
+  stage-base-test.log.attempt1 at
+  4,561 bytes each,
+  stage-base-clippy.log and
+  stage-base-clippy.log.attempt1 at
+  643 bytes each,
+  stage-base-fmt.log and
+  stage-base-fmt.log.attempt1 at
+  102 bytes each,
+  stage-base-digest.log and
+  stage-base-digest.log.attempt1 at
+  1,045 bytes each), and the binary
+  itself copied back in five base64
+  parts banked under binparts/
+  (partaa, partab, partac, and
+  partad at 540,354 bytes each,
+  partae at 122,648 bytes) and
   verified against the remote
-  sha256. The head gate stands run
-  on the staged closure tree under
-  the same discipline, its banks
-  and launch instants named in this
-  item's completion form. The
-  codespace stands stopped after
-  each gate and verified Shutdown.
-  The local build slot stands
-  unused this round; no gate ran on
-  this box and no local cargo build
+  sha256. The head gate, on the
+  staged closure tree: the
+  codespace's start stood refused
+  twice on the fleet two-machine
+  cap, the first attempt at
+  2026-12-01T02:01:17Z and the
+  second at 2026-12-01T02:05:21Z,
+  each returning HTTP 400, too many
+  codespaces running, the running
+  machines being the tetlock lane's
+  gate machine and muda-build,
+  other seats' machines; each
+  attempt's instant stands banked
+  (cs_start_head_attempt1_instant.txt
+  and
+  cs_start_head_attempt2_instant.txt,
+  21 bytes each), each attempt's
+  output banked
+  (cs_start_head_attempt1_out.txt
+  and
+  cs_start_head_attempt2_out.txt,
+  235 bytes each), and each refusal
+  copied at
+  cs_start_head_refusal1.txt and
+  cs_start_head_refusal2.txt (235
+  bytes each); the third attempt
+  answered at 2026-12-01T02:10:24Z,
+  its instant banked at
+  cs_start_head_attempt3_instant.txt
+  (21 bytes), its output at
+  cs_start_head_attempt3_out.txt
+  (18 bytes), its success at
+  cs_start_head_success.txt (43
+  bytes), and the start driver's
+  log at cs_start_head_loop_out.txt
+  (561 bytes). The gate launched at
+  2026-12-01T02:13:55Z, the instant
+  banked at
+  cshead_launch1_instant.txt (21
+  bytes), and ran whole on that
+  launch, the run standing
+  2026-12-01T02:14:08Z to
+  2026-12-01T02:14:29Z with every
+  stage at attempt 1 and exit 0 at
+  the base gate's dispositions: the
+  probe gate opened after 2 tries,
+  the work copy verified against
+  the manifest at 24 files, cargo
+  test 48 passed in the same split,
+  clippy and fmt clean, the pin's
+  digest_cli suite 5 passed with
+  the golden constant count 1, and
+  the port binary at 1,690,800
+  bytes with sha256
+  c5ebd844e8bcc79167d6aff5588227bceefa0aa01ae34e8a0e089040f4d4883b,
+  byte-identical to the base gate's
+  build: on one machine, with this
+  round's delta confined to
+  CONTRACT.md, the compiled
+  artifact does not move. Its banks
+  stand copied back:
+  gate_head_exits.txt at 1,207
+  bytes, gate_head_console.log at
+  374 bytes, and the eight stage
+  banks under logs/ at the base
+  gate's sizes (stage-head-test.log
+  and its attempt bank at 4,561
+  bytes each, stage-head-clippy.log
+  and its attempt bank at 643 bytes
+  each, stage-head-fmt.log and its
+  attempt bank at 102 bytes each,
+  stage-head-digest.log and its
+  attempt bank at 1,045 bytes
+  each), and the binary in five
+  base64 parts banked under
+  binparts-head/ at the base parts'
+  sizes and verified against the
+  remote sha256. The gate driver
+  gate25.sh stands at 4,217 bytes
+  in the lane scratch and in the
+  codespace besides. No bank named
+  here stands at zero bytes. The
+  local build slot stands unused
+  this round; no gate ran on this
+  box and no local cargo build
   stands charged. The survival
   check stands before the pushes:
   the recursive tree diff of the
@@ -8257,39 +8346,162 @@ sentence is superseded for every round until that one.
   counts its moments again. The
   port documents stand banked under
   docs148-base/ and docs148-head/.
-- RF-149. Round 25 closes. This item stands
-  in its closure-head form in the
-  closure commit; its final form,
-  carried in the completion commit,
-  carries the step 0 account whole
-  with its scoping sentence in the
-  item itself. In this form the
-  item records: the round stands at
-  25 of 100 in this CONTRACT, the
-  README carrying no change this
-  round and no rounds ledger line
-  standing re-added. The
-  environmental events of the
-  round, each stated here and in
-  the body: the codespace's start
-  for the base gate answered on its
-  first attempt at
-  2026-12-01T01:52:52Z, no cap
-  refusal standing at that gate, a
-  fleet slot having freed between
-  this lane's seating check, which
-  read two other seats' machines
-  Available, and the attempt; the
-  standing regression's runs and
-  the fresh surface's runs stand
-  whole at both builds with no
-  interruption inside them; and the
+- RF-149. Round 25 closes at 25 of 100 in
+  this CONTRACT, the README
+  carrying no change this round and
+  no rounds ledger line standing
+  re-added. The environmental
+  events of the round, each stated
+  here and in the body: the
+  codespace's start for the base
+  gate answered on its first
+  attempt at 2026-12-01T01:52:52Z,
+  no cap refusal standing at that
+  gate, a fleet slot having freed
+  between this lane's seating
+  check, which read two other
+  seats' machines Available, and
+  the attempt; the codespace's
+  start for the head gate stood
+  refused twice on the fleet
+  two-machine cap, at
+  2026-12-01T02:01:17Z and
+  2026-12-01T02:05:21Z (HTTP 400,
+  too many codespaces running), the
+  running machines being the
+  tetlock lane's gate machine and
+  muda-build, other seats'
+  machines, never touched, and
+  answered on its third attempt at
+  2026-12-01T02:10:24Z, both
+  refusals and every attempt
+  instant standing accounted in
+  RF-147; the standing regression's
+  runs and the fresh surface's runs
+  stand whole at both builds with
+  no interruption inside them; the
   local build slot carried no build
-  this round, no gate ran on this
-  box, and no other seat's
-  codespace was touched. Step 0 at
-  this head stands charged and
-  stands accounted whole in this
-  item's final form; no finding
-  stands repaired or dismissed at
-  this form.
+  this round and no gate ran on
+  this box; and this box's write
+  fault refused the PR-opening
+  script's local banking after the
+  POST had returned this pull
+  request open at the asserted
+  head, the write of the PR
+  number's bank raising EDQUOT with
+  the volume at 100 percent and the
+  file tools refusing the same
+  write, the lane clearing its
+  download caches without relief
+  and then deleting its own
+  scratch's two cargo target trees
+  and the surface battery sandboxes
+  before writes answered again, the
+  gate binaries standing unharmed
+  as their banked base64 parts,
+  each reassembly verified at the
+  gate's sha256 and the head parts
+  re-verified after the deletion,
+  every battery having completed
+  before it, and the PR itself
+  never in doubt, its number,
+  state, and head standing printed
+  in the failed run's own output
+  and re-read live at the polls. No
+  other lane-side composition
+  fault, fetch draft fault, or
+  script failure stands in this
+  round's composition. Step 0 at
+  the closure head: the CodeRabbit
+  shell (comment 7298848456) stood
+  first in its in-progress form at
+  5,194 characters (5,196 UTF-8
+  bytes, last edited
+  2026-12-01T02:39:16Z), banked
+  whole in the lane scratch at
+  shell45_poll1.txt; it settled at
+  8,892 characters (8,904 UTF-8
+  bytes, last edited
+  2026-12-01T02:42:24Z), banked
+  whole at shell45_poll2.txt and
+  read back unchanged at the next
+  poll, banked at
+  shell45_poll3.txt. Unlike Rounds
+  23 and 24, CodeRabbit reviewed
+  this head: one review stands
+  (6124221076, COMMENTED, 4,019
+  characters, banked whole at
+  pr45_review_6124221076.txt)
+  carrying two actionable comments,
+  and two inline comments stand, at
+  CONTRACT.md on RF-147
+  (4748518324, 2,204 characters)
+  and on this item (4748518332,
+  2,382 characters), each banked
+  whole. The shell's walkthrough
+  summarizes the round's records;
+  Merge Risk stands assessed as Low
+  in the shell's text, its icon's
+  asset name risk-low besides, and
+  no Run ID stands in the shell's
+  own text, the review carrying its
+  Run ID
+  6d03c135-ad2f-49a4-b1e8-4094e021ffe3
+  in its run configuration. The
+  census at the settled hand stands
+  at 2 issue comments, 1 review,
+  and 2 review comments, the second
+  issue comment the Trunk note
+  (7298846295) at its 403-character
+  waiting form, its updated stamp
+  2026-12-01T02:39:09Z. The
+  findings stand dispositioned: the
+  RF-147 finding is dismissed, the
+  deferral it objects to standing
+  as the round's two-form
+  composition, disclosed in that
+  item itself, with its full form
+  carried in this completion
+  commit; the finding on this item
+  stands valid in its head-gate
+  half, the two cap refusals
+  standing stated in this final
+  form and standing in the body's
+  Disclosures at the closure head
+  besides, and dismissed in its
+  composition-fault half, the two
+  faults it names standing as Round
+  24's, discharged in RF-145 as
+  charged, this round's own
+  composition fault, the write
+  fault at the PR opening, standing
+  stated above. CodeRabbit's
+  auto-generated release-notes
+  block stands appended to the
+  body's earlier form and absent
+  from the final body, which stands
+  restored whole at the final
+  re-patch, its 555 characters
+  banked verbatim in the lane
+  scratch at
+  coderabbit_append45.txt and
+  stated here, in the body's Step 0
+  section, and in Known deviations,
+  not carried. Hosted CI at the
+  closure head stands at seven
+  check runs, all completed
+  success: the gate twice, CodeQL,
+  the three Analyze checks, and
+  CodeRabbit. The final head's step
+  0 and hosted CI stand accounted
+  in the body's sections of those
+  names; this scoping sentence
+  stands in the item itself, the
+  form PR 43's reviews charged
+  after RF-144's landed item
+  deferred by reference. The chain
+  stands at six commits, five
+  slices and this completion commit
+  carrying RF-147 in full form and
+  this item in final form,
+  CONTRACT.md alone at each.
