@@ -9755,3 +9755,137 @@ sentence is superseded for every round until that one.
   gate's banks standing named in
   the full form beside their
   sizes.
+- RF-158. A fresh surface stands
+  measured, the count value-class
+  surface of the propose CLI,
+  proposed in the lane record
+  before any cell ran: which JSON
+  value classes a tool_call
+  input's count field can carry
+  while the tape stays admitted,
+  and how each class lands in the
+  run. RF-148 celled the count
+  written 1 and 1.0 as a
+  canonical-equal pair; RF-153
+  celled the count at the integer
+  1 and at 1.5 beside Q; the
+  Round 26 red team's adversarial
+  cells found the count at 0.5,
+  at -1, and as the string 1
+  admitted and counted, and
+  recorded that the admission
+  extends beyond RF-153's number
+  wording, the field sitting in
+  the opaque input; this surface
+  cells the value classes as a
+  class, and the pair question
+  whether two tapes whose count
+  values stand canonical-equal
+  deduplicate against each other
+  while a number against its
+  string form does not. The
+  instrument (rf158.py) derives
+  each variant from Q, the
+  quickstart tape (995 bytes,
+  sha256 80390bc6...), in
+  RF-153's acount arrangement,
+  every tool_call's input
+  carrying the object with path
+  a.py and the cell's count
+  value, prints each variant's
+  file sha256 and its canonical
+  form 1 digest computed with the
+  oracle's digest module, and
+  runs both arms over each cell's
+  sandbox, the contract at every
+  cell being exact agreement on
+  exit code, stdout bytes, and
+  stderr bytes, plus the per-cell
+  checks, whose references are
+  computed live from the runs
+  themselves. The cells stand:
+  C0, Q alone, the control, its
+  document the 1,161-byte control
+  document, exit 0, stderr empty.
+  C1, Q beside the count at the
+  integer 1. C2, Q beside the
+  count at the fraction 1.5. C3,
+  Q beside the count at zero. C4,
+  Q beside the count at the
+  negative integer -1. C5, Q
+  beside the count at the
+  fraction 0.5. C6, Q beside the
+  count at the string 1. C7, Q
+  beside the count at the string
+  one. C8, Q beside the count at
+  the boolean true. C9, Q beside
+  the count at null. C10, Q
+  beside the count at the array
+  [1]. C11, Q beside the count at
+  the object {n: 1}. C12, Q
+  beside the count at the
+  21-digit integer
+  100000000000000000000. C13, Q
+  beside the count written 1e2 in
+  the file text. C14, the acount
+  tape at the integer 1 standing
+  alone. C15, that tape beside
+  its 1.0 twin. C16, that tape
+  beside its string twin. C17,
+  the array-class tape standing
+  alone. The measured
+  dispositions stand: at C1 to
+  C13 every celled value class
+  stands admitted and counted
+  beside Q, each run at exit 0
+  with stderr empty and the
+  document at 1,475 bytes
+  carrying one proposal at four
+  citations, no celled class
+  standing excluded and none
+  standing as an error; at C14
+  the solo tape stands at the
+  1,161-byte document with two
+  citations; at C15 the pair
+  stands deduplicated, the two
+  variants' canonical digests
+  standing equal and the run's
+  document standing
+  byte-identical to the solo
+  document at two citations; at
+  C16 the number against its
+  string form stands counted
+  apart, the digests differing
+  and the document standing at
+  1,475 bytes with four
+  citations; at C17 the
+  array-class tape stands counted
+  alone at a 1,161-byte document
+  with two citations, its
+  document differing from the
+  solo integer document. The
+  surface's reading stands: the
+  count field's value class does
+  not gate admission at any
+  celled class, the field sitting
+  in the opaque input as RF-153
+  recorded, while the
+  deduplication key still turns
+  on the canonical form, a number
+  and its float spelling standing
+  as one tape and a number and
+  its string spelling standing as
+  two. The Round 26 red team's
+  banked observation stands
+  discharged by measurement in
+  full. Postures stand scoped to
+  this cell selection. At the
+  base build the arms agree byte
+  for byte at every cell, the run
+  banked at rf158_base_out.txt
+  with the documents at
+  docs158-base; at the head build
+  the surface stands identical at
+  every cell, the run banked at
+  rf158_head_out.txt with the
+  documents at docs158-head.
