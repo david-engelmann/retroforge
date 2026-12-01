@@ -8932,4 +8932,230 @@ sentence is superseded for every round until that one.
   at this form's hand, the head
   gate's banks standing named in
   the full form beside their
-  sizes.
+  sizes.- RF-153. A fresh surface stands
+  measured, the validation
+  boundary of the propose CLI,
+  proposed in the lane record
+  before any cell ran: which
+  single-field changes to a tape
+  derived from the fixed tape
+  make the tape invalid, so it is
+  excluded before the
+  deduplication key is consulted,
+  and which changes are admitted,
+  so the tape is counted on its
+  canonical digest. RF-148 celled
+  the key among admitted tapes;
+  the Round 25 red team's
+  adversarial cells found two
+  changes excluded and two
+  admitted, and this surface
+  cells the boundary itself. The
+  instrument (rf153.py) derives
+  each variant from Q, the
+  quickstart tape (995 bytes,
+  sha256 80390bc6...), prints
+  each variant's file sha256 and
+  its canonical form 1 digest
+  computed with the oracle's
+  digest module, and runs both
+  arms over a sandbox holding Q
+  plus the variant, the control
+  and the two solo cells excepted
+  as stated, the contract at
+  every cell being exact
+  agreement on exit code, stdout
+  bytes, and stderr bytes, plus
+  the per-cell checks, whose
+  references are computed live
+  from the runs themselves. The
+  variants stand: seqfloat (997
+  bytes, its seq of the second
+  event written 1.0 in the file
+  text, its canonical digest
+  equal to Q's at 47f1b05b...),
+  seqstring (997 bytes, the seq
+  written as the string 1),
+  seqfrac (997 bytes, the seq
+  written 1.5), onecall (1,311
+  bytes, the first event's
+  call_id changed from c0 to c9,
+  breaking the pairing with its
+  tool_result), badstatus (1,310
+  bytes, outcome.status changed
+  to exploded), badstamp (1,311
+  bytes, run.started_at written
+  with a space in place of the T
+  separator), badkind (1,310
+  bytes, the first event's kind
+  changed to teleport), nooutcome
+  (1,225 bytes, the outcome
+  object removed), strchain
+  (1,313 bytes, the first event's
+  sidechain written as the string
+  false), acount (1,371 bytes,
+  every tool_call's input
+  carrying an added count field
+  at integer 1, its canonical
+  digest at 0422f31c..., RF-148's
+  D11 arrangement), fraccount
+  (1,377 bytes, acount with the
+  count written 1.5), extra
+  (1,344 bytes, an unknown
+  top-level field zzz_extra
+  added), and nullfield (1,329
+  bytes, run.note set to null).
+  The cells stand: W0, the
+  control, Q alone, its document
+  the 1,161-byte control document
+  with two citations, exit 0,
+  stderr empty. W1, Q plus
+  seqfloat.json: the variant
+  stands excluded, the run
+  exiting 0 with the control
+  document whole on stdout and
+  stderr carrying the exclusion
+  line (error, seqfloat.json is
+  excluded, not a valid tape) and
+  one defect line (defect,
+  events[1].seq is not 1), 82
+  bytes in all; the variant's
+  canonical digest equals Q's, so
+  the key would have deduplicated
+  it, and validation stands
+  measured running before the
+  key. W2, Q plus seqstring.json:
+  excluded on the same defect
+  line, 83 bytes of stderr, the
+  control document whole. W3, Q
+  plus seqfrac.json: excluded on
+  the same defect line, 81 bytes
+  of stderr, the control document
+  whole. W4, Q plus onecall.json:
+  excluded, stderr carrying the
+  exclusion line and the defect
+  (defect, events[1].call_id 'c0'
+  answers no earlier tool_call),
+  110 bytes in all, the control
+  document whole. W5, Q plus
+  badstatus.json: admitted and
+  counted, the document at 1,475
+  bytes with citations doubled to
+  four, stderr empty; an unlisted
+  outcome.status carries no
+  validation. W6, Q plus
+  badstamp.json: admitted and
+  counted, the document at 1,475
+  bytes with four citations,
+  stderr empty; the started_at
+  separator form carries no
+  validation. W7, Q plus
+  badkind.json: excluded, stderr
+  carrying the exclusion line and
+  two defect lines (defect,
+  events[0].kind is not in the
+  format enum; defect,
+  events[1].call_id 'c0' answers
+  no earlier tool_call, the
+  second standing consequent on
+  the first, the excluded
+  tool_call leaving its result's
+  call unanswered), 159 bytes in
+  all, the control document
+  whole. W8, Q plus
+  nooutcome.json: admitted and
+  counted, the document at 1,475
+  bytes with four citations,
+  stderr empty; the outcome
+  object's presence carries no
+  validation. W9, Q plus
+  strchain.json: admitted and
+  counted, the document at 1,475
+  bytes with four citations,
+  stderr empty; the sidechain
+  field's type carries no
+  validation. W10, acount alone
+  as solo.json: exit 0, stderr
+  empty, one proposal with two
+  citations, the document at
+  1,161 bytes. W11, solo.json
+  plus fraccount.json: the
+  non-integer count stands
+  admitted and counted, the
+  document at 1,475 bytes with
+  four citations, stderr empty; a
+  number field's integrality
+  carries no validation. W12, Q
+  plus extra.json: admitted and
+  counted, the document at 1,475
+  bytes with four citations,
+  stderr empty, the red team's V3
+  arrangement re-celled as this
+  surface's own cell. W13, Q plus
+  nullfield.json: admitted and
+  counted, the document at 1,475
+  bytes with four citations,
+  stderr empty, the red team's V4
+  arrangement re-celled as this
+  surface's own cell. W14,
+  seqfloat.json alone: the run
+  exits 1 with stdout empty and
+  stderr carrying the exclusion
+  line, the seq defect line, and
+  the line (error, no valid tapes
+  in the directory), 121 bytes in
+  all; a lone invalid tape stands
+  as an error, not as an empty
+  document. The boundary as
+  measured: validation checks
+  each event's seq against its
+  position, written as the
+  integer the position names; the
+  call pairing, each
+  tool_result's call_id answering
+  an earlier tool_call; and the
+  kind enum. Validation does not
+  check outcome.status, the
+  outcome object's presence,
+  run.started_at's separator
+  form, the sidechain field's
+  type, or a number field's
+  integrality. The red team's
+  refinement stands discharged by
+  measurement: the number
+  equality RF-148 measured is
+  scoped to validation-admitted
+  number fields, the count field
+  standing admitted at integer
+  and non-integer alike (W10,
+  W11), and the seq field
+  standing outside that scope,
+  its values standing checked as
+  positions before the key is
+  consulted (W1 to W3). The
+  exclusion's shape stands
+  measured in both companies:
+  beside a valid tape the run
+  exits 0 with the valid tape's
+  document whole and the
+  exclusion and defect lines on
+  stderr; alone, the run exits 1
+  with no document. Postures
+  stand scoped to this cell
+  selection. At the base build
+  the arms agree byte for byte at
+  every cell, the run banked at
+  rf153_base_out.txt with the
+  documents at docs153-base; the
+  instrument's own first
+  expectation at W14, the
+  147-byte empty document, stands
+  as the run's one failed check,
+  the measured form standing as
+  W14 records it and the check
+  standing corrected in the head
+  instrument. At the head build
+  the surface stands identical at
+  every cell, the run banked at
+  rf153_head_out.txt with the
+  documents at docs153-head.
