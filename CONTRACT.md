@@ -6943,3 +6943,253 @@ sentence is superseded for every round until that one.
   before the head batteries ran. No
   other seat's codespace was
   touched at any stage.
+- RF-139. Round 24 first read PR 41 whole,
+  the Round 23 pull request. The
+  body stands at 30,833 characters:
+  the Round 23 lane's composed body
+  restored whole at its final
+  re-patch (27,919 characters, with
+  CodeRabbit's auto-generated
+  release-notes block standing
+  absent from it, its 575
+  characters banked verbatim in the
+  Round 23 scratch at
+  coderabbit_append41.txt and
+  stated in RF-138, the body's Step
+  0 section, and Known deviations,
+  not carried) and the owner
+  completion record appended after
+  it. The census around it at this
+  lane's hand: 6 issue comments, 0
+  reviews, 0 review comments, every
+  body read to its end and banked
+  whole in this round's scratch.
+  The issue comments are the
+  trunk-io merged notice
+  (7293540969, 113 characters, its
+  updated stamp
+  2026-11-30T23:08:08Z); the
+  CodeRabbit shell (7293542676,
+  below); the trigger comment
+  (7294296804, 20 characters);
+  CodeRabbit's reply recording the
+  review finished (7294299222, 477
+  characters); the Round 23 lane's
+  "/trunk merge" (7294596438, 12
+  characters); and the owner's
+  landing comment (7295021073,
+  2,443 characters), which stands
+  last. The landing is censused: PR
+  41 landed through the Trunk queue
+  on 2026-11-30 as squash commit
+  c146af097e3e72b2193e88e12b551e32985c4256
+  on main, single parent
+  48005ff0a5924c4caef5473078299c7dd7763845,
+  its tree
+  78244e7024765fadccb216b18766d822a02b6296
+  identical to the reviewed head
+  tree, the final head standing at
+  810d8ea29b5da00ca30edf268df577b29ac65aa1
+  in seven commits (13468b32,
+  89e31c5b, 59c58b69, 3ef75a0e,
+  cfc8bc4a, 8a32b0ee, 810d8ea2),
+  and main's ref at this lane's
+  hand stands at c146af09. PR 41
+  charges Round 24 with six
+  charges, in the landing comment's
+  order, each discharged or carried
+  by name in this round's items:
+  this read-back, discharging the
+  RF-137 restatement, the citation
+  correction's route, and the final
+  head's step 0 account (below);
+  the standing regression (RF-141);
+  the codespace gate with the gate
+  item naming every bank and every
+  launch instant in its own text
+  (RF-142); a fresh surface whose
+  cell enumeration is written from
+  the instrument itself (RF-143);
+  closure with the final body
+  restored whole at the final
+  re-patch (RF-144); and item 3
+  verified PASSING, not repaired
+  (below). The RF-137 restatement,
+  against rf137.py in the Round 23
+  scratch, whose enumeration the
+  proposal in that round's lane
+  record matches cell for cell: E0,
+  the control, the fixed tape
+  alone; E1, the suffixless name
+  (notes.txt); E2, the uppercase
+  suffix (upper.JSON); E3, the name
+  that is only the suffix (.json);
+  E4, the dotfile carrying the
+  suffix (.hidden.json); E5, the
+  subdirectory carrying the suffix
+  (sub.json); E6, the subdirectory
+  without the suffix (subdir); E7,
+  the symlink to the fixed tape
+  (link.json); E8, the dangling
+  symlink (dangling.json); E9, the
+  doubled suffix (copy.json.json);
+  E10, the suffix with a trailing
+  space (the name trailing.json
+  plus a space, holding broken
+  bytes); E11, the subdirectory
+  standing alone; E12, the name
+  whose bytes do not decode (the
+  bytes zz, 0xFF, .json); and E13,
+  the self-loop symlink
+  (loop.json). The landed item's
+  enumeration stands corrected to
+  this one: its E12 named a second
+  regular tape, a cell that never
+  ran, and the phantom stands
+  removed; its numbering shifted
+  the suffixless name, the
+  uppercase suffix, the suffix-only
+  name, the dotfile, the doubled
+  suffix, the trailing space, the
+  symlink, and the undecodable name
+  against the instrument, and the
+  subdirectory without the suffix
+  stood unnamed in it. The
+  dispositions stand corrected with
+  the enumeration: the names
+  failing the suffix filter (E1,
+  E2, E3, E6, and E10) are passed
+  over silently, the control
+  document standing alone on stdout
+  with stderr empty at exit 0,
+  E10's broken bytes proving its
+  own pass, since read they would
+  have printed; the four
+  filter-passing entries holding
+  the fixed tape's own bytes (E4,
+  E7, E9, and E12) stand in the
+  neither-claim form, the control
+  document standing unchanged at
+  1,161 bytes with stderr empty at
+  exit 0, the banks' only check
+  being identical under a read
+  deduplicated against the fixed
+  tape and under a silent pass, so
+  the cells distinguish neither
+  reading and claim neither, the
+  proposal's loaded reading and the
+  landed item's
+  passed-over-silently reading both
+  standing corrected to this form;
+  the subdirectory carrying the
+  suffix (E5) is excluded with the
+  cannot-read line naming sub.json
+  at exactly 55 bytes of stderr,
+  the dangling symlink (E8) with
+  the line naming dangling.json at
+  exactly 60 bytes, and the
+  self-loop symlink (E13) with the
+  line naming loop.json at exactly
+  56 bytes, the control document
+  standing and the exit 0 in each;
+  and the subdirectory standing
+  alone (E11) is excluded the same
+  way, leaving no valid tapes,
+  refused at exit 1 with the
+  combined stderr at exactly 94
+  bytes. The measurements
+  underneath stand as verified at
+  every hand: 14 cells, 28 runs,
+  checks failed 0 at both of Round
+  23's builds, and RF-137's own
+  instrument stands re-run in this
+  round's standing regression
+  (RF-141) at the same
+  dispositions. The citation
+  correction's route, in one line
+  as charged: the mislabel stands
+  corrected in the source itself
+  (RF-140), at all three comment
+  passages the grep names and not
+  only the two the reviews counted,
+  because the charge's object is
+  that no comment misattributes the
+  walk, and a CONTRACT note alone
+  would have left the shipped
+  source wrong at the third
+  passage. The final head's step 0
+  account, carried here in the
+  remedy's form per RF-138's
+  scoping: at the closure head
+  8a32b0ee96fa13232f6869bd839b5979c5608096
+  the shell stood first in its
+  rate-limited form at 4,756
+  characters (4,759 UTF-8 bytes,
+  Run ID
+  e8dd4e5e-13de-4966-9daa-6787f0179061),
+  banked whole in the Round 23
+  scratch at shell41_poll1.txt, no
+  review run and no findings, the
+  census at that hand standing at 2
+  issue comments, 0 reviews, and 0
+  review comments; the lane posted
+  the manual trigger comment
+  (7294296804, 20 characters) when
+  the limit's window opened, and
+  the shell settled in its review
+  form at 11,345 characters (11,356
+  UTF-8 bytes, last edited
+  2026-11-30T22:50:00Z, Run ID
+  92e00a8e-28f7-4a5f-943c-97777449e427,
+  Merge Risk Minimal), banked whole
+  at shell41_poll2.txt and read
+  again unchanged at
+  shell41_poll3.txt, with
+  CodeRabbit's reply recording the
+  review finished (7294299222, 477
+  characters), no actionable
+  comments, no review, and no
+  inline findings, the census at
+  the settled hand standing at 4
+  issue comments, 0 reviews, and 0
+  review comments; at the final
+  head
+  810d8ea29b5da00ca30edf268df577b29ac65aa1
+  the shell stood in its
+  incremental form at 14,047
+  characters (14,060 UTF-8 bytes,
+  last edited 2026-11-30T22:54:45Z,
+  Run ID
+  5a5b945c-213d-46d7-9330-30628228f4bf,
+  Merge Risk Minimal), banked whole
+  at two polls with no change
+  between them, no actionable
+  comments, no review, and no
+  inline findings, the census at
+  the final hand standing at 4
+  issue comments, 0 reviews, and 0
+  review comments; and hosted CI
+  stood all success at both heads
+  in the splits the body names. The
+  shell's live form at this lane's
+  hand stands at 11,349 characters
+  (11,360 UTF-8 bytes), last edited
+  2026-11-30T23:00:12Z, banked
+  whole in this round's scratch at
+  shell41_live_at24.txt: a
+  re-render of the final head's
+  incremental form standing at
+  neither banked form, so the
+  citing hands differ and the
+  figure stands in drift-aware
+  form; the trunk note stands
+  settled in its merged form at 113
+  characters, its updated stamp
+  2026-11-30T23:08:08Z. Item 3
+  stands PASSING at this lane's
+  hand, verified in its three homes
+  and not repaired: the repository
+  description, README line 3, and
+  the Cargo.toml description field
+  stand byte-identical, each 145
+  characters and 145 UTF-8 bytes.
