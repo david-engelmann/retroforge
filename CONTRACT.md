@@ -9420,3 +9420,133 @@ sentence is superseded for every round until that one.
   body's Step 0 section and Known
   deviations, and not carried in
   the restored-whole body.
+- RF-155. Round 26 stands read
+  back whole at this round's
+  hand. PR 47 stands closed and
+  merged: its head stands at the
+  chain's completion commit
+  85330214, its squash 4dd25d15
+  stands on main as this round's
+  base with the single parent
+  2a234c1c and the tree 4c7d024c,
+  the reviewed head tree byte for
+  byte, and its body stands at
+  44,369 chars carrying the
+  owner's completion record. The
+  census at this hand stands at
+  four issue comments (the Trunk
+  note 7300694009; the review
+  shell 7300695879 at 8,459 chars
+  and 8,473 bytes; the merge
+  comment 7300971673 at 12 chars;
+  and the owner's landing comment
+  7301257758 at 3,380 chars), one
+  review (6125087058, COMMENTED,
+  at 3,734 chars), and one review
+  comment (4749239102), with
+  eight check runs standing
+  completed at the final head.
+  Round 26's three reviews each
+  withheld approval on one Minor,
+  and the three converge on one
+  defect, discharged here in the
+  drift-aware form the correction
+  charges. The Trunk note on PR
+  47 stood at its 403-char
+  waiting form at the
+  closure-head hand; the whole
+  text of that form stands banked
+  nowhere, the file RF-154 cited
+  for it
+  (pr47_comment_7300694009.txt in
+  the Round 26 scratch) having
+  been overwritten by the polling
+  script's re-banking of every
+  comment under one name at every
+  poll, and holding at this hand
+  the note's 137-char text at 141
+  bytes; the note stands at this
+  hand at its 113-char merged
+  form, banked whole at
+  trunk_note47_live_at27.txt in
+  this round's scratch. The Trunk
+  note on PR 45, as RF-150 cited
+  it, stands in the same species:
+  its closure-head waiting form
+  stands banked nowhere whole,
+  the cited file
+  (pr45_comment_7298846295.txt in
+  the Round 25 scratch) holding
+  the same 137-char text at 141
+  bytes, and the note stands at
+  this hand at its 113-char
+  merged form, banked whole at
+  pr45_comment_7298846295.txt in
+  this round's scratch. PR 47's
+  final head step 0 account
+  stands in the remedy's form:
+  the closure head's review shell
+  stood at 5,194 chars (5,196
+  bytes) in its in-progress form
+  and at 8,455 chars (8,469
+  bytes) settled, no Run ID
+  standing in the settled text;
+  review 6125087058 stands
+  COMMENTED carrying Run ID
+  1dd32960-2186-4260-af0e-7bd675041fcf;
+  its one actionable comment
+  4749239102 stood valid, the
+  marker-separator composition
+  fault, repaired in the
+  completion commit confined to
+  four newlines with no item text
+  changed, and stands marked
+  addressed by CodeRabbit itself
+  in the comment's edited form at
+  1,883 chars, its closure form
+  standing at 1,852 chars; the
+  completion head's shell stood
+  at 11,157 chars (11,173 bytes)
+  carrying its own Run ID
+  c1feb573-4ec3-4bef-a6dc-9ffef5ee1cc7;
+  Merge Risk stands Low in the
+  shell's text at both heads, its
+  pre-merge checks at four
+  passed; the shell's summary
+  form stands at this hand at
+  8,459 chars (8,473 bytes),
+  byte-identical to the Round 26
+  final bank and standing at
+  neither head's form;
+  CodeRabbit's 465-char
+  release-notes append stands
+  banked at
+  coderabbit_append46.txt in the
+  Round 26 scratch and absent
+  from the restored-whole body at
+  41,792 chars; and the Trunk
+  note stands at its 113-char
+  merged form, stated
+  drift-aware. Storefront item 3
+  stands PASSING at this hand,
+  verified and not repaired: the
+  standing sentence stands
+  byte-identical in the
+  repository description, README
+  line 3, and the Cargo.toml
+  description field, at 145 chars
+  and 145 UTF-8 bytes in each
+  home. The Round 26 red team's
+  banked observation, that the
+  count field's admission extends
+  beyond RF-153's number wording,
+  stands carried here by name and
+  celled in this round's fresh
+  surface at RF-158. The standing
+  instrument stands changed from
+  this round: every censused
+  comment's text stands banked
+  under a per-form filename, one
+  filename per observed form, so
+  no cited bank is overwritten by
+  a later poll.
