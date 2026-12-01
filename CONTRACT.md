@@ -9889,3 +9889,40 @@ sentence is superseded for every round until that one.
   every cell, the run banked at
   rf158_head_out.txt with the
   documents at docs158-head.
+- RF-159. Round 27 closes the
+  round at 27 of 100. Its delta
+  against main 4dd25d15 stands
+  confined to CONTRACT.md: five
+  slice commits carrying RF-155
+  through RF-159 in their staged
+  order, this item standing in
+  its closure-head form in the
+  fifth, and no README change
+  rides the round. The round's
+  environmental events stand to
+  the closure head as follows.
+  The GitHub rate stood checked
+  once before the read-back batch
+  (2,898 of 5,000 remaining at
+  the fetch script's own read,
+  the figure standing in the lane
+  record), and no rate-limit
+  event stands at any stage. The
+  base gate's codespace start
+  answered its first attempt, and
+  no cap refusal stands in this
+  round to the closure head. The
+  fresh surface's base run stands
+  clean, its instrument's checks
+  computed live from the runs and
+  none failing; no script
+  failure, fetch fault, or
+  composition fault stands in the
+  round to the closure head. The
+  step 0 account for this round's
+  own PR, and any event after the
+  closure head, stand deferred to
+  the completion commit's final
+  form of this item, whose
+  scoping sentence stands in the
+  item itself.
