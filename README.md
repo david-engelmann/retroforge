@@ -6,21 +6,84 @@ Retroforge reads a directory of flighttape tapes from a period of agent runs and
 
 [![ci](https://github.com/david-engelmann/retroforge/actions/workflows/ci.yml/badge.svg)](https://github.com/david-engelmann/retroforge/actions/workflows/ci.yml)
 
+## Try it
+
+From a clone with a Rust toolchain, build the command and run it over the two example tapes.
+
 ```console
-$ mkdir tapes
-$ cp tests/fixtures/tape_synthetic.json tapes/
-$ retroforge propose tapes
+$ git clone https://github.com/david-engelmann/retroforge
+$ cd retroforge
+$ cargo run --quiet -- propose examples/tapes
 {
   "period": {
-    "from": "2026-01-01T09:00:00.000Z",
-    "to": "2026-01-01T09:00:00.000Z"
+    "from": "2026-02-02T10:00:00.000Z",
+    "to": "2026-02-03T14:00:00.000Z"
   },
   "proposal_version": "1.0",
-  "proposals": []
+  "proposals": [
+    {
+      "citations": [
+        {
+          "kind": "tool_call",
+          "seq": 3,
+          "tape": "d52c684748be84934f81ee157c425c4596d935a3b9d189effe1b742bac3c967f"
+        },
+        {
+          "kind": "tool_call",
+          "seq": 5,
+          "tape": "d52c684748be84934f81ee157c425c4596d935a3b9d189effe1b742bac3c967f"
+        }
+      ],
+      "hunk": {
+        "action": "add",
+        "text": "Before calling Bash again after a failure, stop and read the error, then change the input or the approach. This run repeated a failed Bash call 2 times across the period."
+      },
+      "id": "rules-edit-Bash",
+      "rationale": "Bash was called again with the same input after an error 2 times in the period, at the cited moments.",
+      "registry": {
+        "baseline_period": {
+          "from": "2026-02-02T10:00:00.000Z",
+          "to": "2026-02-03T14:00:00.000Z"
+        },
+        "experiment_id": "exp-7409cb3c9df5967f"
+      },
+      "target": "AGENTS.md",
+      "type": "rules-edit"
+    },
+    {
+      "citations": [
+        {
+          "kind": "message",
+          "seq": 4,
+          "tape": "199a6c5f2e7cc11de0b02d050d0963e10f7d0ce7a7313ec9ee88c92707b07a38"
+        },
+        {
+          "kind": "message",
+          "seq": 8,
+          "tape": "199a6c5f2e7cc11de0b02d050d0963e10f7d0ce7a7313ec9ee88c92707b07a38"
+        }
+      ],
+      "hunk": {
+        "action": "add",
+        "text": "Before acting on Edit output, state what it shows and what happens next, so the operator can redirect early. In this period the operator's turn followed Edit work 2 times, each time after the agent had acted."
+      },
+      "id": "rules-edit-rescue-Edit",
+      "rationale": "The operator's turn followed Edit work 2 times in the period, each time after the agent had acted, at the cited moments.",
+      "registry": {
+        "baseline_period": {
+          "from": "2026-02-02T10:00:00.000Z",
+          "to": "2026-02-03T14:00:00.000Z"
+        },
+        "experiment_id": "exp-a86bb0585d862c0f"
+      },
+      "target": "AGENTS.md",
+      "type": "rules-edit"
+    }
+  ]
 }
 ```
 
-The fixture tape carries no repeated failure, so its proposal list is empty. The quickstart builds a tape that does.
+The redo tape yields one rules edit for Bash, and the rescue tape yields one rules edit for Edit. Both proposals share one period, from the first tape start to the last. A script under examples checks this output against a committed file.
 
 ## Scope
 
@@ -55,6 +118,26 @@ $ cargo install --path .
 ```
 
 The crate is named retroforge. It reads flighttape tapes through the flighttape crate at a pinned revision, and cargo fetches that dependency during the install. The installed command lands in Cargo's bin directory, $HOME/.cargo/bin by default, and the quickstart below assumes that directory is on the PATH.
+
+## A run with no proposals
+
+The synthetic fixture in the tests tree carries no repeated failure, so its proposal list is empty.
+
+```console
+$ mkdir tapes
+$ cp tests/fixtures/tape_synthetic.json tapes/
+$ retroforge propose tapes
+{
+  "period": {
+    "from": "2026-01-01T09:00:00.000Z",
+    "to": "2026-01-01T09:00:00.000Z"
+  },
+  "proposal_version": "1.0",
+  "proposals": []
+}
+```
+
+The quickstart below builds a tape that does produce a proposal.
 
 ## Quickstart
 
