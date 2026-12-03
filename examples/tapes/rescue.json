@@ -1,0 +1,16 @@
+{
+  "tape_version": "1.0",
+  "run": {"harness": "claude-code", "session_id": "example-rescue", "started_at": "2026-02-03T14:00:00.000Z"},
+  "events": [
+    {"seq": 0, "kind": "message", "sidechain": false, "timestamp": "2026-02-03T14:00:00.000Z", "role": "user", "text": "Rename the config loader."},
+    {"seq": 1, "kind": "tool_call", "sidechain": false, "timestamp": "2026-02-03T14:00:01.000Z", "call_id": "e1", "tool": "Edit", "input": {"path": "src/config.rs"}},
+    {"seq": 2, "kind": "tool_result", "sidechain": false, "timestamp": "2026-02-03T14:00:02.000Z", "call_id": "e1", "is_error": false, "text": "ok"},
+    {"seq": 3, "kind": "message", "sidechain": false, "timestamp": "2026-02-03T14:00:03.000Z", "role": "assistant", "text": "Renamed it."},
+    {"seq": 4, "kind": "message", "sidechain": false, "timestamp": "2026-02-03T14:00:04.000Z", "role": "user", "text": "That broke the callers, revert it."},
+    {"seq": 5, "kind": "tool_call", "sidechain": false, "timestamp": "2026-02-03T14:00:05.000Z", "call_id": "e2", "tool": "Edit", "input": {"path": "src/main.rs"}},
+    {"seq": 6, "kind": "tool_result", "sidechain": false, "timestamp": "2026-02-03T14:00:06.000Z", "call_id": "e2", "is_error": false, "text": "ok"},
+    {"seq": 7, "kind": "message", "sidechain": false, "timestamp": "2026-02-03T14:00:07.000Z", "role": "assistant", "text": "Reverted."},
+    {"seq": 8, "kind": "message", "sidechain": false, "timestamp": "2026-02-03T14:00:08.000Z", "role": "user", "text": "Stop, the callers still fail."}
+  ],
+  "outcome": {"status": "completed", "basis": "final-assistant-message"}
+}

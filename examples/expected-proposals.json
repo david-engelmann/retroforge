@@ -1,0 +1,67 @@
+{
+  "period": {
+    "from": "2026-02-02T10:00:00.000Z",
+    "to": "2026-02-03T14:00:00.000Z"
+  },
+  "proposal_version": "1.0",
+  "proposals": [
+    {
+      "citations": [
+        {
+          "kind": "tool_call",
+          "seq": 3,
+          "tape": "d52c684748be84934f81ee157c425c4596d935a3b9d189effe1b742bac3c967f"
+        },
+        {
+          "kind": "tool_call",
+          "seq": 5,
+          "tape": "d52c684748be84934f81ee157c425c4596d935a3b9d189effe1b742bac3c967f"
+        }
+      ],
+      "hunk": {
+        "action": "add",
+        "text": "Before calling Bash again after a failure, stop and read the error, then change the input or the approach. This run repeated a failed Bash call 2 times across the period."
+      },
+      "id": "rules-edit-Bash",
+      "rationale": "Bash was called again with the same input after an error 2 times in the period, at the cited moments.",
+      "registry": {
+        "baseline_period": {
+          "from": "2026-02-02T10:00:00.000Z",
+          "to": "2026-02-03T14:00:00.000Z"
+        },
+        "experiment_id": "exp-7409cb3c9df5967f"
+      },
+      "target": "AGENTS.md",
+      "type": "rules-edit"
+    },
+    {
+      "citations": [
+        {
+          "kind": "message",
+          "seq": 4,
+          "tape": "199a6c5f2e7cc11de0b02d050d0963e10f7d0ce7a7313ec9ee88c92707b07a38"
+        },
+        {
+          "kind": "message",
+          "seq": 8,
+          "tape": "199a6c5f2e7cc11de0b02d050d0963e10f7d0ce7a7313ec9ee88c92707b07a38"
+        }
+      ],
+      "hunk": {
+        "action": "add",
+        "text": "Before acting on Edit output, state what it shows and what happens next, so the operator can redirect early. In this period the operator's turn followed Edit work 2 times, each time after the agent had acted."
+      },
+      "id": "rules-edit-rescue-Edit",
+      "rationale": "The operator's turn followed Edit work 2 times in the period, each time after the agent had acted, at the cited moments.",
+      "registry": {
+        "baseline_period": {
+          "from": "2026-02-02T10:00:00.000Z",
+          "to": "2026-02-03T14:00:00.000Z"
+        },
+        "experiment_id": "exp-a86bb0585d862c0f"
+      },
+      "target": "AGENTS.md",
+      "type": "rules-edit"
+    }
+  ]
+}

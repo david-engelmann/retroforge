@@ -244,7 +244,7 @@ sentence is superseded for every round until that one.
   harness edit, and no behavior outside the
   crate's timestamp grammar may move silently.
 - RF-24. The output guard's resolver peels the
-  last component of any kind, as secondbill's
+  last component of any kind, as muda's
   repair and tetlock's WW-25 do, and the
   harness gains the interleave cells on both
   guard sides (the owed file's item 2 shape).
@@ -431,7 +431,7 @@ sentence is superseded for every round until that one.
   passing as regression coverage.
 - RF-39. Round 6 probes the temp placement law
   at this crate's write seam, the family
-  secondbill's Round 5 measured and repaired
+  muda's Round 5 measured and repaired
   under SB-32 and which this crate's seam
   predates. The oracle's write creates its temp
   through tempfile.mkstemp, which absolutizes
