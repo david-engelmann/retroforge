@@ -1,0 +1,14 @@
+{
+  "tape_version": "1.0",
+  "run": {"harness": "claude-code", "session_id": "example-redo", "started_at": "2026-02-02T10:00:00.000Z"},
+  "events": [
+    {"seq": 0, "kind": "message", "sidechain": false, "timestamp": "2026-02-02T10:00:00.000Z", "role": "user", "text": "Run the test suite."},
+    {"seq": 1, "kind": "tool_call", "sidechain": false, "timestamp": "2026-02-02T10:00:01.000Z", "call_id": "c1", "tool": "Bash", "input": {"command": "cargo test --all"}},
+    {"seq": 2, "kind": "tool_result", "sidechain": false, "timestamp": "2026-02-02T10:00:02.000Z", "call_id": "c1", "is_error": true, "text": "error: unexpected argument '--all'"},
+    {"seq": 3, "kind": "tool_call", "sidechain": false, "timestamp": "2026-02-02T10:00:03.000Z", "call_id": "c2", "tool": "Bash", "input": {"command": "cargo test --all"}},
+    {"seq": 4, "kind": "tool_result", "sidechain": false, "timestamp": "2026-02-02T10:00:04.000Z", "call_id": "c2", "is_error": true, "text": "error: unexpected argument '--all'"},
+    {"seq": 5, "kind": "tool_call", "sidechain": false, "timestamp": "2026-02-02T10:00:05.000Z", "call_id": "c3", "tool": "Bash", "input": {"command": "cargo test --all"}},
+    {"seq": 6, "kind": "tool_result", "sidechain": false, "timestamp": "2026-02-02T10:00:06.000Z", "call_id": "c3", "is_error": true, "text": "error: unexpected argument '--all'"}
+  ],
+  "outcome": {"status": "completed", "basis": "final-assistant-message"}
+}
